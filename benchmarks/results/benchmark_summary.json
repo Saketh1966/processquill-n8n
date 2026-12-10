@@ -1,0 +1,66 @@
+{
+  "scaling": [
+    {
+      "num_cases": 50,
+      "num_events": 405,
+      "discovery_ms": 150.92,
+      "conformance_ms": 193.17,
+      "peak_memory_mb": 2.002,
+      "deviation_precision": 1.0,
+      "deviation_recall": 1.0,
+      "deviation_f1": 1.0,
+      "mean_fitness": 0.9434
+    },
+    {
+      "num_cases": 150,
+      "num_events": 1196,
+      "discovery_ms": 129.62,
+      "conformance_ms": 67.23,
+      "peak_memory_mb": 0.817,
+      "deviation_precision": 1.0,
+      "deviation_recall": 1.0,
+      "deviation_f1": 1.0,
+      "mean_fitness": 0.9506
+    },
+    {
+      "num_cases": 500,
+      "num_events": 4000,
+      "discovery_ms": 264.39,
+      "conformance_ms": 150.95,
+      "peak_memory_mb": 2.466,
+      "deviation_precision": 1.0,
+      "deviation_recall": 1.0,
+      "deviation_f1": 1.0,
+      "mean_fitness": 0.9534
+    },
+    {
+      "num_cases": 1500,
+      "num_events": 12044,
+      "discovery_ms": 781.39,
+      "conformance_ms": 511.4,
+      "peak_memory_mb": 7.271,
+      "deviation_precision": 1.0,
+      "deviation_recall": 1.0,
+      "deviation_f1": 1.0,
+      "mean_fitness": 0.9521
+    }
+  ],
+  "synthesis_vs_naive": {
+    "processquill": {
+      "workflows_tested": 5,
+      "valid_rate": 1.0,
+      "mean_validation_score": 100.0,
+      "transient_recovery_rate": 1.0,
+      "duplicate_prevention_rate": 1.0,
+      "dlq_capture_rate": 1.0
+    },
+    "naive_unvalidated_baseline": {
+      "workflows_tested": 4,
+      "valid_rate": 0.0,
+      "mean_validation_score": 50.0,
+      "transient_recovery_rate": 0.0,
+      "duplicate_prevention_rate": 0.0,
+      "dlq_capture_rate": 0.0
+    }
+  }
+}

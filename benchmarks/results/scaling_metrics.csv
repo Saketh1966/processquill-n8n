@@ -1,0 +1,5 @@
+num_cases,num_events,discovery_ms,conformance_ms,peak_memory_mb,deviation_precision,deviation_recall,deviation_f1,mean_fitness
+50,405,150.92,193.17,2.002,1.0,1.0,1.0,0.9434
+150,1196,129.62,67.23,0.817,1.0,1.0,1.0,0.9506
+500,4000,264.39,150.95,2.466,1.0,1.0,1.0,0.9534
+1500,12044,781.39,511.4,7.271,1.0,1.0,1.0,0.9521

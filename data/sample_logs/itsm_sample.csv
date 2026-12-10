@@ -1,0 +1,1179 @@
+case:concept:name,concept:name,time:timestamp,org:resource,department,cost_usd,sla_minutes,case_value_usd,is_synthetic
+ITSM-00001,Ticket Created,2026-11-03 20:49:00+00:00,portal_intake,it_operations,1.0,90.0,0.0,True
+ITSM-00001,Auto Classify,2026-11-03 20:51:00+00:00,triage_service,it_operations,1.5,90.0,0.0,True
+ITSM-00001,Assign L1 Support,2026-11-03 23:00:00+00:00,l1_queue,it_operations,8.0,90.0,0.0,True
+ITSM-00001,Diagnose Issue,2026-11-03 23:13:00+00:00,l1_engineer,it_operations,16.0,90.0,0.0,True
+ITSM-00001,Escalate L2,2026-11-04 03:26:00+00:00,l2_queue,it_operations,22.0,90.0,0.0,True
+ITSM-00001,Assign L1 Support,2026-11-04 04:20:00+00:00,l1_queue,it_operations,12.0,90.0,0.0,True
+ITSM-00001,Diagnose Issue,2026-11-04 04:37:00+00:00,l2_engineer,it_operations,25.0,90.0,0.0,True
+ITSM-00001,Apply Fix,2026-11-04 05:05:00+00:00,ops_engineer,it_operations,18.0,90.0,0.0,True
+ITSM-00001,Close Ticket,2026-11-04 05:14:00+00:00,l1_engineer,it_operations,4.0,90.0,0.0,True
+ITSM-00002,Ticket Created,2026-11-02 01:24:00+00:00,portal_intake,it_operations,1.0,90.0,0.0,True
+ITSM-00002,Auto Classify,2026-11-02 01:29:00+00:00,triage_service,it_operations,1.5,90.0,0.0,True
+ITSM-00002,Assign L1 Support,2026-11-02 02:07:00+00:00,l1_queue,it_operations,8.0,90.0,0.0,True
+ITSM-00002,Diagnose Issue,2026-11-02 02:34:00+00:00,l1_engineer,it_operations,16.0,90.0,0.0,True
+ITSM-00002,Escalate L2,2026-11-02 04:44:00+00:00,l2_queue,it_operations,22.0,90.0,0.0,True
+ITSM-00002,Assign L1 Support,2026-11-02 05:38:00+00:00,l1_queue,it_operations,12.0,90.0,0.0,True
+ITSM-00002,Diagnose Issue,2026-11-02 06:06:00+00:00,l2_engineer,it_operations,25.0,90.0,0.0,True
+ITSM-00002,Apply Fix,2026-11-02 06:23:00+00:00,ops_engineer,it_operations,18.0,90.0,0.0,True
+ITSM-00002,Close Ticket,2026-11-02 06:33:00+00:00,l1_engineer,it_operations,4.0,90.0,0.0,True
+ITSM-00003,Ticket Created,2026-11-14 17:50:00+00:00,portal_intake,it_operations,1.0,90.0,0.0,True
+ITSM-00003,Auto Classify,2026-11-14 17:54:00+00:00,triage_service,it_operations,1.5,90.0,0.0,True
+ITSM-00003,Assign L1 Support,2026-11-14 18:03:00+00:00,l1_queue,it_operations,8.0,90.0,0.0,True
+ITSM-00003,Diagnose Issue,2026-11-14 18:21:00+00:00,l1_engineer,it_operations,16.0,90.0,0.0,True
+ITSM-00003,Apply Fix,2026-11-14 18:35:00+00:00,ops_engineer,it_operations,18.0,90.0,0.0,True
+ITSM-00003,Verify Resolution,2026-11-14 18:53:00+00:00,qa_analyst,it_operations,12.0,90.0,0.0,True
+ITSM-00003,Close Ticket,2026-11-14 19:01:00+00:00,service_desk,it_operations,3.0,90.0,0.0,True
+ITSM-00004,Ticket Created,2026-11-08 23:51:00+00:00,portal_intake,it_operations,1.0,90.0,0.0,True
+ITSM-00004,Auto Classify,2026-11-08 23:54:00+00:00,triage_service,it_operations,1.5,90.0,0.0,True
+ITSM-00004,Assign L1 Support,2026-11-09 00:07:00+00:00,l1_queue,it_operations,8.0,90.0,0.0,True
+ITSM-00004,Diagnose Issue,2026-11-09 00:25:00+00:00,l1_engineer,it_operations,16.0,90.0,0.0,True
+ITSM-00004,Apply Fix,2026-11-09 00:36:00+00:00,ops_engineer,it_operations,18.0,90.0,0.0,True
+ITSM-00004,Close Ticket,2026-11-09 00:46:00+00:00,l1_engineer,it_operations,4.0,90.0,0.0,True
+ITSM-00005,Ticket Created,2026-11-13 12:52:00+00:00,portal_intake,it_operations,1.0,90.0,0.0,True
+ITSM-00005,Auto Classify,2026-11-13 12:57:00+00:00,triage_service,it_operations,1.5,90.0,0.0,True
+ITSM-00005,Assign L1 Support,2026-11-13 13:05:00+00:00,l1_queue,it_operations,8.0,90.0,0.0,True
+ITSM-00005,Diagnose Issue,2026-11-13 13:35:00+00:00,l1_engineer,it_operations,16.0,90.0,0.0,True
+ITSM-00005,Apply Fix,2026-11-13 14:04:00+00:00,ops_engineer,it_operations,18.0,90.0,0.0,True
+ITSM-00005,Close Ticket,2026-11-13 14:12:00+00:00,l1_engineer,it_operations,4.0,90.0,0.0,True
+ITSM-00006,Ticket Created,2026-11-14 11:21:00+00:00,portal_intake,it_operations,1.0,90.0,0.0,True
+ITSM-00006,Auto Classify,2026-11-14 11:23:00+00:00,triage_service,it_operations,1.5,90.0,0.0,True
+ITSM-00006,Assign L1 Support,2026-11-14 13:36:00+00:00,l1_queue,it_operations,8.0,90.0,0.0,True
+ITSM-00006,Diagnose Issue,2026-11-14 13:55:00+00:00,l1_engineer,it_operations,16.0,90.0,0.0,True
+ITSM-00006,Escalate L2,2026-11-14 15:35:00+00:00,l2_queue,it_operations,22.0,90.0,0.0,True
+ITSM-00006,Assign L1 Support,2026-11-14 16:09:00+00:00,l1_queue,it_operations,12.0,90.0,0.0,True
+ITSM-00006,Diagnose Issue,2026-11-14 16:51:00+00:00,l2_engineer,it_operations,25.0,90.0,0.0,True
+ITSM-00006,Apply Fix,2026-11-14 17:04:00+00:00,ops_engineer,it_operations,18.0,90.0,0.0,True
+ITSM-00006,Verify Resolution,2026-11-14 17:28:00+00:00,qa_analyst,it_operations,12.0,90.0,0.0,True
+ITSM-00006,Close Ticket,2026-11-14 17:32:00+00:00,service_desk,it_operations,3.0,90.0,0.0,True
+ITSM-00007,Ticket Created,2026-11-11 15:39:00+00:00,portal_intake,it_operations,1.0,90.0,0.0,True
+ITSM-00007,Auto Classify,2026-11-11 15:42:00+00:00,triage_service,it_operations,1.5,90.0,0.0,True
+ITSM-00007,Assign L1 Support,2026-11-11 15:49:00+00:00,l1_queue,it_operations,8.0,90.0,0.0,True
+ITSM-00007,Diagnose Issue,2026-11-11 16:20:00+00:00,l1_engineer,it_operations,16.0,90.0,0.0,True
+ITSM-00007,Apply Fix,2026-11-11 16:38:00+00:00,ops_engineer,it_operations,18.0,90.0,0.0,True
+ITSM-00007,Verify Resolution,2026-11-11 17:12:00+00:00,qa_analyst,it_operations,12.0,90.0,0.0,True
+ITSM-00007,Close Ticket,2026-11-11 17:19:00+00:00,service_desk,it_operations,3.0,90.0,0.0,True
+ITSM-00008,Ticket Created,2026-11-02 23:02:00+00:00,portal_intake,it_operations,1.0,90.0,0.0,True
+ITSM-00008,Auto Classify,2026-11-02 23:04:00+00:00,triage_service,it_operations,1.5,90.0,0.0,True
+ITSM-00008,Assign L1 Support,2026-11-02 23:59:00+00:00,l1_queue,it_operations,8.0,90.0,0.0,True
+ITSM-00008,Diagnose Issue,2026-11-03 00:23:00+00:00,l1_engineer,it_operations,16.0,90.0,0.0,True
+ITSM-00008,Escalate L2,2026-11-03 03:20:00+00:00,l2_queue,it_operations,22.0,90.0,0.0,True
+ITSM-00008,Assign L1 Support,2026-11-03 03:57:00+00:00,l1_queue,it_operations,12.0,90.0,0.0,True
+ITSM-00008,Diagnose Issue,2026-11-03 04:41:00+00:00,l2_engineer,it_operations,25.0,90.0,0.0,True
+ITSM-00008,Apply Fix,2026-11-03 05:11:00+00:00,ops_engineer,it_operations,18.0,90.0,0.0,True
+ITSM-00008,Verify Resolution,2026-11-03 05:45:00+00:00,qa_analyst,it_operations,12.0,90.0,0.0,True
+ITSM-00008,Close Ticket,2026-11-03 05:51:00+00:00,service_desk,it_operations,3.0,90.0,0.0,True
+ITSM-00009,Ticket Created,2026-11-06 07:57:00+00:00,portal_intake,it_operations,1.0,90.0,0.0,True
+ITSM-00009,Auto Classify,2026-11-06 07:59:00+00:00,triage_service,it_operations,1.5,90.0,0.0,True
+ITSM-00009,Assign L1 Support,2026-11-06 08:16:00+00:00,l1_queue,it_operations,8.0,90.0,0.0,True
+ITSM-00009,Diagnose Issue,2026-11-06 08:27:00+00:00,l1_engineer,it_operations,16.0,90.0,0.0,True
+ITSM-00009,Apply Fix,2026-11-06 09:02:00+00:00,ops_engineer,it_operations,18.0,90.0,0.0,True
+ITSM-00009,Verify Resolution,2026-11-06 09:24:00+00:00,qa_analyst,it_operations,12.0,90.0,0.0,True
+ITSM-00009,Close Ticket,2026-11-06 09:29:00+00:00,service_desk,it_operations,3.0,90.0,0.0,True
+ITSM-00010,Ticket Created,2026-11-07 10:16:00+00:00,portal_intake,it_operations,1.0,90.0,0.0,True
+ITSM-00010,Auto Classify,2026-11-07 10:19:00+00:00,triage_service,it_operations,1.5,90.0,0.0,True
+ITSM-00010,Assign L1 Support,2026-11-07 10:26:00+00:00,l1_queue,it_operations,8.0,90.0,0.0,True
+ITSM-00010,Diagnose Issue,2026-11-07 10:56:00+00:00,l1_engineer,it_operations,16.0,90.0,0.0,True
+ITSM-00010,Apply Fix,2026-11-07 11:21:00+00:00,ops_engineer,it_operations,18.0,90.0,0.0,True
+ITSM-00010,Close Ticket,2026-11-07 11:30:00+00:00,l1_engineer,it_operations,4.0,90.0,0.0,True
+ITSM-00011,Ticket Created,2026-11-11 18:38:00+00:00,portal_intake,it_operations,1.0,90.0,0.0,True
+ITSM-00011,Auto Classify,2026-11-11 18:43:00+00:00,triage_service,it_operations,1.5,90.0,0.0,True
+ITSM-00011,Assign L1 Support,2026-11-11 20:26:00+00:00,l1_queue,it_operations,8.0,90.0,0.0,True
+ITSM-00011,Diagnose Issue,2026-11-11 20:44:00+00:00,l1_engineer,it_operations,16.0,90.0,0.0,True
+ITSM-00011,Escalate L2,2026-11-12 00:33:00+00:00,l2_queue,it_operations,22.0,90.0,0.0,True
+ITSM-00011,Assign L1 Support,2026-11-12 01:20:00+00:00,l1_queue,it_operations,12.0,90.0,0.0,True
+ITSM-00011,Diagnose Issue,2026-11-12 02:03:00+00:00,l2_engineer,it_operations,25.0,90.0,0.0,True
+ITSM-00011,Apply Fix,2026-11-12 02:31:00+00:00,ops_engineer,it_operations,18.0,90.0,0.0,True
+ITSM-00011,Close Ticket,2026-11-12 02:40:00+00:00,l1_engineer,it_operations,4.0,90.0,0.0,True
+ITSM-00012,Ticket Created,2026-11-09 13:44:00+00:00,portal_intake,it_operations,1.0,90.0,0.0,True
+ITSM-00012,Auto Classify,2026-11-09 13:48:00+00:00,triage_service,it_operations,1.5,90.0,0.0,True
+ITSM-00012,Assign L1 Support,2026-11-09 13:53:00+00:00,l1_queue,it_operations,8.0,90.0,0.0,True
+ITSM-00012,Diagnose Issue,2026-11-09 14:27:00+00:00,l1_engineer,it_operations,16.0,90.0,0.0,True
+ITSM-00012,Apply Fix,2026-11-09 14:38:00+00:00,ops_engineer,it_operations,18.0,90.0,0.0,True
+ITSM-00012,Verify Resolution,2026-11-09 15:17:00+00:00,qa_analyst,it_operations,12.0,90.0,0.0,True
+ITSM-00012,Close Ticket,2026-11-09 15:19:00+00:00,service_desk,it_operations,3.0,90.0,0.0,True
+ITSM-00013,Ticket Created,2026-11-04 19:30:00+00:00,portal_intake,it_operations,1.0,90.0,0.0,True
+ITSM-00013,Auto Classify,2026-11-04 19:35:00+00:00,triage_service,it_operations,1.5,90.0,0.0,True
+ITSM-00013,Assign L1 Support,2026-11-04 19:40:00+00:00,l1_queue,it_operations,8.0,90.0,0.0,True
+ITSM-00013,Diagnose Issue,2026-11-04 20:02:00+00:00,l1_engineer,it_operations,16.0,90.0,0.0,True
+ITSM-00013,Apply Fix,2026-11-04 20:24:00+00:00,ops_engineer,it_operations,18.0,90.0,0.0,True
+ITSM-00013,Verify Resolution,2026-11-04 20:55:00+00:00,qa_analyst,it_operations,12.0,90.0,0.0,True
+ITSM-00013,Close Ticket,2026-11-04 21:00:00+00:00,service_desk,it_operations,3.0,90.0,0.0,True
+ITSM-00014,Ticket Created,2026-11-13 08:59:00+00:00,portal_intake,it_operations,1.0,90.0,0.0,True
+ITSM-00014,Auto Classify,2026-11-13 09:00:00+00:00,triage_service,it_operations,1.5,90.0,0.0,True
+ITSM-00014,Assign L1 Support,2026-11-13 09:14:00+00:00,l1_queue,it_operations,8.0,90.0,0.0,True
+ITSM-00014,Diagnose Issue,2026-11-13 09:41:00+00:00,l1_engineer,it_operations,16.0,90.0,0.0,True
+ITSM-00014,Apply Fix,2026-11-13 10:15:00+00:00,ops_engineer,it_operations,18.0,90.0,0.0,True
+ITSM-00014,Verify Resolution,2026-11-13 10:35:00+00:00,qa_analyst,it_operations,12.0,90.0,0.0,True
+ITSM-00014,Close Ticket,2026-11-13 10:43:00+00:00,service_desk,it_operations,3.0,90.0,0.0,True
+ITSM-00015,Ticket Created,2026-11-09 01:48:00+00:00,portal_intake,it_operations,1.0,90.0,0.0,True
+ITSM-00015,Auto Classify,2026-11-09 01:49:00+00:00,triage_service,it_operations,1.5,90.0,0.0,True
+ITSM-00015,Assign L1 Support,2026-11-09 02:04:00+00:00,l1_queue,it_operations,8.0,90.0,0.0,True
+ITSM-00015,Diagnose Issue,2026-11-09 02:37:00+00:00,l1_engineer,it_operations,16.0,90.0,0.0,True
+ITSM-00015,Apply Fix,2026-11-09 02:55:00+00:00,ops_engineer,it_operations,18.0,90.0,0.0,True
+ITSM-00015,Close Ticket,2026-11-09 03:00:00+00:00,l1_engineer,it_operations,4.0,90.0,0.0,True
+ITSM-00016,Ticket Created,2026-11-12 21:17:00+00:00,portal_intake,it_operations,1.0,90.0,0.0,True
+ITSM-00016,Auto Classify,2026-11-12 21:22:00+00:00,triage_service,it_operations,1.5,90.0,0.0,True
+ITSM-00016,Assign L1 Support,2026-11-12 21:35:00+00:00,l1_queue,it_operations,8.0,90.0,0.0,True
+ITSM-00016,Diagnose Issue,2026-11-12 21:51:00+00:00,l1_engineer,it_operations,16.0,90.0,0.0,True
+ITSM-00016,Apply Fix,2026-11-12 22:05:00+00:00,ops_engineer,it_operations,18.0,90.0,0.0,True
+ITSM-00016,Verify Resolution,2026-11-12 22:28:00+00:00,qa_analyst,it_operations,12.0,90.0,0.0,True
+ITSM-00016,Close Ticket,2026-11-12 22:36:00+00:00,service_desk,it_operations,3.0,90.0,0.0,True
+ITSM-00017,Ticket Created,2026-11-05 00:16:00+00:00,portal_intake,it_operations,1.0,90.0,0.0,True
+ITSM-00017,Auto Classify,2026-11-05 00:17:00+00:00,triage_service,it_operations,1.5,90.0,0.0,True
+ITSM-00017,Assign L1 Support,2026-11-05 00:30:00+00:00,l1_queue,it_operations,8.0,90.0,0.0,True
+ITSM-00017,Diagnose Issue,2026-11-05 00:50:00+00:00,l1_engineer,it_operations,16.0,90.0,0.0,True
+ITSM-00017,Apply Fix,2026-11-05 01:15:00+00:00,ops_engineer,it_operations,18.0,90.0,0.0,True
+ITSM-00017,Verify Resolution,2026-11-05 01:27:00+00:00,qa_analyst,it_operations,12.0,90.0,0.0,True
+ITSM-00017,Close Ticket,2026-11-05 01:29:00+00:00,service_desk,it_operations,3.0,90.0,0.0,True
+ITSM-00018,Ticket Created,2026-11-09 14:16:00+00:00,portal_intake,it_operations,1.0,90.0,0.0,True
+ITSM-00018,Auto Classify,2026-11-09 14:18:00+00:00,triage_service,it_operations,1.5,90.0,0.0,True
+ITSM-00018,Assign L1 Support,2026-11-09 14:22:00+00:00,l1_queue,it_operations,8.0,90.0,0.0,True
+ITSM-00018,Diagnose Issue,2026-11-09 14:39:00+00:00,l1_engineer,it_operations,16.0,90.0,0.0,True
+ITSM-00018,Apply Fix,2026-11-09 15:07:00+00:00,ops_engineer,it_operations,18.0,90.0,0.0,True
+ITSM-00018,Verify Resolution,2026-11-09 15:21:00+00:00,qa_analyst,it_operations,12.0,90.0,0.0,True
+ITSM-00018,Close Ticket,2026-11-09 15:23:00+00:00,service_desk,it_operations,3.0,90.0,0.0,True
+ITSM-00019,Ticket Created,2026-11-12 09:27:00+00:00,portal_intake,it_operations,1.0,90.0,0.0,True
+ITSM-00019,Auto Classify,2026-11-12 09:29:00+00:00,triage_service,it_operations,1.5,90.0,0.0,True
+ITSM-00019,Assign L1 Support,2026-11-12 09:35:00+00:00,l1_queue,it_operations,8.0,90.0,0.0,True
+ITSM-00019,Diagnose Issue,2026-11-12 10:06:00+00:00,l1_engineer,it_operations,16.0,90.0,0.0,True
+ITSM-00019,Apply Fix,2026-11-12 10:31:00+00:00,ops_engineer,it_operations,18.0,90.0,0.0,True
+ITSM-00019,Verify Resolution,2026-11-12 11:00:00+00:00,qa_analyst,it_operations,12.0,90.0,0.0,True
+ITSM-00019,Close Ticket,2026-11-12 11:03:00+00:00,service_desk,it_operations,3.0,90.0,0.0,True
+ITSM-00020,Ticket Created,2026-11-07 08:46:00+00:00,portal_intake,it_operations,1.0,90.0,0.0,True
+ITSM-00020,Auto Classify,2026-11-07 08:51:00+00:00,triage_service,it_operations,1.5,90.0,0.0,True
+ITSM-00020,Assign L1 Support,2026-11-07 09:07:00+00:00,l1_queue,it_operations,8.0,90.0,0.0,True
+ITSM-00020,Diagnose Issue,2026-11-07 09:40:00+00:00,l1_engineer,it_operations,16.0,90.0,0.0,True
+ITSM-00020,Apply Fix,2026-11-07 10:12:00+00:00,ops_engineer,it_operations,18.0,90.0,0.0,True
+ITSM-00020,Verify Resolution,2026-11-07 10:30:00+00:00,qa_analyst,it_operations,12.0,90.0,0.0,True
+ITSM-00020,Close Ticket,2026-11-07 10:37:00+00:00,service_desk,it_operations,3.0,90.0,0.0,True
+ITSM-00021,Ticket Created,2026-11-08 10:16:00+00:00,portal_intake,it_operations,1.0,90.0,0.0,True
+ITSM-00021,Auto Classify,2026-11-08 10:20:00+00:00,triage_service,it_operations,1.5,90.0,0.0,True
+ITSM-00021,Assign L1 Support,2026-11-08 10:38:00+00:00,l1_queue,it_operations,8.0,90.0,0.0,True
+ITSM-00021,Diagnose Issue,2026-11-08 11:04:00+00:00,l1_engineer,it_operations,16.0,90.0,0.0,True
+ITSM-00021,Apply Fix,2026-11-08 11:28:00+00:00,ops_engineer,it_operations,18.0,90.0,0.0,True
+ITSM-00021,Verify Resolution,2026-11-08 11:43:00+00:00,qa_analyst,it_operations,12.0,90.0,0.0,True
+ITSM-00021,Close Ticket,2026-11-08 11:46:00+00:00,service_desk,it_operations,3.0,90.0,0.0,True
+ITSM-00022,Ticket Created,2026-11-06 10:45:00+00:00,portal_intake,it_operations,1.0,90.0,0.0,True
+ITSM-00022,Auto Classify,2026-11-06 10:47:00+00:00,triage_service,it_operations,1.5,90.0,0.0,True
+ITSM-00022,Assign L1 Support,2026-11-06 12:37:00+00:00,l1_queue,it_operations,8.0,90.0,0.0,True
+ITSM-00022,Diagnose Issue,2026-11-06 12:54:00+00:00,l1_engineer,it_operations,16.0,90.0,0.0,True
+ITSM-00022,Escalate L2,2026-11-06 14:15:00+00:00,l2_queue,it_operations,22.0,90.0,0.0,True
+ITSM-00022,Assign L1 Support,2026-11-06 14:39:00+00:00,l1_queue,it_operations,12.0,90.0,0.0,True
+ITSM-00022,Diagnose Issue,2026-11-06 15:16:00+00:00,l2_engineer,it_operations,25.0,90.0,0.0,True
+ITSM-00022,Apply Fix,2026-11-06 15:46:00+00:00,ops_engineer,it_operations,18.0,90.0,0.0,True
+ITSM-00022,Close Ticket,2026-11-06 15:49:00+00:00,l1_engineer,it_operations,4.0,90.0,0.0,True
+ITSM-00023,Ticket Created,2026-11-06 13:03:00+00:00,portal_intake,it_operations,1.0,90.0,0.0,True
+ITSM-00023,Auto Classify,2026-11-06 13:04:00+00:00,triage_service,it_operations,1.5,90.0,0.0,True
+ITSM-00023,Assign L1 Support,2026-11-06 14:44:00+00:00,l1_queue,it_operations,8.0,90.0,0.0,True
+ITSM-00023,Diagnose Issue,2026-11-06 15:01:00+00:00,l1_engineer,it_operations,16.0,90.0,0.0,True
+ITSM-00023,Escalate L2,2026-11-06 17:32:00+00:00,l2_queue,it_operations,22.0,90.0,0.0,True
+ITSM-00023,Assign L1 Support,2026-11-06 18:23:00+00:00,l1_queue,it_operations,12.0,90.0,0.0,True
+ITSM-00023,Diagnose Issue,2026-11-06 18:44:00+00:00,l2_engineer,it_operations,25.0,90.0,0.0,True
+ITSM-00023,Apply Fix,2026-11-06 19:11:00+00:00,ops_engineer,it_operations,18.0,90.0,0.0,True
+ITSM-00023,Close Ticket,2026-11-06 19:16:00+00:00,l1_engineer,it_operations,4.0,90.0,0.0,True
+ITSM-00024,Ticket Created,2026-11-14 07:53:00+00:00,portal_intake,it_operations,1.0,90.0,0.0,True
+ITSM-00024,Auto Classify,2026-11-14 07:57:00+00:00,triage_service,it_operations,1.5,90.0,0.0,True
+ITSM-00024,Assign L1 Support,2026-11-14 08:56:00+00:00,l1_queue,it_operations,8.0,90.0,0.0,True
+ITSM-00024,Diagnose Issue,2026-11-14 09:09:00+00:00,l1_engineer,it_operations,16.0,90.0,0.0,True
+ITSM-00024,Escalate L2,2026-11-14 10:53:00+00:00,l2_queue,it_operations,22.0,90.0,0.0,True
+ITSM-00024,Assign L1 Support,2026-11-14 11:40:00+00:00,l1_queue,it_operations,12.0,90.0,0.0,True
+ITSM-00024,Diagnose Issue,2026-11-14 12:06:00+00:00,l2_engineer,it_operations,25.0,90.0,0.0,True
+ITSM-00024,Apply Fix,2026-11-14 12:29:00+00:00,ops_engineer,it_operations,18.0,90.0,0.0,True
+ITSM-00024,Verify Resolution,2026-11-14 12:54:00+00:00,qa_analyst,it_operations,12.0,90.0,0.0,True
+ITSM-00024,Close Ticket,2026-11-14 12:59:00+00:00,service_desk,it_operations,3.0,90.0,0.0,True
+ITSM-00025,Ticket Created,2026-11-02 13:36:00+00:00,portal_intake,it_operations,1.0,90.0,0.0,True
+ITSM-00025,Auto Classify,2026-11-02 13:37:00+00:00,triage_service,it_operations,1.5,90.0,0.0,True
+ITSM-00025,Assign L1 Support,2026-11-02 13:47:00+00:00,l1_queue,it_operations,8.0,90.0,0.0,True
+ITSM-00025,Diagnose Issue,2026-11-02 14:20:00+00:00,l1_engineer,it_operations,16.0,90.0,0.0,True
+ITSM-00025,Apply Fix,2026-11-02 14:40:00+00:00,ops_engineer,it_operations,18.0,90.0,0.0,True
+ITSM-00025,Verify Resolution,2026-11-02 15:17:00+00:00,qa_analyst,it_operations,12.0,90.0,0.0,True
+ITSM-00025,Close Ticket,2026-11-02 15:25:00+00:00,service_desk,it_operations,3.0,90.0,0.0,True
+ITSM-00026,Ticket Created,2026-11-03 19:42:00+00:00,portal_intake,it_operations,1.0,90.0,0.0,True
+ITSM-00026,Auto Classify,2026-11-03 19:44:00+00:00,triage_service,it_operations,1.5,90.0,0.0,True
+ITSM-00026,Assign L1 Support,2026-11-03 21:13:00+00:00,l1_queue,it_operations,8.0,90.0,0.0,True
+ITSM-00026,Diagnose Issue,2026-11-03 21:28:00+00:00,l1_engineer,it_operations,16.0,90.0,0.0,True
+ITSM-00026,Escalate L2,2026-11-03 23:59:00+00:00,l2_queue,it_operations,22.0,90.0,0.0,True
+ITSM-00026,Assign L1 Support,2026-11-04 00:48:00+00:00,l1_queue,it_operations,12.0,90.0,0.0,True
+ITSM-00026,Diagnose Issue,2026-11-04 01:10:00+00:00,l2_engineer,it_operations,25.0,90.0,0.0,True
+ITSM-00026,Apply Fix,2026-11-04 01:22:00+00:00,ops_engineer,it_operations,18.0,90.0,0.0,True
+ITSM-00026,Verify Resolution,2026-11-04 01:48:00+00:00,qa_analyst,it_operations,12.0,90.0,0.0,True
+ITSM-00026,Close Ticket,2026-11-04 01:56:00+00:00,service_desk,it_operations,3.0,90.0,0.0,True
+ITSM-00027,Ticket Created,2026-11-13 20:36:00+00:00,portal_intake,it_operations,1.0,90.0,0.0,True
+ITSM-00027,Auto Classify,2026-11-13 20:37:00+00:00,triage_service,it_operations,1.5,90.0,0.0,True
+ITSM-00027,Assign L1 Support,2026-11-13 20:42:00+00:00,l1_queue,it_operations,8.0,90.0,0.0,True
+ITSM-00027,Diagnose Issue,2026-11-13 21:16:00+00:00,l1_engineer,it_operations,16.0,90.0,0.0,True
+ITSM-00027,Apply Fix,2026-11-13 21:33:00+00:00,ops_engineer,it_operations,18.0,90.0,0.0,True
+ITSM-00027,Close Ticket,2026-11-13 21:38:00+00:00,l1_engineer,it_operations,4.0,90.0,0.0,True
+ITSM-00028,Ticket Created,2026-11-10 13:59:00+00:00,portal_intake,it_operations,1.0,90.0,0.0,True
+ITSM-00028,Auto Classify,2026-11-10 14:00:00+00:00,triage_service,it_operations,1.5,90.0,0.0,True
+ITSM-00028,Assign L1 Support,2026-11-10 14:56:00+00:00,l1_queue,it_operations,8.0,90.0,0.0,True
+ITSM-00028,Diagnose Issue,2026-11-10 15:18:00+00:00,l1_engineer,it_operations,16.0,90.0,0.0,True
+ITSM-00028,Escalate L2,2026-11-10 16:38:00+00:00,l2_queue,it_operations,22.0,90.0,0.0,True
+ITSM-00028,Assign L1 Support,2026-11-10 17:22:00+00:00,l1_queue,it_operations,12.0,90.0,0.0,True
+ITSM-00028,Diagnose Issue,2026-11-10 17:45:00+00:00,l2_engineer,it_operations,25.0,90.0,0.0,True
+ITSM-00028,Apply Fix,2026-11-10 18:20:00+00:00,ops_engineer,it_operations,18.0,90.0,0.0,True
+ITSM-00028,Verify Resolution,2026-11-10 18:57:00+00:00,qa_analyst,it_operations,12.0,90.0,0.0,True
+ITSM-00028,Close Ticket,2026-11-10 19:02:00+00:00,service_desk,it_operations,3.0,90.0,0.0,True
+ITSM-00029,Ticket Created,2026-11-07 19:50:00+00:00,portal_intake,it_operations,1.0,90.0,0.0,True
+ITSM-00029,Auto Classify,2026-11-07 19:54:00+00:00,triage_service,it_operations,1.5,90.0,0.0,True
+ITSM-00029,Assign L1 Support,2026-11-07 20:00:00+00:00,l1_queue,it_operations,8.0,90.0,0.0,True
+ITSM-00029,Diagnose Issue,2026-11-07 20:16:00+00:00,l1_engineer,it_operations,16.0,90.0,0.0,True
+ITSM-00029,Apply Fix,2026-11-07 20:35:00+00:00,ops_engineer,it_operations,18.0,90.0,0.0,True
+ITSM-00029,Verify Resolution,2026-11-07 20:53:00+00:00,qa_analyst,it_operations,12.0,90.0,0.0,True
+ITSM-00029,Close Ticket,2026-11-07 20:55:00+00:00,service_desk,it_operations,3.0,90.0,0.0,True
+ITSM-00030,Ticket Created,2026-11-14 12:20:00+00:00,portal_intake,it_operations,1.0,90.0,0.0,True
+ITSM-00030,Auto Classify,2026-11-14 12:21:00+00:00,triage_service,it_operations,1.5,90.0,0.0,True
+ITSM-00030,Assign L1 Support,2026-11-14 13:02:00+00:00,l1_queue,it_operations,8.0,90.0,0.0,True
+ITSM-00030,Diagnose Issue,2026-11-14 13:30:00+00:00,l1_engineer,it_operations,16.0,90.0,0.0,True
+ITSM-00030,Escalate L2,2026-11-14 16:52:00+00:00,l2_queue,it_operations,22.0,90.0,0.0,True
+ITSM-00030,Assign L1 Support,2026-11-14 17:44:00+00:00,l1_queue,it_operations,12.0,90.0,0.0,True
+ITSM-00030,Diagnose Issue,2026-11-14 18:28:00+00:00,l2_engineer,it_operations,25.0,90.0,0.0,True
+ITSM-00030,Apply Fix,2026-11-14 18:54:00+00:00,ops_engineer,it_operations,18.0,90.0,0.0,True
+ITSM-00030,Verify Resolution,2026-11-14 19:11:00+00:00,qa_analyst,it_operations,12.0,90.0,0.0,True
+ITSM-00030,Close Ticket,2026-11-14 19:13:00+00:00,service_desk,it_operations,3.0,90.0,0.0,True
+ITSM-00031,Ticket Created,2026-11-12 21:23:00+00:00,portal_intake,it_operations,1.0,90.0,0.0,True
+ITSM-00031,Auto Classify,2026-11-12 21:24:00+00:00,triage_service,it_operations,1.5,90.0,0.0,True
+ITSM-00031,Assign L1 Support,2026-11-12 23:25:00+00:00,l1_queue,it_operations,8.0,90.0,0.0,True
+ITSM-00031,Diagnose Issue,2026-11-12 23:42:00+00:00,l1_engineer,it_operations,16.0,90.0,0.0,True
+ITSM-00031,Escalate L2,2026-11-13 02:45:00+00:00,l2_queue,it_operations,22.0,90.0,0.0,True
+ITSM-00031,Assign L1 Support,2026-11-13 03:12:00+00:00,l1_queue,it_operations,12.0,90.0,0.0,True
+ITSM-00031,Diagnose Issue,2026-11-13 03:57:00+00:00,l2_engineer,it_operations,25.0,90.0,0.0,True
+ITSM-00031,Apply Fix,2026-11-13 04:25:00+00:00,ops_engineer,it_operations,18.0,90.0,0.0,True
+ITSM-00031,Close Ticket,2026-11-13 04:31:00+00:00,l1_engineer,it_operations,4.0,90.0,0.0,True
+ITSM-00032,Ticket Created,2026-11-14 12:12:00+00:00,portal_intake,it_operations,1.0,90.0,0.0,True
+ITSM-00032,Auto Classify,2026-11-14 12:17:00+00:00,triage_service,it_operations,1.5,90.0,0.0,True
+ITSM-00032,Assign L1 Support,2026-11-14 12:30:00+00:00,l1_queue,it_operations,8.0,90.0,0.0,True
+ITSM-00032,Diagnose Issue,2026-11-14 12:56:00+00:00,l1_engineer,it_operations,16.0,90.0,0.0,True
+ITSM-00032,Apply Fix,2026-11-14 13:16:00+00:00,ops_engineer,it_operations,18.0,90.0,0.0,True
+ITSM-00032,Verify Resolution,2026-11-14 13:36:00+00:00,qa_analyst,it_operations,12.0,90.0,0.0,True
+ITSM-00032,Close Ticket,2026-11-14 13:39:00+00:00,service_desk,it_operations,3.0,90.0,0.0,True
+ITSM-00033,Ticket Created,2026-11-08 11:38:00+00:00,portal_intake,it_operations,1.0,90.0,0.0,True
+ITSM-00033,Auto Classify,2026-11-08 11:41:00+00:00,triage_service,it_operations,1.5,90.0,0.0,True
+ITSM-00033,Assign L1 Support,2026-11-08 11:52:00+00:00,l1_queue,it_operations,8.0,90.0,0.0,True
+ITSM-00033,Diagnose Issue,2026-11-08 12:12:00+00:00,l1_engineer,it_operations,16.0,90.0,0.0,True
+ITSM-00033,Apply Fix,2026-11-08 12:46:00+00:00,ops_engineer,it_operations,18.0,90.0,0.0,True
+ITSM-00033,Verify Resolution,2026-11-08 13:00:00+00:00,qa_analyst,it_operations,12.0,90.0,0.0,True
+ITSM-00033,Close Ticket,2026-11-08 13:02:00+00:00,service_desk,it_operations,3.0,90.0,0.0,True
+ITSM-00034,Ticket Created,2026-11-11 18:18:00+00:00,portal_intake,it_operations,1.0,90.0,0.0,True
+ITSM-00034,Auto Classify,2026-11-11 18:19:00+00:00,triage_service,it_operations,1.5,90.0,0.0,True
+ITSM-00034,Assign L1 Support,2026-11-11 18:31:00+00:00,l1_queue,it_operations,8.0,90.0,0.0,True
+ITSM-00034,Diagnose Issue,2026-11-11 18:47:00+00:00,l1_engineer,it_operations,16.0,90.0,0.0,True
+ITSM-00034,Apply Fix,2026-11-11 19:13:00+00:00,ops_engineer,it_operations,18.0,90.0,0.0,True
+ITSM-00034,Verify Resolution,2026-11-11 19:33:00+00:00,qa_analyst,it_operations,12.0,90.0,0.0,True
+ITSM-00034,Close Ticket,2026-11-11 19:36:00+00:00,service_desk,it_operations,3.0,90.0,0.0,True
+ITSM-00035,Ticket Created,2026-11-09 06:38:00+00:00,portal_intake,it_operations,1.0,90.0,0.0,True
+ITSM-00035,Auto Classify,2026-11-09 06:41:00+00:00,triage_service,it_operations,1.5,90.0,0.0,True
+ITSM-00035,Assign L1 Support,2026-11-09 06:47:00+00:00,l1_queue,it_operations,8.0,90.0,0.0,True
+ITSM-00035,Diagnose Issue,2026-11-09 07:11:00+00:00,l1_engineer,it_operations,16.0,90.0,0.0,True
+ITSM-00035,Apply Fix,2026-11-09 07:38:00+00:00,ops_engineer,it_operations,18.0,90.0,0.0,True
+ITSM-00035,Verify Resolution,2026-11-09 08:12:00+00:00,qa_analyst,it_operations,12.0,90.0,0.0,True
+ITSM-00035,Close Ticket,2026-11-09 08:16:00+00:00,service_desk,it_operations,3.0,90.0,0.0,True
+ITSM-00036,Ticket Created,2026-11-15 06:06:00+00:00,portal_intake,it_operations,1.0,90.0,0.0,True
+ITSM-00036,Auto Classify,2026-11-15 06:07:00+00:00,triage_service,it_operations,1.5,90.0,0.0,True
+ITSM-00036,Assign L1 Support,2026-11-15 06:21:00+00:00,l1_queue,it_operations,8.0,90.0,0.0,True
+ITSM-00036,Diagnose Issue,2026-11-15 06:48:00+00:00,l1_engineer,it_operations,16.0,90.0,0.0,True
+ITSM-00036,Apply Fix,2026-11-15 07:07:00+00:00,ops_engineer,it_operations,18.0,90.0,0.0,True
+ITSM-00036,Verify Resolution,2026-11-15 07:40:00+00:00,qa_analyst,it_operations,12.0,90.0,0.0,True
+ITSM-00036,Close Ticket,2026-11-15 07:42:00+00:00,service_desk,it_operations,3.0,90.0,0.0,True
+ITSM-00037,Ticket Created,2026-11-04 09:23:00+00:00,portal_intake,it_operations,1.0,90.0,0.0,True
+ITSM-00037,Auto Classify,2026-11-04 09:28:00+00:00,triage_service,it_operations,1.5,90.0,0.0,True
+ITSM-00037,Assign L1 Support,2026-11-04 09:34:00+00:00,l1_queue,it_operations,8.0,90.0,0.0,True
+ITSM-00037,Diagnose Issue,2026-11-04 09:52:00+00:00,l1_engineer,it_operations,16.0,90.0,0.0,True
+ITSM-00037,Apply Fix,2026-11-04 10:11:00+00:00,ops_engineer,it_operations,18.0,90.0,0.0,True
+ITSM-00037,Verify Resolution,2026-11-04 10:42:00+00:00,qa_analyst,it_operations,12.0,90.0,0.0,True
+ITSM-00037,Close Ticket,2026-11-04 10:45:00+00:00,service_desk,it_operations,3.0,90.0,0.0,True
+ITSM-00038,Ticket Created,2026-11-09 03:17:00+00:00,portal_intake,it_operations,1.0,90.0,0.0,True
+ITSM-00038,Auto Classify,2026-11-09 03:22:00+00:00,triage_service,it_operations,1.5,90.0,0.0,True
+ITSM-00038,Assign L1 Support,2026-11-09 03:33:00+00:00,l1_queue,it_operations,8.0,90.0,0.0,True
+ITSM-00038,Diagnose Issue,2026-11-09 03:51:00+00:00,l1_engineer,it_operations,16.0,90.0,0.0,True
+ITSM-00038,Apply Fix,2026-11-09 04:02:00+00:00,ops_engineer,it_operations,18.0,90.0,0.0,True
+ITSM-00038,Verify Resolution,2026-11-09 04:16:00+00:00,qa_analyst,it_operations,12.0,90.0,0.0,True
+ITSM-00038,Close Ticket,2026-11-09 04:23:00+00:00,service_desk,it_operations,3.0,90.0,0.0,True
+ITSM-00039,Ticket Created,2026-11-10 23:21:00+00:00,portal_intake,it_operations,1.0,90.0,0.0,True
+ITSM-00039,Auto Classify,2026-11-10 23:23:00+00:00,triage_service,it_operations,1.5,90.0,0.0,True
+ITSM-00039,Assign L1 Support,2026-11-11 01:19:00+00:00,l1_queue,it_operations,8.0,90.0,0.0,True
+ITSM-00039,Diagnose Issue,2026-11-11 01:37:00+00:00,l1_engineer,it_operations,16.0,90.0,0.0,True
+ITSM-00039,Escalate L2,2026-11-11 03:38:00+00:00,l2_queue,it_operations,22.0,90.0,0.0,True
+ITSM-00039,Assign L1 Support,2026-11-11 04:26:00+00:00,l1_queue,it_operations,12.0,90.0,0.0,True
+ITSM-00039,Diagnose Issue,2026-11-11 04:58:00+00:00,l2_engineer,it_operations,25.0,90.0,0.0,True
+ITSM-00039,Apply Fix,2026-11-11 05:30:00+00:00,ops_engineer,it_operations,18.0,90.0,0.0,True
+ITSM-00039,Verify Resolution,2026-11-11 05:55:00+00:00,qa_analyst,it_operations,12.0,90.0,0.0,True
+ITSM-00039,Close Ticket,2026-11-11 06:01:00+00:00,service_desk,it_operations,3.0,90.0,0.0,True
+ITSM-00040,Ticket Created,2026-11-01 13:19:00+00:00,portal_intake,it_operations,1.0,90.0,0.0,True
+ITSM-00040,Auto Classify,2026-11-01 13:21:00+00:00,triage_service,it_operations,1.5,90.0,0.0,True
+ITSM-00040,Assign L1 Support,2026-11-01 13:33:00+00:00,l1_queue,it_operations,8.0,90.0,0.0,True
+ITSM-00040,Diagnose Issue,2026-11-01 13:44:00+00:00,l1_engineer,it_operations,16.0,90.0,0.0,True
+ITSM-00040,Apply Fix,2026-11-01 14:05:00+00:00,ops_engineer,it_operations,18.0,90.0,0.0,True
+ITSM-00040,Close Ticket,2026-11-01 14:10:00+00:00,l1_engineer,it_operations,4.0,90.0,0.0,True
+ITSM-00041,Ticket Created,2026-11-11 02:44:00+00:00,portal_intake,it_operations,1.0,90.0,0.0,True
+ITSM-00041,Auto Classify,2026-11-11 02:47:00+00:00,triage_service,it_operations,1.5,90.0,0.0,True
+ITSM-00041,Assign L1 Support,2026-11-11 03:48:00+00:00,l1_queue,it_operations,8.0,90.0,0.0,True
+ITSM-00041,Diagnose Issue,2026-11-11 04:19:00+00:00,l1_engineer,it_operations,16.0,90.0,0.0,True
+ITSM-00041,Escalate L2,2026-11-11 06:42:00+00:00,l2_queue,it_operations,22.0,90.0,0.0,True
+ITSM-00041,Assign L1 Support,2026-11-11 07:08:00+00:00,l1_queue,it_operations,12.0,90.0,0.0,True
+ITSM-00041,Diagnose Issue,2026-11-11 07:34:00+00:00,l2_engineer,it_operations,25.0,90.0,0.0,True
+ITSM-00041,Apply Fix,2026-11-11 08:01:00+00:00,ops_engineer,it_operations,18.0,90.0,0.0,True
+ITSM-00041,Close Ticket,2026-11-11 08:10:00+00:00,l1_engineer,it_operations,4.0,90.0,0.0,True
+ITSM-00042,Ticket Created,2026-11-04 20:25:00+00:00,portal_intake,it_operations,1.0,90.0,0.0,True
+ITSM-00042,Auto Classify,2026-11-04 20:27:00+00:00,triage_service,it_operations,1.5,90.0,0.0,True
+ITSM-00042,Assign L1 Support,2026-11-04 22:54:00+00:00,l1_queue,it_operations,8.0,90.0,0.0,True
+ITSM-00042,Diagnose Issue,2026-11-04 23:17:00+00:00,l1_engineer,it_operations,16.0,90.0,0.0,True
+ITSM-00042,Escalate L2,2026-11-05 00:43:00+00:00,l2_queue,it_operations,22.0,90.0,0.0,True
+ITSM-00042,Assign L1 Support,2026-11-05 01:14:00+00:00,l1_queue,it_operations,12.0,90.0,0.0,True
+ITSM-00042,Diagnose Issue,2026-11-05 01:52:00+00:00,l2_engineer,it_operations,25.0,90.0,0.0,True
+ITSM-00042,Apply Fix,2026-11-05 02:12:00+00:00,ops_engineer,it_operations,18.0,90.0,0.0,True
+ITSM-00042,Verify Resolution,2026-11-05 02:49:00+00:00,qa_analyst,it_operations,12.0,90.0,0.0,True
+ITSM-00042,Close Ticket,2026-11-05 02:54:00+00:00,service_desk,it_operations,3.0,90.0,0.0,True
+ITSM-00043,Ticket Created,2026-11-06 23:32:00+00:00,portal_intake,it_operations,1.0,90.0,0.0,True
+ITSM-00043,Auto Classify,2026-11-06 23:36:00+00:00,triage_service,it_operations,1.5,90.0,0.0,True
+ITSM-00043,Assign L1 Support,2026-11-06 23:53:00+00:00,l1_queue,it_operations,8.0,90.0,0.0,True
+ITSM-00043,Diagnose Issue,2026-11-07 00:04:00+00:00,l1_engineer,it_operations,16.0,90.0,0.0,True
+ITSM-00043,Apply Fix,2026-11-07 00:29:00+00:00,ops_engineer,it_operations,18.0,90.0,0.0,True
+ITSM-00043,Verify Resolution,2026-11-07 00:48:00+00:00,qa_analyst,it_operations,12.0,90.0,0.0,True
+ITSM-00043,Close Ticket,2026-11-07 00:51:00+00:00,service_desk,it_operations,3.0,90.0,0.0,True
+ITSM-00044,Ticket Created,2026-11-11 19:24:00+00:00,portal_intake,it_operations,1.0,90.0,0.0,True
+ITSM-00044,Auto Classify,2026-11-11 19:26:00+00:00,triage_service,it_operations,1.5,90.0,0.0,True
+ITSM-00044,Assign L1 Support,2026-11-11 19:30:00+00:00,l1_queue,it_operations,8.0,90.0,0.0,True
+ITSM-00044,Diagnose Issue,2026-11-11 20:01:00+00:00,l1_engineer,it_operations,16.0,90.0,0.0,True
+ITSM-00044,Apply Fix,2026-11-11 20:17:00+00:00,ops_engineer,it_operations,18.0,90.0,0.0,True
+ITSM-00044,Verify Resolution,2026-11-11 20:41:00+00:00,qa_analyst,it_operations,12.0,90.0,0.0,True
+ITSM-00044,Close Ticket,2026-11-11 20:45:00+00:00,service_desk,it_operations,3.0,90.0,0.0,True
+ITSM-00045,Ticket Created,2026-11-07 16:11:00+00:00,portal_intake,it_operations,1.0,90.0,0.0,True
+ITSM-00045,Auto Classify,2026-11-07 16:14:00+00:00,triage_service,it_operations,1.5,90.0,0.0,True
+ITSM-00045,Assign L1 Support,2026-11-07 16:28:00+00:00,l1_queue,it_operations,8.0,90.0,0.0,True
+ITSM-00045,Diagnose Issue,2026-11-07 16:54:00+00:00,l1_engineer,it_operations,16.0,90.0,0.0,True
+ITSM-00045,Apply Fix,2026-11-07 17:16:00+00:00,ops_engineer,it_operations,18.0,90.0,0.0,True
+ITSM-00045,Verify Resolution,2026-11-07 17:49:00+00:00,qa_analyst,it_operations,12.0,90.0,0.0,True
+ITSM-00045,Close Ticket,2026-11-07 17:57:00+00:00,service_desk,it_operations,3.0,90.0,0.0,True
+ITSM-00046,Ticket Created,2026-11-13 12:52:00+00:00,portal_intake,it_operations,1.0,90.0,0.0,True
+ITSM-00046,Auto Classify,2026-11-13 12:54:00+00:00,triage_service,it_operations,1.5,90.0,0.0,True
+ITSM-00046,Assign L1 Support,2026-11-13 14:43:00+00:00,l1_queue,it_operations,8.0,90.0,0.0,True
+ITSM-00046,Diagnose Issue,2026-11-13 15:01:00+00:00,l1_engineer,it_operations,16.0,90.0,0.0,True
+ITSM-00046,Escalate L2,2026-11-13 16:30:00+00:00,l2_queue,it_operations,22.0,90.0,0.0,True
+ITSM-00046,Assign L1 Support,2026-11-13 16:56:00+00:00,l1_queue,it_operations,12.0,90.0,0.0,True
+ITSM-00046,Diagnose Issue,2026-11-13 17:30:00+00:00,l2_engineer,it_operations,25.0,90.0,0.0,True
+ITSM-00046,Apply Fix,2026-11-13 17:53:00+00:00,ops_engineer,it_operations,18.0,90.0,0.0,True
+ITSM-00046,Verify Resolution,2026-11-13 18:16:00+00:00,qa_analyst,it_operations,12.0,90.0,0.0,True
+ITSM-00046,Close Ticket,2026-11-13 18:23:00+00:00,service_desk,it_operations,3.0,90.0,0.0,True
+ITSM-00047,Ticket Created,2026-11-08 11:19:00+00:00,portal_intake,it_operations,1.0,90.0,0.0,True
+ITSM-00047,Auto Classify,2026-11-08 11:23:00+00:00,triage_service,it_operations,1.5,90.0,0.0,True
+ITSM-00047,Assign L1 Support,2026-11-08 11:41:00+00:00,l1_queue,it_operations,8.0,90.0,0.0,True
+ITSM-00047,Diagnose Issue,2026-11-08 12:09:00+00:00,l1_engineer,it_operations,16.0,90.0,0.0,True
+ITSM-00047,Apply Fix,2026-11-08 12:25:00+00:00,ops_engineer,it_operations,18.0,90.0,0.0,True
+ITSM-00047,Verify Resolution,2026-11-08 12:45:00+00:00,qa_analyst,it_operations,12.0,90.0,0.0,True
+ITSM-00047,Close Ticket,2026-11-08 12:47:00+00:00,service_desk,it_operations,3.0,90.0,0.0,True
+ITSM-00048,Ticket Created,2026-11-11 06:11:00+00:00,portal_intake,it_operations,1.0,90.0,0.0,True
+ITSM-00048,Auto Classify,2026-11-11 06:13:00+00:00,triage_service,it_operations,1.5,90.0,0.0,True
+ITSM-00048,Assign L1 Support,2026-11-11 06:22:00+00:00,l1_queue,it_operations,8.0,90.0,0.0,True
+ITSM-00048,Diagnose Issue,2026-11-11 06:45:00+00:00,l1_engineer,it_operations,16.0,90.0,0.0,True
+ITSM-00048,Apply Fix,2026-11-11 06:57:00+00:00,ops_engineer,it_operations,18.0,90.0,0.0,True
+ITSM-00048,Close Ticket,2026-11-11 07:05:00+00:00,l1_engineer,it_operations,4.0,90.0,0.0,True
+ITSM-00049,Ticket Created,2026-11-08 11:28:00+00:00,portal_intake,it_operations,1.0,90.0,0.0,True
+ITSM-00049,Auto Classify,2026-11-08 11:33:00+00:00,triage_service,it_operations,1.5,90.0,0.0,True
+ITSM-00049,Assign L1 Support,2026-11-08 12:47:00+00:00,l1_queue,it_operations,8.0,90.0,0.0,True
+ITSM-00049,Diagnose Issue,2026-11-08 13:18:00+00:00,l1_engineer,it_operations,16.0,90.0,0.0,True
+ITSM-00049,Escalate L2,2026-11-08 16:22:00+00:00,l2_queue,it_operations,22.0,90.0,0.0,True
+ITSM-00049,Assign L1 Support,2026-11-08 17:02:00+00:00,l1_queue,it_operations,12.0,90.0,0.0,True
+ITSM-00049,Diagnose Issue,2026-11-08 17:29:00+00:00,l2_engineer,it_operations,25.0,90.0,0.0,True
+ITSM-00049,Apply Fix,2026-11-08 18:01:00+00:00,ops_engineer,it_operations,18.0,90.0,0.0,True
+ITSM-00049,Verify Resolution,2026-11-08 18:22:00+00:00,qa_analyst,it_operations,12.0,90.0,0.0,True
+ITSM-00049,Close Ticket,2026-11-08 18:28:00+00:00,service_desk,it_operations,3.0,90.0,0.0,True
+ITSM-00050,Ticket Created,2026-11-04 05:32:00+00:00,portal_intake,it_operations,1.0,90.0,0.0,True
+ITSM-00050,Auto Classify,2026-11-04 05:34:00+00:00,triage_service,it_operations,1.5,90.0,0.0,True
+ITSM-00050,Assign L1 Support,2026-11-04 05:47:00+00:00,l1_queue,it_operations,8.0,90.0,0.0,True
+ITSM-00050,Diagnose Issue,2026-11-04 06:15:00+00:00,l1_engineer,it_operations,16.0,90.0,0.0,True
+ITSM-00050,Apply Fix,2026-11-04 06:34:00+00:00,ops_engineer,it_operations,18.0,90.0,0.0,True
+ITSM-00050,Verify Resolution,2026-11-04 06:58:00+00:00,qa_analyst,it_operations,12.0,90.0,0.0,True
+ITSM-00050,Close Ticket,2026-11-04 07:04:00+00:00,service_desk,it_operations,3.0,90.0,0.0,True
+ITSM-00051,Ticket Created,2026-11-01 08:16:00+00:00,portal_intake,it_operations,1.0,90.0,0.0,True
+ITSM-00051,Auto Classify,2026-11-01 08:21:00+00:00,triage_service,it_operations,1.5,90.0,0.0,True
+ITSM-00051,Assign L1 Support,2026-11-01 10:19:00+00:00,l1_queue,it_operations,8.0,90.0,0.0,True
+ITSM-00051,Diagnose Issue,2026-11-01 10:39:00+00:00,l1_engineer,it_operations,16.0,90.0,0.0,True
+ITSM-00051,Escalate L2,2026-11-01 13:58:00+00:00,l2_queue,it_operations,22.0,90.0,0.0,True
+ITSM-00051,Assign L1 Support,2026-11-01 14:46:00+00:00,l1_queue,it_operations,12.0,90.0,0.0,True
+ITSM-00051,Diagnose Issue,2026-11-01 15:15:00+00:00,l2_engineer,it_operations,25.0,90.0,0.0,True
+ITSM-00051,Apply Fix,2026-11-01 15:46:00+00:00,ops_engineer,it_operations,18.0,90.0,0.0,True
+ITSM-00051,Verify Resolution,2026-11-01 16:04:00+00:00,qa_analyst,it_operations,12.0,90.0,0.0,True
+ITSM-00051,Close Ticket,2026-11-01 16:10:00+00:00,service_desk,it_operations,3.0,90.0,0.0,True
+ITSM-00052,Ticket Created,2026-11-12 02:28:00+00:00,portal_intake,it_operations,1.0,90.0,0.0,True
+ITSM-00052,Auto Classify,2026-11-12 02:30:00+00:00,triage_service,it_operations,1.5,90.0,0.0,True
+ITSM-00052,Assign L1 Support,2026-11-12 02:44:00+00:00,l1_queue,it_operations,8.0,90.0,0.0,True
+ITSM-00052,Diagnose Issue,2026-11-12 02:56:00+00:00,l1_engineer,it_operations,16.0,90.0,0.0,True
+ITSM-00052,Apply Fix,2026-11-12 03:15:00+00:00,ops_engineer,it_operations,18.0,90.0,0.0,True
+ITSM-00052,Verify Resolution,2026-11-12 03:43:00+00:00,qa_analyst,it_operations,12.0,90.0,0.0,True
+ITSM-00052,Close Ticket,2026-11-12 03:50:00+00:00,service_desk,it_operations,3.0,90.0,0.0,True
+ITSM-00053,Ticket Created,2026-11-08 23:04:00+00:00,portal_intake,it_operations,1.0,90.0,0.0,True
+ITSM-00053,Auto Classify,2026-11-08 23:07:00+00:00,triage_service,it_operations,1.5,90.0,0.0,True
+ITSM-00053,Assign L1 Support,2026-11-08 23:14:00+00:00,l1_queue,it_operations,8.0,90.0,0.0,True
+ITSM-00053,Diagnose Issue,2026-11-08 23:49:00+00:00,l1_engineer,it_operations,16.0,90.0,0.0,True
+ITSM-00053,Apply Fix,2026-11-09 00:05:00+00:00,ops_engineer,it_operations,18.0,90.0,0.0,True
+ITSM-00053,Close Ticket,2026-11-09 00:10:00+00:00,l1_engineer,it_operations,4.0,90.0,0.0,True
+ITSM-00054,Ticket Created,2026-11-01 21:23:00+00:00,portal_intake,it_operations,1.0,90.0,0.0,True
+ITSM-00054,Auto Classify,2026-11-01 21:24:00+00:00,triage_service,it_operations,1.5,90.0,0.0,True
+ITSM-00054,Assign L1 Support,2026-11-01 21:35:00+00:00,l1_queue,it_operations,8.0,90.0,0.0,True
+ITSM-00054,Diagnose Issue,2026-11-01 21:58:00+00:00,l1_engineer,it_operations,16.0,90.0,0.0,True
+ITSM-00054,Apply Fix,2026-11-01 22:28:00+00:00,ops_engineer,it_operations,18.0,90.0,0.0,True
+ITSM-00054,Close Ticket,2026-11-01 22:34:00+00:00,l1_engineer,it_operations,4.0,90.0,0.0,True
+ITSM-00055,Ticket Created,2026-11-10 01:45:00+00:00,portal_intake,it_operations,1.0,90.0,0.0,True
+ITSM-00055,Auto Classify,2026-11-10 01:46:00+00:00,triage_service,it_operations,1.5,90.0,0.0,True
+ITSM-00055,Assign L1 Support,2026-11-10 04:15:00+00:00,l1_queue,it_operations,8.0,90.0,0.0,True
+ITSM-00055,Diagnose Issue,2026-11-10 04:49:00+00:00,l1_engineer,it_operations,16.0,90.0,0.0,True
+ITSM-00055,Escalate L2,2026-11-10 06:36:00+00:00,l2_queue,it_operations,22.0,90.0,0.0,True
+ITSM-00055,Assign L1 Support,2026-11-10 07:23:00+00:00,l1_queue,it_operations,12.0,90.0,0.0,True
+ITSM-00055,Diagnose Issue,2026-11-10 07:45:00+00:00,l2_engineer,it_operations,25.0,90.0,0.0,True
+ITSM-00055,Apply Fix,2026-11-10 08:00:00+00:00,ops_engineer,it_operations,18.0,90.0,0.0,True
+ITSM-00055,Verify Resolution,2026-11-10 08:37:00+00:00,qa_analyst,it_operations,12.0,90.0,0.0,True
+ITSM-00055,Close Ticket,2026-11-10 08:44:00+00:00,service_desk,it_operations,3.0,90.0,0.0,True
+ITSM-00056,Ticket Created,2026-11-13 02:53:00+00:00,portal_intake,it_operations,1.0,90.0,0.0,True
+ITSM-00056,Auto Classify,2026-11-13 02:57:00+00:00,triage_service,it_operations,1.5,90.0,0.0,True
+ITSM-00056,Assign L1 Support,2026-11-13 03:03:00+00:00,l1_queue,it_operations,8.0,90.0,0.0,True
+ITSM-00056,Diagnose Issue,2026-11-13 03:38:00+00:00,l1_engineer,it_operations,16.0,90.0,0.0,True
+ITSM-00056,Apply Fix,2026-11-13 04:02:00+00:00,ops_engineer,it_operations,18.0,90.0,0.0,True
+ITSM-00056,Verify Resolution,2026-11-13 04:35:00+00:00,qa_analyst,it_operations,12.0,90.0,0.0,True
+ITSM-00056,Close Ticket,2026-11-13 04:41:00+00:00,service_desk,it_operations,3.0,90.0,0.0,True
+ITSM-00057,Ticket Created,2026-11-14 01:16:00+00:00,portal_intake,it_operations,1.0,90.0,0.0,True
+ITSM-00057,Auto Classify,2026-11-14 01:21:00+00:00,triage_service,it_operations,1.5,90.0,0.0,True
+ITSM-00057,Assign L1 Support,2026-11-14 01:38:00+00:00,l1_queue,it_operations,8.0,90.0,0.0,True
+ITSM-00057,Diagnose Issue,2026-11-14 02:11:00+00:00,l1_engineer,it_operations,16.0,90.0,0.0,True
+ITSM-00057,Apply Fix,2026-11-14 02:37:00+00:00,ops_engineer,it_operations,18.0,90.0,0.0,True
+ITSM-00057,Verify Resolution,2026-11-14 03:02:00+00:00,qa_analyst,it_operations,12.0,90.0,0.0,True
+ITSM-00057,Close Ticket,2026-11-14 03:10:00+00:00,service_desk,it_operations,3.0,90.0,0.0,True
+ITSM-00058,Ticket Created,2026-11-13 19:14:00+00:00,portal_intake,it_operations,1.0,90.0,0.0,True
+ITSM-00058,Auto Classify,2026-11-13 19:18:00+00:00,triage_service,it_operations,1.5,90.0,0.0,True
+ITSM-00058,Assign L1 Support,2026-11-13 20:26:00+00:00,l1_queue,it_operations,8.0,90.0,0.0,True
+ITSM-00058,Diagnose Issue,2026-11-13 21:00:00+00:00,l1_engineer,it_operations,16.0,90.0,0.0,True
+ITSM-00058,Escalate L2,2026-11-13 23:23:00+00:00,l2_queue,it_operations,22.0,90.0,0.0,True
+ITSM-00058,Assign L1 Support,2026-11-14 00:23:00+00:00,l1_queue,it_operations,12.0,90.0,0.0,True
+ITSM-00058,Diagnose Issue,2026-11-14 00:46:00+00:00,l2_engineer,it_operations,25.0,90.0,0.0,True
+ITSM-00058,Apply Fix,2026-11-14 01:20:00+00:00,ops_engineer,it_operations,18.0,90.0,0.0,True
+ITSM-00058,Verify Resolution,2026-11-14 01:56:00+00:00,qa_analyst,it_operations,12.0,90.0,0.0,True
+ITSM-00058,Close Ticket,2026-11-14 02:02:00+00:00,service_desk,it_operations,3.0,90.0,0.0,True
+ITSM-00059,Ticket Created,2026-11-12 08:40:00+00:00,portal_intake,it_operations,1.0,90.0,0.0,True
+ITSM-00059,Auto Classify,2026-11-12 08:43:00+00:00,triage_service,it_operations,1.5,90.0,0.0,True
+ITSM-00059,Assign L1 Support,2026-11-12 09:48:00+00:00,l1_queue,it_operations,8.0,90.0,0.0,True
+ITSM-00059,Diagnose Issue,2026-11-12 10:06:00+00:00,l1_engineer,it_operations,16.0,90.0,0.0,True
+ITSM-00059,Escalate L2,2026-11-12 12:51:00+00:00,l2_queue,it_operations,22.0,90.0,0.0,True
+ITSM-00059,Assign L1 Support,2026-11-12 13:31:00+00:00,l1_queue,it_operations,12.0,90.0,0.0,True
+ITSM-00059,Diagnose Issue,2026-11-12 14:14:00+00:00,l2_engineer,it_operations,25.0,90.0,0.0,True
+ITSM-00059,Apply Fix,2026-11-12 14:41:00+00:00,ops_engineer,it_operations,18.0,90.0,0.0,True
+ITSM-00059,Verify Resolution,2026-11-12 14:55:00+00:00,qa_analyst,it_operations,12.0,90.0,0.0,True
+ITSM-00059,Close Ticket,2026-11-12 14:58:00+00:00,service_desk,it_operations,3.0,90.0,0.0,True
+ITSM-00060,Ticket Created,2026-11-04 18:25:00+00:00,portal_intake,it_operations,1.0,90.0,0.0,True
+ITSM-00060,Auto Classify,2026-11-04 18:27:00+00:00,triage_service,it_operations,1.5,90.0,0.0,True
+ITSM-00060,Assign L1 Support,2026-11-04 18:32:00+00:00,l1_queue,it_operations,8.0,90.0,0.0,True
+ITSM-00060,Diagnose Issue,2026-11-04 18:55:00+00:00,l1_engineer,it_operations,16.0,90.0,0.0,True
+ITSM-00060,Apply Fix,2026-11-04 19:18:00+00:00,ops_engineer,it_operations,18.0,90.0,0.0,True
+ITSM-00060,Verify Resolution,2026-11-04 19:40:00+00:00,qa_analyst,it_operations,12.0,90.0,0.0,True
+ITSM-00060,Close Ticket,2026-11-04 19:46:00+00:00,service_desk,it_operations,3.0,90.0,0.0,True
+ITSM-00061,Ticket Created,2026-11-11 22:29:00+00:00,portal_intake,it_operations,1.0,90.0,0.0,True
+ITSM-00061,Auto Classify,2026-11-11 22:33:00+00:00,triage_service,it_operations,1.5,90.0,0.0,True
+ITSM-00061,Assign L1 Support,2026-11-12 01:03:00+00:00,l1_queue,it_operations,8.0,90.0,0.0,True
+ITSM-00061,Diagnose Issue,2026-11-12 01:37:00+00:00,l1_engineer,it_operations,16.0,90.0,0.0,True
+ITSM-00061,Escalate L2,2026-11-12 05:26:00+00:00,l2_queue,it_operations,22.0,90.0,0.0,True
+ITSM-00061,Assign L1 Support,2026-11-12 05:47:00+00:00,l1_queue,it_operations,12.0,90.0,0.0,True
+ITSM-00061,Diagnose Issue,2026-11-12 06:29:00+00:00,l2_engineer,it_operations,25.0,90.0,0.0,True
+ITSM-00061,Apply Fix,2026-11-12 07:03:00+00:00,ops_engineer,it_operations,18.0,90.0,0.0,True
+ITSM-00061,Verify Resolution,2026-11-12 07:33:00+00:00,qa_analyst,it_operations,12.0,90.0,0.0,True
+ITSM-00061,Close Ticket,2026-11-12 07:38:00+00:00,service_desk,it_operations,3.0,90.0,0.0,True
+ITSM-00062,Ticket Created,2026-11-12 04:31:00+00:00,portal_intake,it_operations,1.0,90.0,0.0,True
+ITSM-00062,Auto Classify,2026-11-12 04:35:00+00:00,triage_service,it_operations,1.5,90.0,0.0,True
+ITSM-00062,Assign L1 Support,2026-11-12 04:47:00+00:00,l1_queue,it_operations,8.0,90.0,0.0,True
+ITSM-00062,Diagnose Issue,2026-11-12 05:20:00+00:00,l1_engineer,it_operations,16.0,90.0,0.0,True
+ITSM-00062,Apply Fix,2026-11-12 05:47:00+00:00,ops_engineer,it_operations,18.0,90.0,0.0,True
+ITSM-00062,Close Ticket,2026-11-12 05:53:00+00:00,l1_engineer,it_operations,4.0,90.0,0.0,True
+ITSM-00063,Ticket Created,2026-11-12 10:39:00+00:00,portal_intake,it_operations,1.0,90.0,0.0,True
+ITSM-00063,Auto Classify,2026-11-12 10:43:00+00:00,triage_service,it_operations,1.5,90.0,0.0,True
+ITSM-00063,Assign L1 Support,2026-11-12 10:52:00+00:00,l1_queue,it_operations,8.0,90.0,0.0,True
+ITSM-00063,Diagnose Issue,2026-11-12 11:23:00+00:00,l1_engineer,it_operations,16.0,90.0,0.0,True
+ITSM-00063,Apply Fix,2026-11-12 11:54:00+00:00,ops_engineer,it_operations,18.0,90.0,0.0,True
+ITSM-00063,Verify Resolution,2026-11-12 12:31:00+00:00,qa_analyst,it_operations,12.0,90.0,0.0,True
+ITSM-00063,Close Ticket,2026-11-12 12:36:00+00:00,service_desk,it_operations,3.0,90.0,0.0,True
+ITSM-00064,Ticket Created,2026-11-05 02:11:00+00:00,portal_intake,it_operations,1.0,90.0,0.0,True
+ITSM-00064,Auto Classify,2026-11-05 02:16:00+00:00,triage_service,it_operations,1.5,90.0,0.0,True
+ITSM-00064,Assign L1 Support,2026-11-05 02:20:00+00:00,l1_queue,it_operations,8.0,90.0,0.0,True
+ITSM-00064,Diagnose Issue,2026-11-05 02:42:00+00:00,l1_engineer,it_operations,16.0,90.0,0.0,True
+ITSM-00064,Apply Fix,2026-11-05 03:10:00+00:00,ops_engineer,it_operations,18.0,90.0,0.0,True
+ITSM-00064,Verify Resolution,2026-11-05 03:40:00+00:00,qa_analyst,it_operations,12.0,90.0,0.0,True
+ITSM-00064,Close Ticket,2026-11-05 03:47:00+00:00,service_desk,it_operations,3.0,90.0,0.0,True
+ITSM-00065,Ticket Created,2026-11-01 22:50:00+00:00,portal_intake,it_operations,1.0,90.0,0.0,True
+ITSM-00065,Auto Classify,2026-11-01 22:52:00+00:00,triage_service,it_operations,1.5,90.0,0.0,True
+ITSM-00065,Assign L1 Support,2026-11-01 22:56:00+00:00,l1_queue,it_operations,8.0,90.0,0.0,True
+ITSM-00065,Diagnose Issue,2026-11-01 23:14:00+00:00,l1_engineer,it_operations,16.0,90.0,0.0,True
+ITSM-00065,Apply Fix,2026-11-01 23:36:00+00:00,ops_engineer,it_operations,18.0,90.0,0.0,True
+ITSM-00065,Close Ticket,2026-11-01 23:44:00+00:00,l1_engineer,it_operations,4.0,90.0,0.0,True
+ITSM-00066,Ticket Created,2026-11-06 03:37:00+00:00,portal_intake,it_operations,1.0,90.0,0.0,True
+ITSM-00066,Auto Classify,2026-11-06 03:40:00+00:00,triage_service,it_operations,1.5,90.0,0.0,True
+ITSM-00066,Assign L1 Support,2026-11-06 05:51:00+00:00,l1_queue,it_operations,8.0,90.0,0.0,True
+ITSM-00066,Diagnose Issue,2026-11-06 06:14:00+00:00,l1_engineer,it_operations,16.0,90.0,0.0,True
+ITSM-00066,Escalate L2,2026-11-06 08:38:00+00:00,l2_queue,it_operations,22.0,90.0,0.0,True
+ITSM-00066,Assign L1 Support,2026-11-06 09:03:00+00:00,l1_queue,it_operations,12.0,90.0,0.0,True
+ITSM-00066,Diagnose Issue,2026-11-06 09:33:00+00:00,l2_engineer,it_operations,25.0,90.0,0.0,True
+ITSM-00066,Apply Fix,2026-11-06 09:43:00+00:00,ops_engineer,it_operations,18.0,90.0,0.0,True
+ITSM-00066,Verify Resolution,2026-11-06 10:18:00+00:00,qa_analyst,it_operations,12.0,90.0,0.0,True
+ITSM-00066,Close Ticket,2026-11-06 10:24:00+00:00,service_desk,it_operations,3.0,90.0,0.0,True
+ITSM-00067,Ticket Created,2026-11-02 12:29:00+00:00,portal_intake,it_operations,1.0,90.0,0.0,True
+ITSM-00067,Auto Classify,2026-11-02 12:30:00+00:00,triage_service,it_operations,1.5,90.0,0.0,True
+ITSM-00067,Assign L1 Support,2026-11-02 14:44:00+00:00,l1_queue,it_operations,8.0,90.0,0.0,True
+ITSM-00067,Diagnose Issue,2026-11-02 15:14:00+00:00,l1_engineer,it_operations,16.0,90.0,0.0,True
+ITSM-00067,Escalate L2,2026-11-02 16:44:00+00:00,l2_queue,it_operations,22.0,90.0,0.0,True
+ITSM-00067,Assign L1 Support,2026-11-02 17:05:00+00:00,l1_queue,it_operations,12.0,90.0,0.0,True
+ITSM-00067,Diagnose Issue,2026-11-02 17:50:00+00:00,l2_engineer,it_operations,25.0,90.0,0.0,True
+ITSM-00067,Apply Fix,2026-11-02 18:07:00+00:00,ops_engineer,it_operations,18.0,90.0,0.0,True
+ITSM-00067,Verify Resolution,2026-11-02 18:25:00+00:00,qa_analyst,it_operations,12.0,90.0,0.0,True
+ITSM-00067,Close Ticket,2026-11-02 18:33:00+00:00,service_desk,it_operations,3.0,90.0,0.0,True
+ITSM-00068,Ticket Created,2026-11-01 19:09:00+00:00,portal_intake,it_operations,1.0,90.0,0.0,True
+ITSM-00068,Auto Classify,2026-11-01 19:10:00+00:00,triage_service,it_operations,1.5,90.0,0.0,True
+ITSM-00068,Assign L1 Support,2026-11-01 20:57:00+00:00,l1_queue,it_operations,8.0,90.0,0.0,True
+ITSM-00068,Diagnose Issue,2026-11-01 21:13:00+00:00,l1_engineer,it_operations,16.0,90.0,0.0,True
+ITSM-00068,Escalate L2,2026-11-02 00:32:00+00:00,l2_queue,it_operations,22.0,90.0,0.0,True
+ITSM-00068,Assign L1 Support,2026-11-02 01:08:00+00:00,l1_queue,it_operations,12.0,90.0,0.0,True
+ITSM-00068,Diagnose Issue,2026-11-02 01:47:00+00:00,l2_engineer,it_operations,25.0,90.0,0.0,True
+ITSM-00068,Apply Fix,2026-11-02 02:08:00+00:00,ops_engineer,it_operations,18.0,90.0,0.0,True
+ITSM-00068,Verify Resolution,2026-11-02 02:25:00+00:00,qa_analyst,it_operations,12.0,90.0,0.0,True
+ITSM-00068,Close Ticket,2026-11-02 02:31:00+00:00,service_desk,it_operations,3.0,90.0,0.0,True
+ITSM-00069,Ticket Created,2026-11-15 03:39:00+00:00,portal_intake,it_operations,1.0,90.0,0.0,True
+ITSM-00069,Auto Classify,2026-11-15 03:42:00+00:00,triage_service,it_operations,1.5,90.0,0.0,True
+ITSM-00069,Assign L1 Support,2026-11-15 03:47:00+00:00,l1_queue,it_operations,8.0,90.0,0.0,True
+ITSM-00069,Diagnose Issue,2026-11-15 04:15:00+00:00,l1_engineer,it_operations,16.0,90.0,0.0,True
+ITSM-00069,Apply Fix,2026-11-15 04:25:00+00:00,ops_engineer,it_operations,18.0,90.0,0.0,True
+ITSM-00069,Verify Resolution,2026-11-15 04:46:00+00:00,qa_analyst,it_operations,12.0,90.0,0.0,True
+ITSM-00069,Close Ticket,2026-11-15 04:52:00+00:00,service_desk,it_operations,3.0,90.0,0.0,True
+ITSM-00070,Ticket Created,2026-11-09 20:59:00+00:00,portal_intake,it_operations,1.0,90.0,0.0,True
+ITSM-00070,Auto Classify,2026-11-09 21:04:00+00:00,triage_service,it_operations,1.5,90.0,0.0,True
+ITSM-00070,Assign L1 Support,2026-11-09 21:19:00+00:00,l1_queue,it_operations,8.0,90.0,0.0,True
+ITSM-00070,Diagnose Issue,2026-11-09 21:49:00+00:00,l1_engineer,it_operations,16.0,90.0,0.0,True
+ITSM-00070,Apply Fix,2026-11-09 22:06:00+00:00,ops_engineer,it_operations,18.0,90.0,0.0,True
+ITSM-00070,Verify Resolution,2026-11-09 22:21:00+00:00,qa_analyst,it_operations,12.0,90.0,0.0,True
+ITSM-00070,Close Ticket,2026-11-09 22:28:00+00:00,service_desk,it_operations,3.0,90.0,0.0,True
+ITSM-00071,Ticket Created,2026-11-08 04:43:00+00:00,portal_intake,it_operations,1.0,90.0,0.0,True
+ITSM-00071,Auto Classify,2026-11-08 04:48:00+00:00,triage_service,it_operations,1.5,90.0,0.0,True
+ITSM-00071,Assign L1 Support,2026-11-08 05:04:00+00:00,l1_queue,it_operations,8.0,90.0,0.0,True
+ITSM-00071,Diagnose Issue,2026-11-08 05:15:00+00:00,l1_engineer,it_operations,16.0,90.0,0.0,True
+ITSM-00071,Apply Fix,2026-11-08 05:36:00+00:00,ops_engineer,it_operations,18.0,90.0,0.0,True
+ITSM-00071,Verify Resolution,2026-11-08 06:05:00+00:00,qa_analyst,it_operations,12.0,90.0,0.0,True
+ITSM-00071,Close Ticket,2026-11-08 06:10:00+00:00,service_desk,it_operations,3.0,90.0,0.0,True
+ITSM-00072,Ticket Created,2026-11-09 18:23:00+00:00,portal_intake,it_operations,1.0,90.0,0.0,True
+ITSM-00072,Auto Classify,2026-11-09 18:27:00+00:00,triage_service,it_operations,1.5,90.0,0.0,True
+ITSM-00072,Assign L1 Support,2026-11-09 18:44:00+00:00,l1_queue,it_operations,8.0,90.0,0.0,True
+ITSM-00072,Diagnose Issue,2026-11-09 19:09:00+00:00,l1_engineer,it_operations,16.0,90.0,0.0,True
+ITSM-00072,Apply Fix,2026-11-09 19:22:00+00:00,ops_engineer,it_operations,18.0,90.0,0.0,True
+ITSM-00072,Close Ticket,2026-11-09 19:31:00+00:00,l1_engineer,it_operations,4.0,90.0,0.0,True
+ITSM-00073,Ticket Created,2026-11-09 13:51:00+00:00,portal_intake,it_operations,1.0,90.0,0.0,True
+ITSM-00073,Auto Classify,2026-11-09 13:53:00+00:00,triage_service,it_operations,1.5,90.0,0.0,True
+ITSM-00073,Assign L1 Support,2026-11-09 14:03:00+00:00,l1_queue,it_operations,8.0,90.0,0.0,True
+ITSM-00073,Diagnose Issue,2026-11-09 14:18:00+00:00,l1_engineer,it_operations,16.0,90.0,0.0,True
+ITSM-00073,Apply Fix,2026-11-09 14:51:00+00:00,ops_engineer,it_operations,18.0,90.0,0.0,True
+ITSM-00073,Verify Resolution,2026-11-09 15:19:00+00:00,qa_analyst,it_operations,12.0,90.0,0.0,True
+ITSM-00073,Close Ticket,2026-11-09 15:26:00+00:00,service_desk,it_operations,3.0,90.0,0.0,True
+ITSM-00074,Ticket Created,2026-11-07 11:32:00+00:00,portal_intake,it_operations,1.0,90.0,0.0,True
+ITSM-00074,Auto Classify,2026-11-07 11:36:00+00:00,triage_service,it_operations,1.5,90.0,0.0,True
+ITSM-00074,Assign L1 Support,2026-11-07 11:46:00+00:00,l1_queue,it_operations,8.0,90.0,0.0,True
+ITSM-00074,Diagnose Issue,2026-11-07 12:19:00+00:00,l1_engineer,it_operations,16.0,90.0,0.0,True
+ITSM-00074,Apply Fix,2026-11-07 12:47:00+00:00,ops_engineer,it_operations,18.0,90.0,0.0,True
+ITSM-00074,Verify Resolution,2026-11-07 13:07:00+00:00,qa_analyst,it_operations,12.0,90.0,0.0,True
+ITSM-00074,Close Ticket,2026-11-07 13:11:00+00:00,service_desk,it_operations,3.0,90.0,0.0,True
+ITSM-00075,Ticket Created,2026-11-06 22:06:00+00:00,portal_intake,it_operations,1.0,90.0,0.0,True
+ITSM-00075,Auto Classify,2026-11-06 22:08:00+00:00,triage_service,it_operations,1.5,90.0,0.0,True
+ITSM-00075,Assign L1 Support,2026-11-07 00:19:00+00:00,l1_queue,it_operations,8.0,90.0,0.0,True
+ITSM-00075,Diagnose Issue,2026-11-07 00:43:00+00:00,l1_engineer,it_operations,16.0,90.0,0.0,True
+ITSM-00075,Escalate L2,2026-11-07 04:28:00+00:00,l2_queue,it_operations,22.0,90.0,0.0,True
+ITSM-00075,Assign L1 Support,2026-11-07 05:27:00+00:00,l1_queue,it_operations,12.0,90.0,0.0,True
+ITSM-00075,Diagnose Issue,2026-11-07 06:03:00+00:00,l2_engineer,it_operations,25.0,90.0,0.0,True
+ITSM-00075,Apply Fix,2026-11-07 06:25:00+00:00,ops_engineer,it_operations,18.0,90.0,0.0,True
+ITSM-00075,Verify Resolution,2026-11-07 06:47:00+00:00,qa_analyst,it_operations,12.0,90.0,0.0,True
+ITSM-00075,Close Ticket,2026-11-07 06:49:00+00:00,service_desk,it_operations,3.0,90.0,0.0,True
+ITSM-00076,Ticket Created,2026-11-12 13:58:00+00:00,portal_intake,it_operations,1.0,90.0,0.0,True
+ITSM-00076,Auto Classify,2026-11-12 14:01:00+00:00,triage_service,it_operations,1.5,90.0,0.0,True
+ITSM-00076,Assign L1 Support,2026-11-12 16:18:00+00:00,l1_queue,it_operations,8.0,90.0,0.0,True
+ITSM-00076,Diagnose Issue,2026-11-12 16:36:00+00:00,l1_engineer,it_operations,16.0,90.0,0.0,True
+ITSM-00076,Escalate L2,2026-11-12 19:23:00+00:00,l2_queue,it_operations,22.0,90.0,0.0,True
+ITSM-00076,Assign L1 Support,2026-11-12 20:00:00+00:00,l1_queue,it_operations,12.0,90.0,0.0,True
+ITSM-00076,Diagnose Issue,2026-11-12 20:43:00+00:00,l2_engineer,it_operations,25.0,90.0,0.0,True
+ITSM-00076,Apply Fix,2026-11-12 21:12:00+00:00,ops_engineer,it_operations,18.0,90.0,0.0,True
+ITSM-00076,Verify Resolution,2026-11-12 21:46:00+00:00,qa_analyst,it_operations,12.0,90.0,0.0,True
+ITSM-00076,Close Ticket,2026-11-12 21:50:00+00:00,service_desk,it_operations,3.0,90.0,0.0,True
+ITSM-00077,Ticket Created,2026-11-13 23:33:00+00:00,portal_intake,it_operations,1.0,90.0,0.0,True
+ITSM-00077,Auto Classify,2026-11-13 23:35:00+00:00,triage_service,it_operations,1.5,90.0,0.0,True
+ITSM-00077,Assign L1 Support,2026-11-13 23:50:00+00:00,l1_queue,it_operations,8.0,90.0,0.0,True
+ITSM-00077,Diagnose Issue,2026-11-14 00:13:00+00:00,l1_engineer,it_operations,16.0,90.0,0.0,True
+ITSM-00077,Apply Fix,2026-11-14 00:38:00+00:00,ops_engineer,it_operations,18.0,90.0,0.0,True
+ITSM-00077,Close Ticket,2026-11-14 00:44:00+00:00,l1_engineer,it_operations,4.0,90.0,0.0,True
+ITSM-00078,Ticket Created,2026-11-12 04:01:00+00:00,portal_intake,it_operations,1.0,90.0,0.0,True
+ITSM-00078,Auto Classify,2026-11-12 04:02:00+00:00,triage_service,it_operations,1.5,90.0,0.0,True
+ITSM-00078,Assign L1 Support,2026-11-12 04:10:00+00:00,l1_queue,it_operations,8.0,90.0,0.0,True
+ITSM-00078,Diagnose Issue,2026-11-12 04:27:00+00:00,l1_engineer,it_operations,16.0,90.0,0.0,True
+ITSM-00078,Apply Fix,2026-11-12 04:49:00+00:00,ops_engineer,it_operations,18.0,90.0,0.0,True
+ITSM-00078,Verify Resolution,2026-11-12 05:23:00+00:00,qa_analyst,it_operations,12.0,90.0,0.0,True
+ITSM-00078,Close Ticket,2026-11-12 05:26:00+00:00,service_desk,it_operations,3.0,90.0,0.0,True
+ITSM-00079,Ticket Created,2026-11-08 07:16:00+00:00,portal_intake,it_operations,1.0,90.0,0.0,True
+ITSM-00079,Auto Classify,2026-11-08 07:21:00+00:00,triage_service,it_operations,1.5,90.0,0.0,True
+ITSM-00079,Assign L1 Support,2026-11-08 07:30:00+00:00,l1_queue,it_operations,8.0,90.0,0.0,True
+ITSM-00079,Diagnose Issue,2026-11-08 07:53:00+00:00,l1_engineer,it_operations,16.0,90.0,0.0,True
+ITSM-00079,Apply Fix,2026-11-08 08:26:00+00:00,ops_engineer,it_operations,18.0,90.0,0.0,True
+ITSM-00079,Verify Resolution,2026-11-08 08:55:00+00:00,qa_analyst,it_operations,12.0,90.0,0.0,True
+ITSM-00079,Close Ticket,2026-11-08 08:59:00+00:00,service_desk,it_operations,3.0,90.0,0.0,True
+ITSM-00080,Ticket Created,2026-11-09 08:10:00+00:00,portal_intake,it_operations,1.0,90.0,0.0,True
+ITSM-00080,Auto Classify,2026-11-09 08:12:00+00:00,triage_service,it_operations,1.5,90.0,0.0,True
+ITSM-00080,Assign L1 Support,2026-11-09 09:02:00+00:00,l1_queue,it_operations,8.0,90.0,0.0,True
+ITSM-00080,Diagnose Issue,2026-11-09 09:35:00+00:00,l1_engineer,it_operations,16.0,90.0,0.0,True
+ITSM-00080,Escalate L2,2026-11-09 11:44:00+00:00,l2_queue,it_operations,22.0,90.0,0.0,True
+ITSM-00080,Assign L1 Support,2026-11-09 12:24:00+00:00,l1_queue,it_operations,12.0,90.0,0.0,True
+ITSM-00080,Diagnose Issue,2026-11-09 12:42:00+00:00,l2_engineer,it_operations,25.0,90.0,0.0,True
+ITSM-00080,Apply Fix,2026-11-09 13:15:00+00:00,ops_engineer,it_operations,18.0,90.0,0.0,True
+ITSM-00080,Verify Resolution,2026-11-09 13:44:00+00:00,qa_analyst,it_operations,12.0,90.0,0.0,True
+ITSM-00080,Close Ticket,2026-11-09 13:52:00+00:00,service_desk,it_operations,3.0,90.0,0.0,True
+ITSM-00081,Ticket Created,2026-11-05 13:08:00+00:00,portal_intake,it_operations,1.0,90.0,0.0,True
+ITSM-00081,Auto Classify,2026-11-05 13:13:00+00:00,triage_service,it_operations,1.5,90.0,0.0,True
+ITSM-00081,Assign L1 Support,2026-11-05 13:29:00+00:00,l1_queue,it_operations,8.0,90.0,0.0,True
+ITSM-00081,Diagnose Issue,2026-11-05 13:55:00+00:00,l1_engineer,it_operations,16.0,90.0,0.0,True
+ITSM-00081,Apply Fix,2026-11-05 14:24:00+00:00,ops_engineer,it_operations,18.0,90.0,0.0,True
+ITSM-00081,Verify Resolution,2026-11-05 14:45:00+00:00,qa_analyst,it_operations,12.0,90.0,0.0,True
+ITSM-00081,Close Ticket,2026-11-05 14:47:00+00:00,service_desk,it_operations,3.0,90.0,0.0,True
+ITSM-00082,Ticket Created,2026-11-05 18:02:00+00:00,portal_intake,it_operations,1.0,90.0,0.0,True
+ITSM-00082,Auto Classify,2026-11-05 18:03:00+00:00,triage_service,it_operations,1.5,90.0,0.0,True
+ITSM-00082,Assign L1 Support,2026-11-05 18:18:00+00:00,l1_queue,it_operations,8.0,90.0,0.0,True
+ITSM-00082,Diagnose Issue,2026-11-05 18:45:00+00:00,l1_engineer,it_operations,16.0,90.0,0.0,True
+ITSM-00082,Apply Fix,2026-11-05 18:59:00+00:00,ops_engineer,it_operations,18.0,90.0,0.0,True
+ITSM-00082,Verify Resolution,2026-11-05 19:19:00+00:00,qa_analyst,it_operations,12.0,90.0,0.0,True
+ITSM-00082,Close Ticket,2026-11-05 19:21:00+00:00,service_desk,it_operations,3.0,90.0,0.0,True
+ITSM-00083,Ticket Created,2026-11-02 13:47:00+00:00,portal_intake,it_operations,1.0,90.0,0.0,True
+ITSM-00083,Auto Classify,2026-11-02 13:51:00+00:00,triage_service,it_operations,1.5,90.0,0.0,True
+ITSM-00083,Assign L1 Support,2026-11-02 13:56:00+00:00,l1_queue,it_operations,8.0,90.0,0.0,True
+ITSM-00083,Diagnose Issue,2026-11-02 14:06:00+00:00,l1_engineer,it_operations,16.0,90.0,0.0,True
+ITSM-00083,Apply Fix,2026-11-02 14:34:00+00:00,ops_engineer,it_operations,18.0,90.0,0.0,True
+ITSM-00083,Verify Resolution,2026-11-02 14:55:00+00:00,qa_analyst,it_operations,12.0,90.0,0.0,True
+ITSM-00083,Close Ticket,2026-11-02 15:00:00+00:00,service_desk,it_operations,3.0,90.0,0.0,True
+ITSM-00084,Ticket Created,2026-11-12 05:27:00+00:00,portal_intake,it_operations,1.0,90.0,0.0,True
+ITSM-00084,Auto Classify,2026-11-12 05:30:00+00:00,triage_service,it_operations,1.5,90.0,0.0,True
+ITSM-00084,Assign L1 Support,2026-11-12 08:05:00+00:00,l1_queue,it_operations,8.0,90.0,0.0,True
+ITSM-00084,Diagnose Issue,2026-11-12 08:30:00+00:00,l1_engineer,it_operations,16.0,90.0,0.0,True
+ITSM-00084,Escalate L2,2026-11-12 10:19:00+00:00,l2_queue,it_operations,22.0,90.0,0.0,True
+ITSM-00084,Assign L1 Support,2026-11-12 10:43:00+00:00,l1_queue,it_operations,12.0,90.0,0.0,True
+ITSM-00084,Diagnose Issue,2026-11-12 11:10:00+00:00,l2_engineer,it_operations,25.0,90.0,0.0,True
+ITSM-00084,Apply Fix,2026-11-12 11:35:00+00:00,ops_engineer,it_operations,18.0,90.0,0.0,True
+ITSM-00084,Verify Resolution,2026-11-12 11:49:00+00:00,qa_analyst,it_operations,12.0,90.0,0.0,True
+ITSM-00084,Close Ticket,2026-11-12 11:55:00+00:00,service_desk,it_operations,3.0,90.0,0.0,True
+ITSM-00085,Ticket Created,2026-11-02 13:18:00+00:00,portal_intake,it_operations,1.0,90.0,0.0,True
+ITSM-00085,Auto Classify,2026-11-02 13:19:00+00:00,triage_service,it_operations,1.5,90.0,0.0,True
+ITSM-00085,Assign L1 Support,2026-11-02 13:26:00+00:00,l1_queue,it_operations,8.0,90.0,0.0,True
+ITSM-00085,Diagnose Issue,2026-11-02 13:39:00+00:00,l1_engineer,it_operations,16.0,90.0,0.0,True
+ITSM-00085,Apply Fix,2026-11-02 14:06:00+00:00,ops_engineer,it_operations,18.0,90.0,0.0,True
+ITSM-00085,Close Ticket,2026-11-02 14:15:00+00:00,l1_engineer,it_operations,4.0,90.0,0.0,True
+ITSM-00086,Ticket Created,2026-11-15 03:10:00+00:00,portal_intake,it_operations,1.0,90.0,0.0,True
+ITSM-00086,Auto Classify,2026-11-15 03:14:00+00:00,triage_service,it_operations,1.5,90.0,0.0,True
+ITSM-00086,Assign L1 Support,2026-11-15 03:25:00+00:00,l1_queue,it_operations,8.0,90.0,0.0,True
+ITSM-00086,Diagnose Issue,2026-11-15 03:49:00+00:00,l1_engineer,it_operations,16.0,90.0,0.0,True
+ITSM-00086,Apply Fix,2026-11-15 04:08:00+00:00,ops_engineer,it_operations,18.0,90.0,0.0,True
+ITSM-00086,Verify Resolution,2026-11-15 04:47:00+00:00,qa_analyst,it_operations,12.0,90.0,0.0,True
+ITSM-00086,Close Ticket,2026-11-15 04:53:00+00:00,service_desk,it_operations,3.0,90.0,0.0,True
+ITSM-00087,Ticket Created,2026-11-11 02:14:00+00:00,portal_intake,it_operations,1.0,90.0,0.0,True
+ITSM-00087,Auto Classify,2026-11-11 02:15:00+00:00,triage_service,it_operations,1.5,90.0,0.0,True
+ITSM-00087,Assign L1 Support,2026-11-11 02:31:00+00:00,l1_queue,it_operations,8.0,90.0,0.0,True
+ITSM-00087,Diagnose Issue,2026-11-11 02:47:00+00:00,l1_engineer,it_operations,16.0,90.0,0.0,True
+ITSM-00087,Apply Fix,2026-11-11 03:17:00+00:00,ops_engineer,it_operations,18.0,90.0,0.0,True
+ITSM-00087,Verify Resolution,2026-11-11 03:35:00+00:00,qa_analyst,it_operations,12.0,90.0,0.0,True
+ITSM-00087,Close Ticket,2026-11-11 03:39:00+00:00,service_desk,it_operations,3.0,90.0,0.0,True
+ITSM-00088,Ticket Created,2026-11-03 04:21:00+00:00,portal_intake,it_operations,1.0,90.0,0.0,True
+ITSM-00088,Auto Classify,2026-11-03 04:23:00+00:00,triage_service,it_operations,1.5,90.0,0.0,True
+ITSM-00088,Assign L1 Support,2026-11-03 04:58:00+00:00,l1_queue,it_operations,8.0,90.0,0.0,True
+ITSM-00088,Diagnose Issue,2026-11-03 05:21:00+00:00,l1_engineer,it_operations,16.0,90.0,0.0,True
+ITSM-00088,Escalate L2,2026-11-03 08:36:00+00:00,l2_queue,it_operations,22.0,90.0,0.0,True
+ITSM-00088,Assign L1 Support,2026-11-03 09:34:00+00:00,l1_queue,it_operations,12.0,90.0,0.0,True
+ITSM-00088,Diagnose Issue,2026-11-03 10:04:00+00:00,l2_engineer,it_operations,25.0,90.0,0.0,True
+ITSM-00088,Apply Fix,2026-11-03 10:23:00+00:00,ops_engineer,it_operations,18.0,90.0,0.0,True
+ITSM-00088,Close Ticket,2026-11-03 10:26:00+00:00,l1_engineer,it_operations,4.0,90.0,0.0,True
+ITSM-00089,Ticket Created,2026-11-06 14:27:00+00:00,portal_intake,it_operations,1.0,90.0,0.0,True
+ITSM-00089,Auto Classify,2026-11-06 14:28:00+00:00,triage_service,it_operations,1.5,90.0,0.0,True
+ITSM-00089,Assign L1 Support,2026-11-06 16:30:00+00:00,l1_queue,it_operations,8.0,90.0,0.0,True
+ITSM-00089,Diagnose Issue,2026-11-06 16:47:00+00:00,l1_engineer,it_operations,16.0,90.0,0.0,True
+ITSM-00089,Escalate L2,2026-11-06 19:14:00+00:00,l2_queue,it_operations,22.0,90.0,0.0,True
+ITSM-00089,Assign L1 Support,2026-11-06 20:14:00+00:00,l1_queue,it_operations,12.0,90.0,0.0,True
+ITSM-00089,Diagnose Issue,2026-11-06 20:47:00+00:00,l2_engineer,it_operations,25.0,90.0,0.0,True
+ITSM-00089,Apply Fix,2026-11-06 21:18:00+00:00,ops_engineer,it_operations,18.0,90.0,0.0,True
+ITSM-00089,Verify Resolution,2026-11-06 21:55:00+00:00,qa_analyst,it_operations,12.0,90.0,0.0,True
+ITSM-00089,Close Ticket,2026-11-06 21:58:00+00:00,service_desk,it_operations,3.0,90.0,0.0,True
+ITSM-00090,Ticket Created,2026-11-11 00:11:00+00:00,portal_intake,it_operations,1.0,90.0,0.0,True
+ITSM-00090,Auto Classify,2026-11-11 00:14:00+00:00,triage_service,it_operations,1.5,90.0,0.0,True
+ITSM-00090,Assign L1 Support,2026-11-11 02:34:00+00:00,l1_queue,it_operations,8.0,90.0,0.0,True
+ITSM-00090,Diagnose Issue,2026-11-11 02:48:00+00:00,l1_engineer,it_operations,16.0,90.0,0.0,True
+ITSM-00090,Escalate L2,2026-11-11 04:26:00+00:00,l2_queue,it_operations,22.0,90.0,0.0,True
+ITSM-00090,Assign L1 Support,2026-11-11 04:49:00+00:00,l1_queue,it_operations,12.0,90.0,0.0,True
+ITSM-00090,Diagnose Issue,2026-11-11 05:09:00+00:00,l2_engineer,it_operations,25.0,90.0,0.0,True
+ITSM-00090,Apply Fix,2026-11-11 05:28:00+00:00,ops_engineer,it_operations,18.0,90.0,0.0,True
+ITSM-00090,Close Ticket,2026-11-11 05:35:00+00:00,l1_engineer,it_operations,4.0,90.0,0.0,True
+ITSM-00091,Ticket Created,2026-11-11 07:53:00+00:00,portal_intake,it_operations,1.0,90.0,0.0,True
+ITSM-00091,Auto Classify,2026-11-11 07:57:00+00:00,triage_service,it_operations,1.5,90.0,0.0,True
+ITSM-00091,Assign L1 Support,2026-11-11 08:05:00+00:00,l1_queue,it_operations,8.0,90.0,0.0,True
+ITSM-00091,Diagnose Issue,2026-11-11 08:31:00+00:00,l1_engineer,it_operations,16.0,90.0,0.0,True
+ITSM-00091,Apply Fix,2026-11-11 08:58:00+00:00,ops_engineer,it_operations,18.0,90.0,0.0,True
+ITSM-00091,Close Ticket,2026-11-11 09:08:00+00:00,l1_engineer,it_operations,4.0,90.0,0.0,True
+ITSM-00092,Ticket Created,2026-11-11 07:06:00+00:00,portal_intake,it_operations,1.0,90.0,0.0,True
+ITSM-00092,Auto Classify,2026-11-11 07:09:00+00:00,triage_service,it_operations,1.5,90.0,0.0,True
+ITSM-00092,Assign L1 Support,2026-11-11 09:01:00+00:00,l1_queue,it_operations,8.0,90.0,0.0,True
+ITSM-00092,Diagnose Issue,2026-11-11 09:19:00+00:00,l1_engineer,it_operations,16.0,90.0,0.0,True
+ITSM-00092,Escalate L2,2026-11-11 10:45:00+00:00,l2_queue,it_operations,22.0,90.0,0.0,True
+ITSM-00092,Assign L1 Support,2026-11-11 11:10:00+00:00,l1_queue,it_operations,12.0,90.0,0.0,True
+ITSM-00092,Diagnose Issue,2026-11-11 11:32:00+00:00,l2_engineer,it_operations,25.0,90.0,0.0,True
+ITSM-00092,Apply Fix,2026-11-11 12:00:00+00:00,ops_engineer,it_operations,18.0,90.0,0.0,True
+ITSM-00092,Close Ticket,2026-11-11 12:03:00+00:00,l1_engineer,it_operations,4.0,90.0,0.0,True
+ITSM-00093,Ticket Created,2026-11-07 11:12:00+00:00,portal_intake,it_operations,1.0,90.0,0.0,True
+ITSM-00093,Auto Classify,2026-11-07 11:16:00+00:00,triage_service,it_operations,1.5,90.0,0.0,True
+ITSM-00093,Assign L1 Support,2026-11-07 11:28:00+00:00,l1_queue,it_operations,8.0,90.0,0.0,True
+ITSM-00093,Diagnose Issue,2026-11-07 11:58:00+00:00,l1_engineer,it_operations,16.0,90.0,0.0,True
+ITSM-00093,Apply Fix,2026-11-07 12:22:00+00:00,ops_engineer,it_operations,18.0,90.0,0.0,True
+ITSM-00093,Verify Resolution,2026-11-07 12:42:00+00:00,qa_analyst,it_operations,12.0,90.0,0.0,True
+ITSM-00093,Close Ticket,2026-11-07 12:45:00+00:00,service_desk,it_operations,3.0,90.0,0.0,True
+ITSM-00094,Ticket Created,2026-11-14 15:41:00+00:00,portal_intake,it_operations,1.0,90.0,0.0,True
+ITSM-00094,Auto Classify,2026-11-14 15:45:00+00:00,triage_service,it_operations,1.5,90.0,0.0,True
+ITSM-00094,Assign L1 Support,2026-11-14 15:54:00+00:00,l1_queue,it_operations,8.0,90.0,0.0,True
+ITSM-00094,Diagnose Issue,2026-11-14 16:17:00+00:00,l1_engineer,it_operations,16.0,90.0,0.0,True
+ITSM-00094,Apply Fix,2026-11-14 16:37:00+00:00,ops_engineer,it_operations,18.0,90.0,0.0,True
+ITSM-00094,Verify Resolution,2026-11-14 16:59:00+00:00,qa_analyst,it_operations,12.0,90.0,0.0,True
+ITSM-00094,Close Ticket,2026-11-14 17:06:00+00:00,service_desk,it_operations,3.0,90.0,0.0,True
+ITSM-00095,Ticket Created,2026-11-03 17:10:00+00:00,portal_intake,it_operations,1.0,90.0,0.0,True
+ITSM-00095,Auto Classify,2026-11-03 17:14:00+00:00,triage_service,it_operations,1.5,90.0,0.0,True
+ITSM-00095,Assign L1 Support,2026-11-03 18:25:00+00:00,l1_queue,it_operations,8.0,90.0,0.0,True
+ITSM-00095,Diagnose Issue,2026-11-03 18:56:00+00:00,l1_engineer,it_operations,16.0,90.0,0.0,True
+ITSM-00095,Escalate L2,2026-11-03 21:58:00+00:00,l2_queue,it_operations,22.0,90.0,0.0,True
+ITSM-00095,Assign L1 Support,2026-11-03 22:53:00+00:00,l1_queue,it_operations,12.0,90.0,0.0,True
+ITSM-00095,Diagnose Issue,2026-11-03 23:09:00+00:00,l2_engineer,it_operations,25.0,90.0,0.0,True
+ITSM-00095,Apply Fix,2026-11-03 23:33:00+00:00,ops_engineer,it_operations,18.0,90.0,0.0,True
+ITSM-00095,Verify Resolution,2026-11-03 23:47:00+00:00,qa_analyst,it_operations,12.0,90.0,0.0,True
+ITSM-00095,Close Ticket,2026-11-03 23:51:00+00:00,service_desk,it_operations,3.0,90.0,0.0,True
+ITSM-00096,Ticket Created,2026-11-07 01:52:00+00:00,portal_intake,it_operations,1.0,90.0,0.0,True
+ITSM-00096,Auto Classify,2026-11-07 01:57:00+00:00,triage_service,it_operations,1.5,90.0,0.0,True
+ITSM-00096,Assign L1 Support,2026-11-07 02:14:00+00:00,l1_queue,it_operations,8.0,90.0,0.0,True
+ITSM-00096,Diagnose Issue,2026-11-07 02:24:00+00:00,l1_engineer,it_operations,16.0,90.0,0.0,True
+ITSM-00096,Apply Fix,2026-11-07 02:55:00+00:00,ops_engineer,it_operations,18.0,90.0,0.0,True
+ITSM-00096,Verify Resolution,2026-11-07 03:34:00+00:00,qa_analyst,it_operations,12.0,90.0,0.0,True
+ITSM-00096,Close Ticket,2026-11-07 03:40:00+00:00,service_desk,it_operations,3.0,90.0,0.0,True
+ITSM-00097,Ticket Created,2026-11-11 20:20:00+00:00,portal_intake,it_operations,1.0,90.0,0.0,True
+ITSM-00097,Auto Classify,2026-11-11 20:25:00+00:00,triage_service,it_operations,1.5,90.0,0.0,True
+ITSM-00097,Assign L1 Support,2026-11-11 22:36:00+00:00,l1_queue,it_operations,8.0,90.0,0.0,True
+ITSM-00097,Diagnose Issue,2026-11-11 23:01:00+00:00,l1_engineer,it_operations,16.0,90.0,0.0,True
+ITSM-00097,Escalate L2,2026-11-12 03:01:00+00:00,l2_queue,it_operations,22.0,90.0,0.0,True
+ITSM-00097,Assign L1 Support,2026-11-12 03:49:00+00:00,l1_queue,it_operations,12.0,90.0,0.0,True
+ITSM-00097,Diagnose Issue,2026-11-12 04:28:00+00:00,l2_engineer,it_operations,25.0,90.0,0.0,True
+ITSM-00097,Apply Fix,2026-11-12 04:39:00+00:00,ops_engineer,it_operations,18.0,90.0,0.0,True
+ITSM-00097,Verify Resolution,2026-11-12 04:57:00+00:00,qa_analyst,it_operations,12.0,90.0,0.0,True
+ITSM-00097,Close Ticket,2026-11-12 05:01:00+00:00,service_desk,it_operations,3.0,90.0,0.0,True
+ITSM-00098,Ticket Created,2026-11-13 19:59:00+00:00,portal_intake,it_operations,1.0,90.0,0.0,True
+ITSM-00098,Auto Classify,2026-11-13 20:03:00+00:00,triage_service,it_operations,1.5,90.0,0.0,True
+ITSM-00098,Assign L1 Support,2026-11-13 20:53:00+00:00,l1_queue,it_operations,8.0,90.0,0.0,True
+ITSM-00098,Diagnose Issue,2026-11-13 21:03:00+00:00,l1_engineer,it_operations,16.0,90.0,0.0,True
+ITSM-00098,Escalate L2,2026-11-14 01:04:00+00:00,l2_queue,it_operations,22.0,90.0,0.0,True
+ITSM-00098,Assign L1 Support,2026-11-14 02:02:00+00:00,l1_queue,it_operations,12.0,90.0,0.0,True
+ITSM-00098,Diagnose Issue,2026-11-14 02:42:00+00:00,l2_engineer,it_operations,25.0,90.0,0.0,True
+ITSM-00098,Apply Fix,2026-11-14 02:59:00+00:00,ops_engineer,it_operations,18.0,90.0,0.0,True
+ITSM-00098,Close Ticket,2026-11-14 03:04:00+00:00,l1_engineer,it_operations,4.0,90.0,0.0,True
+ITSM-00099,Ticket Created,2026-11-08 09:43:00+00:00,portal_intake,it_operations,1.0,90.0,0.0,True
+ITSM-00099,Auto Classify,2026-11-08 09:45:00+00:00,triage_service,it_operations,1.5,90.0,0.0,True
+ITSM-00099,Assign L1 Support,2026-11-08 10:02:00+00:00,l1_queue,it_operations,8.0,90.0,0.0,True
+ITSM-00099,Diagnose Issue,2026-11-08 10:15:00+00:00,l1_engineer,it_operations,16.0,90.0,0.0,True
+ITSM-00099,Apply Fix,2026-11-08 10:39:00+00:00,ops_engineer,it_operations,18.0,90.0,0.0,True
+ITSM-00099,Verify Resolution,2026-11-08 10:54:00+00:00,qa_analyst,it_operations,12.0,90.0,0.0,True
+ITSM-00099,Close Ticket,2026-11-08 11:01:00+00:00,service_desk,it_operations,3.0,90.0,0.0,True
+ITSM-00100,Ticket Created,2026-11-04 20:08:00+00:00,portal_intake,it_operations,1.0,90.0,0.0,True
+ITSM-00100,Auto Classify,2026-11-04 20:11:00+00:00,triage_service,it_operations,1.5,90.0,0.0,True
+ITSM-00100,Assign L1 Support,2026-11-04 20:21:00+00:00,l1_queue,it_operations,8.0,90.0,0.0,True
+ITSM-00100,Diagnose Issue,2026-11-04 20:46:00+00:00,l1_engineer,it_operations,16.0,90.0,0.0,True
+ITSM-00100,Apply Fix,2026-11-04 21:11:00+00:00,ops_engineer,it_operations,18.0,90.0,0.0,True
+ITSM-00100,Verify Resolution,2026-11-04 21:30:00+00:00,qa_analyst,it_operations,12.0,90.0,0.0,True
+ITSM-00100,Close Ticket,2026-11-04 21:35:00+00:00,service_desk,it_operations,3.0,90.0,0.0,True
+ITSM-00101,Ticket Created,2026-11-13 21:06:00+00:00,portal_intake,it_operations,1.0,90.0,0.0,True
+ITSM-00101,Auto Classify,2026-11-13 21:11:00+00:00,triage_service,it_operations,1.5,90.0,0.0,True
+ITSM-00101,Assign L1 Support,2026-11-13 23:21:00+00:00,l1_queue,it_operations,8.0,90.0,0.0,True
+ITSM-00101,Diagnose Issue,2026-11-13 23:35:00+00:00,l1_engineer,it_operations,16.0,90.0,0.0,True
+ITSM-00101,Escalate L2,2026-11-14 01:12:00+00:00,l2_queue,it_operations,22.0,90.0,0.0,True
+ITSM-00101,Assign L1 Support,2026-11-14 01:49:00+00:00,l1_queue,it_operations,12.0,90.0,0.0,True
+ITSM-00101,Diagnose Issue,2026-11-14 02:28:00+00:00,l2_engineer,it_operations,25.0,90.0,0.0,True
+ITSM-00101,Apply Fix,2026-11-14 02:51:00+00:00,ops_engineer,it_operations,18.0,90.0,0.0,True
+ITSM-00101,Close Ticket,2026-11-14 02:59:00+00:00,l1_engineer,it_operations,4.0,90.0,0.0,True
+ITSM-00102,Ticket Created,2026-11-12 21:20:00+00:00,portal_intake,it_operations,1.0,90.0,0.0,True
+ITSM-00102,Auto Classify,2026-11-12 21:23:00+00:00,triage_service,it_operations,1.5,90.0,0.0,True
+ITSM-00102,Assign L1 Support,2026-11-12 23:45:00+00:00,l1_queue,it_operations,8.0,90.0,0.0,True
+ITSM-00102,Diagnose Issue,2026-11-13 00:13:00+00:00,l1_engineer,it_operations,16.0,90.0,0.0,True
+ITSM-00102,Escalate L2,2026-11-13 04:01:00+00:00,l2_queue,it_operations,22.0,90.0,0.0,True
+ITSM-00102,Assign L1 Support,2026-11-13 04:52:00+00:00,l1_queue,it_operations,12.0,90.0,0.0,True
+ITSM-00102,Diagnose Issue,2026-11-13 05:34:00+00:00,l2_engineer,it_operations,25.0,90.0,0.0,True
+ITSM-00102,Apply Fix,2026-11-13 05:48:00+00:00,ops_engineer,it_operations,18.0,90.0,0.0,True
+ITSM-00102,Verify Resolution,2026-11-13 06:14:00+00:00,qa_analyst,it_operations,12.0,90.0,0.0,True
+ITSM-00102,Close Ticket,2026-11-13 06:20:00+00:00,service_desk,it_operations,3.0,90.0,0.0,True
+ITSM-00103,Ticket Created,2026-11-12 08:33:00+00:00,portal_intake,it_operations,1.0,90.0,0.0,True
+ITSM-00103,Auto Classify,2026-11-12 08:37:00+00:00,triage_service,it_operations,1.5,90.0,0.0,True
+ITSM-00103,Assign L1 Support,2026-11-12 08:48:00+00:00,l1_queue,it_operations,8.0,90.0,0.0,True
+ITSM-00103,Diagnose Issue,2026-11-12 09:08:00+00:00,l1_engineer,it_operations,16.0,90.0,0.0,True
+ITSM-00103,Apply Fix,2026-11-12 09:24:00+00:00,ops_engineer,it_operations,18.0,90.0,0.0,True
+ITSM-00103,Verify Resolution,2026-11-12 09:58:00+00:00,qa_analyst,it_operations,12.0,90.0,0.0,True
+ITSM-00103,Close Ticket,2026-11-12 10:01:00+00:00,service_desk,it_operations,3.0,90.0,0.0,True
+ITSM-00104,Ticket Created,2026-11-14 08:18:00+00:00,portal_intake,it_operations,1.0,90.0,0.0,True
+ITSM-00104,Auto Classify,2026-11-14 08:19:00+00:00,triage_service,it_operations,1.5,90.0,0.0,True
+ITSM-00104,Assign L1 Support,2026-11-14 08:28:00+00:00,l1_queue,it_operations,8.0,90.0,0.0,True
+ITSM-00104,Diagnose Issue,2026-11-14 09:01:00+00:00,l1_engineer,it_operations,16.0,90.0,0.0,True
+ITSM-00104,Apply Fix,2026-11-14 09:26:00+00:00,ops_engineer,it_operations,18.0,90.0,0.0,True
+ITSM-00104,Verify Resolution,2026-11-14 10:00:00+00:00,qa_analyst,it_operations,12.0,90.0,0.0,True
+ITSM-00104,Close Ticket,2026-11-14 10:08:00+00:00,service_desk,it_operations,3.0,90.0,0.0,True
+ITSM-00105,Ticket Created,2026-11-10 00:15:00+00:00,portal_intake,it_operations,1.0,90.0,0.0,True
+ITSM-00105,Auto Classify,2026-11-10 00:17:00+00:00,triage_service,it_operations,1.5,90.0,0.0,True
+ITSM-00105,Assign L1 Support,2026-11-10 00:28:00+00:00,l1_queue,it_operations,8.0,90.0,0.0,True
+ITSM-00105,Diagnose Issue,2026-11-10 00:39:00+00:00,l1_engineer,it_operations,16.0,90.0,0.0,True
+ITSM-00105,Apply Fix,2026-11-10 00:53:00+00:00,ops_engineer,it_operations,18.0,90.0,0.0,True
+ITSM-00105,Verify Resolution,2026-11-10 01:21:00+00:00,qa_analyst,it_operations,12.0,90.0,0.0,True
+ITSM-00105,Close Ticket,2026-11-10 01:27:00+00:00,service_desk,it_operations,3.0,90.0,0.0,True
+ITSM-00106,Ticket Created,2026-11-08 21:20:00+00:00,portal_intake,it_operations,1.0,90.0,0.0,True
+ITSM-00106,Auto Classify,2026-11-08 21:21:00+00:00,triage_service,it_operations,1.5,90.0,0.0,True
+ITSM-00106,Assign L1 Support,2026-11-08 21:33:00+00:00,l1_queue,it_operations,8.0,90.0,0.0,True
+ITSM-00106,Diagnose Issue,2026-11-08 21:57:00+00:00,l1_engineer,it_operations,16.0,90.0,0.0,True
+ITSM-00106,Apply Fix,2026-11-08 22:07:00+00:00,ops_engineer,it_operations,18.0,90.0,0.0,True
+ITSM-00106,Verify Resolution,2026-11-08 22:42:00+00:00,qa_analyst,it_operations,12.0,90.0,0.0,True
+ITSM-00106,Close Ticket,2026-11-08 22:45:00+00:00,service_desk,it_operations,3.0,90.0,0.0,True
+ITSM-00107,Ticket Created,2026-11-10 15:55:00+00:00,portal_intake,it_operations,1.0,90.0,0.0,True
+ITSM-00107,Auto Classify,2026-11-10 15:59:00+00:00,triage_service,it_operations,1.5,90.0,0.0,True
+ITSM-00107,Assign L1 Support,2026-11-10 16:15:00+00:00,l1_queue,it_operations,8.0,90.0,0.0,True
+ITSM-00107,Diagnose Issue,2026-11-10 16:33:00+00:00,l1_engineer,it_operations,16.0,90.0,0.0,True
+ITSM-00107,Apply Fix,2026-11-10 16:53:00+00:00,ops_engineer,it_operations,18.0,90.0,0.0,True
+ITSM-00107,Verify Resolution,2026-11-10 17:24:00+00:00,qa_analyst,it_operations,12.0,90.0,0.0,True
+ITSM-00107,Close Ticket,2026-11-10 17:31:00+00:00,service_desk,it_operations,3.0,90.0,0.0,True
+ITSM-00108,Ticket Created,2026-11-10 09:07:00+00:00,portal_intake,it_operations,1.0,90.0,0.0,True
+ITSM-00108,Auto Classify,2026-11-10 09:12:00+00:00,triage_service,it_operations,1.5,90.0,0.0,True
+ITSM-00108,Assign L1 Support,2026-11-10 09:22:00+00:00,l1_queue,it_operations,8.0,90.0,0.0,True
+ITSM-00108,Diagnose Issue,2026-11-10 09:42:00+00:00,l1_engineer,it_operations,16.0,90.0,0.0,True
+ITSM-00108,Apply Fix,2026-11-10 10:12:00+00:00,ops_engineer,it_operations,18.0,90.0,0.0,True
+ITSM-00108,Verify Resolution,2026-11-10 10:46:00+00:00,qa_analyst,it_operations,12.0,90.0,0.0,True
+ITSM-00108,Close Ticket,2026-11-10 10:54:00+00:00,service_desk,it_operations,3.0,90.0,0.0,True
+ITSM-00109,Ticket Created,2026-11-12 10:30:00+00:00,portal_intake,it_operations,1.0,90.0,0.0,True
+ITSM-00109,Auto Classify,2026-11-12 10:32:00+00:00,triage_service,it_operations,1.5,90.0,0.0,True
+ITSM-00109,Assign L1 Support,2026-11-12 12:27:00+00:00,l1_queue,it_operations,8.0,90.0,0.0,True
+ITSM-00109,Diagnose Issue,2026-11-12 12:58:00+00:00,l1_engineer,it_operations,16.0,90.0,0.0,True
+ITSM-00109,Escalate L2,2026-11-12 15:31:00+00:00,l2_queue,it_operations,22.0,90.0,0.0,True
+ITSM-00109,Assign L1 Support,2026-11-12 16:05:00+00:00,l1_queue,it_operations,12.0,90.0,0.0,True
+ITSM-00109,Diagnose Issue,2026-11-12 16:43:00+00:00,l2_engineer,it_operations,25.0,90.0,0.0,True
+ITSM-00109,Apply Fix,2026-11-12 16:55:00+00:00,ops_engineer,it_operations,18.0,90.0,0.0,True
+ITSM-00109,Verify Resolution,2026-11-12 17:20:00+00:00,qa_analyst,it_operations,12.0,90.0,0.0,True
+ITSM-00109,Close Ticket,2026-11-12 17:22:00+00:00,service_desk,it_operations,3.0,90.0,0.0,True
+ITSM-00110,Ticket Created,2026-11-03 14:54:00+00:00,portal_intake,it_operations,1.0,90.0,0.0,True
+ITSM-00110,Auto Classify,2026-11-03 14:55:00+00:00,triage_service,it_operations,1.5,90.0,0.0,True
+ITSM-00110,Assign L1 Support,2026-11-03 15:04:00+00:00,l1_queue,it_operations,8.0,90.0,0.0,True
+ITSM-00110,Diagnose Issue,2026-11-03 15:39:00+00:00,l1_engineer,it_operations,16.0,90.0,0.0,True
+ITSM-00110,Apply Fix,2026-11-03 15:50:00+00:00,ops_engineer,it_operations,18.0,90.0,0.0,True
+ITSM-00110,Verify Resolution,2026-11-03 16:11:00+00:00,qa_analyst,it_operations,12.0,90.0,0.0,True
+ITSM-00110,Close Ticket,2026-11-03 16:15:00+00:00,service_desk,it_operations,3.0,90.0,0.0,True
+ITSM-00111,Ticket Created,2026-11-09 20:44:00+00:00,portal_intake,it_operations,1.0,90.0,0.0,True
+ITSM-00111,Auto Classify,2026-11-09 20:49:00+00:00,triage_service,it_operations,1.5,90.0,0.0,True
+ITSM-00111,Assign L1 Support,2026-11-09 22:51:00+00:00,l1_queue,it_operations,8.0,90.0,0.0,True
+ITSM-00111,Diagnose Issue,2026-11-09 23:26:00+00:00,l1_engineer,it_operations,16.0,90.0,0.0,True
+ITSM-00111,Escalate L2,2026-11-10 01:32:00+00:00,l2_queue,it_operations,22.0,90.0,0.0,True
+ITSM-00111,Assign L1 Support,2026-11-10 02:02:00+00:00,l1_queue,it_operations,12.0,90.0,0.0,True
+ITSM-00111,Diagnose Issue,2026-11-10 02:22:00+00:00,l2_engineer,it_operations,25.0,90.0,0.0,True
+ITSM-00111,Apply Fix,2026-11-10 02:34:00+00:00,ops_engineer,it_operations,18.0,90.0,0.0,True
+ITSM-00111,Verify Resolution,2026-11-10 03:05:00+00:00,qa_analyst,it_operations,12.0,90.0,0.0,True
+ITSM-00111,Close Ticket,2026-11-10 03:13:00+00:00,service_desk,it_operations,3.0,90.0,0.0,True
+ITSM-00112,Ticket Created,2026-11-10 00:58:00+00:00,portal_intake,it_operations,1.0,90.0,0.0,True
+ITSM-00112,Auto Classify,2026-11-10 01:00:00+00:00,triage_service,it_operations,1.5,90.0,0.0,True
+ITSM-00112,Assign L1 Support,2026-11-10 02:04:00+00:00,l1_queue,it_operations,8.0,90.0,0.0,True
+ITSM-00112,Diagnose Issue,2026-11-10 02:28:00+00:00,l1_engineer,it_operations,16.0,90.0,0.0,True
+ITSM-00112,Escalate L2,2026-11-10 06:31:00+00:00,l2_queue,it_operations,22.0,90.0,0.0,True
+ITSM-00112,Assign L1 Support,2026-11-10 07:07:00+00:00,l1_queue,it_operations,12.0,90.0,0.0,True
+ITSM-00112,Diagnose Issue,2026-11-10 07:36:00+00:00,l2_engineer,it_operations,25.0,90.0,0.0,True
+ITSM-00112,Apply Fix,2026-11-10 07:54:00+00:00,ops_engineer,it_operations,18.0,90.0,0.0,True
+ITSM-00112,Verify Resolution,2026-11-10 08:27:00+00:00,qa_analyst,it_operations,12.0,90.0,0.0,True
+ITSM-00112,Close Ticket,2026-11-10 08:29:00+00:00,service_desk,it_operations,3.0,90.0,0.0,True
+ITSM-00113,Ticket Created,2026-11-11 22:06:00+00:00,portal_intake,it_operations,1.0,90.0,0.0,True
+ITSM-00113,Auto Classify,2026-11-11 22:07:00+00:00,triage_service,it_operations,1.5,90.0,0.0,True
+ITSM-00113,Assign L1 Support,2026-11-11 22:18:00+00:00,l1_queue,it_operations,8.0,90.0,0.0,True
+ITSM-00113,Diagnose Issue,2026-11-11 22:39:00+00:00,l1_engineer,it_operations,16.0,90.0,0.0,True
+ITSM-00113,Apply Fix,2026-11-11 23:07:00+00:00,ops_engineer,it_operations,18.0,90.0,0.0,True
+ITSM-00113,Verify Resolution,2026-11-11 23:28:00+00:00,qa_analyst,it_operations,12.0,90.0,0.0,True
+ITSM-00113,Close Ticket,2026-11-11 23:35:00+00:00,service_desk,it_operations,3.0,90.0,0.0,True
+ITSM-00114,Ticket Created,2026-11-10 23:45:00+00:00,portal_intake,it_operations,1.0,90.0,0.0,True
+ITSM-00114,Auto Classify,2026-11-10 23:47:00+00:00,triage_service,it_operations,1.5,90.0,0.0,True
+ITSM-00114,Assign L1 Support,2026-11-10 23:57:00+00:00,l1_queue,it_operations,8.0,90.0,0.0,True
+ITSM-00114,Diagnose Issue,2026-11-11 00:22:00+00:00,l1_engineer,it_operations,16.0,90.0,0.0,True
+ITSM-00114,Apply Fix,2026-11-11 00:35:00+00:00,ops_engineer,it_operations,18.0,90.0,0.0,True
+ITSM-00114,Verify Resolution,2026-11-11 00:54:00+00:00,qa_analyst,it_operations,12.0,90.0,0.0,True
+ITSM-00114,Close Ticket,2026-11-11 00:59:00+00:00,service_desk,it_operations,3.0,90.0,0.0,True
+ITSM-00115,Ticket Created,2026-11-14 08:23:00+00:00,portal_intake,it_operations,1.0,90.0,0.0,True
+ITSM-00115,Auto Classify,2026-11-14 08:26:00+00:00,triage_service,it_operations,1.5,90.0,0.0,True
+ITSM-00115,Assign L1 Support,2026-11-14 09:03:00+00:00,l1_queue,it_operations,8.0,90.0,0.0,True
+ITSM-00115,Diagnose Issue,2026-11-14 09:34:00+00:00,l1_engineer,it_operations,16.0,90.0,0.0,True
+ITSM-00115,Escalate L2,2026-11-14 12:35:00+00:00,l2_queue,it_operations,22.0,90.0,0.0,True
+ITSM-00115,Assign L1 Support,2026-11-14 13:12:00+00:00,l1_queue,it_operations,12.0,90.0,0.0,True
+ITSM-00115,Diagnose Issue,2026-11-14 13:27:00+00:00,l2_engineer,it_operations,25.0,90.0,0.0,True
+ITSM-00115,Apply Fix,2026-11-14 13:55:00+00:00,ops_engineer,it_operations,18.0,90.0,0.0,True
+ITSM-00115,Verify Resolution,2026-11-14 14:34:00+00:00,qa_analyst,it_operations,12.0,90.0,0.0,True
+ITSM-00115,Close Ticket,2026-11-14 14:41:00+00:00,service_desk,it_operations,3.0,90.0,0.0,True
+ITSM-00116,Ticket Created,2026-11-02 10:49:00+00:00,portal_intake,it_operations,1.0,90.0,0.0,True
+ITSM-00116,Auto Classify,2026-11-02 10:51:00+00:00,triage_service,it_operations,1.5,90.0,0.0,True
+ITSM-00116,Assign L1 Support,2026-11-02 11:04:00+00:00,l1_queue,it_operations,8.0,90.0,0.0,True
+ITSM-00116,Diagnose Issue,2026-11-02 11:39:00+00:00,l1_engineer,it_operations,16.0,90.0,0.0,True
+ITSM-00116,Apply Fix,2026-11-02 12:00:00+00:00,ops_engineer,it_operations,18.0,90.0,0.0,True
+ITSM-00116,Verify Resolution,2026-11-02 12:19:00+00:00,qa_analyst,it_operations,12.0,90.0,0.0,True
+ITSM-00116,Close Ticket,2026-11-02 12:26:00+00:00,service_desk,it_operations,3.0,90.0,0.0,True
+ITSM-00117,Ticket Created,2026-11-05 15:53:00+00:00,portal_intake,it_operations,1.0,90.0,0.0,True
+ITSM-00117,Auto Classify,2026-11-05 15:55:00+00:00,triage_service,it_operations,1.5,90.0,0.0,True
+ITSM-00117,Assign L1 Support,2026-11-05 16:09:00+00:00,l1_queue,it_operations,8.0,90.0,0.0,True
+ITSM-00117,Diagnose Issue,2026-11-05 16:22:00+00:00,l1_engineer,it_operations,16.0,90.0,0.0,True
+ITSM-00117,Apply Fix,2026-11-05 16:52:00+00:00,ops_engineer,it_operations,18.0,90.0,0.0,True
+ITSM-00117,Verify Resolution,2026-11-05 17:24:00+00:00,qa_analyst,it_operations,12.0,90.0,0.0,True
+ITSM-00117,Close Ticket,2026-11-05 17:26:00+00:00,service_desk,it_operations,3.0,90.0,0.0,True
+ITSM-00118,Ticket Created,2026-11-08 08:45:00+00:00,portal_intake,it_operations,1.0,90.0,0.0,True
+ITSM-00118,Auto Classify,2026-11-08 08:47:00+00:00,triage_service,it_operations,1.5,90.0,0.0,True
+ITSM-00118,Assign L1 Support,2026-11-08 09:33:00+00:00,l1_queue,it_operations,8.0,90.0,0.0,True
+ITSM-00118,Diagnose Issue,2026-11-08 09:52:00+00:00,l1_engineer,it_operations,16.0,90.0,0.0,True
+ITSM-00118,Escalate L2,2026-11-08 12:35:00+00:00,l2_queue,it_operations,22.0,90.0,0.0,True
+ITSM-00118,Assign L1 Support,2026-11-08 13:21:00+00:00,l1_queue,it_operations,12.0,90.0,0.0,True
+ITSM-00118,Diagnose Issue,2026-11-08 13:41:00+00:00,l2_engineer,it_operations,25.0,90.0,0.0,True
+ITSM-00118,Apply Fix,2026-11-08 13:57:00+00:00,ops_engineer,it_operations,18.0,90.0,0.0,True
+ITSM-00118,Verify Resolution,2026-11-08 14:13:00+00:00,qa_analyst,it_operations,12.0,90.0,0.0,True
+ITSM-00118,Close Ticket,2026-11-08 14:21:00+00:00,service_desk,it_operations,3.0,90.0,0.0,True
+ITSM-00119,Ticket Created,2026-11-13 14:38:00+00:00,portal_intake,it_operations,1.0,90.0,0.0,True
+ITSM-00119,Auto Classify,2026-11-13 14:41:00+00:00,triage_service,it_operations,1.5,90.0,0.0,True
+ITSM-00119,Assign L1 Support,2026-11-13 14:58:00+00:00,l1_queue,it_operations,8.0,90.0,0.0,True
+ITSM-00119,Diagnose Issue,2026-11-13 15:13:00+00:00,l1_engineer,it_operations,16.0,90.0,0.0,True
+ITSM-00119,Apply Fix,2026-11-13 15:31:00+00:00,ops_engineer,it_operations,18.0,90.0,0.0,True
+ITSM-00119,Verify Resolution,2026-11-13 16:09:00+00:00,qa_analyst,it_operations,12.0,90.0,0.0,True
+ITSM-00119,Close Ticket,2026-11-13 16:14:00+00:00,service_desk,it_operations,3.0,90.0,0.0,True
+ITSM-00120,Ticket Created,2026-11-08 01:12:00+00:00,portal_intake,it_operations,1.0,90.0,0.0,True
+ITSM-00120,Auto Classify,2026-11-08 01:16:00+00:00,triage_service,it_operations,1.5,90.0,0.0,True
+ITSM-00120,Assign L1 Support,2026-11-08 03:54:00+00:00,l1_queue,it_operations,8.0,90.0,0.0,True
+ITSM-00120,Diagnose Issue,2026-11-08 04:06:00+00:00,l1_engineer,it_operations,16.0,90.0,0.0,True
+ITSM-00120,Escalate L2,2026-11-08 06:02:00+00:00,l2_queue,it_operations,22.0,90.0,0.0,True
+ITSM-00120,Assign L1 Support,2026-11-08 06:36:00+00:00,l1_queue,it_operations,12.0,90.0,0.0,True
+ITSM-00120,Diagnose Issue,2026-11-08 07:18:00+00:00,l2_engineer,it_operations,25.0,90.0,0.0,True
+ITSM-00120,Apply Fix,2026-11-08 07:49:00+00:00,ops_engineer,it_operations,18.0,90.0,0.0,True
+ITSM-00120,Verify Resolution,2026-11-08 08:24:00+00:00,qa_analyst,it_operations,12.0,90.0,0.0,True
+ITSM-00120,Close Ticket,2026-11-08 08:31:00+00:00,service_desk,it_operations,3.0,90.0,0.0,True
+ITSM-00121,Ticket Created,2026-11-10 09:04:00+00:00,portal_intake,it_operations,1.0,90.0,0.0,True
+ITSM-00121,Auto Classify,2026-11-10 09:05:00+00:00,triage_service,it_operations,1.5,90.0,0.0,True
+ITSM-00121,Assign L1 Support,2026-11-10 09:21:00+00:00,l1_queue,it_operations,8.0,90.0,0.0,True
+ITSM-00121,Diagnose Issue,2026-11-10 09:43:00+00:00,l1_engineer,it_operations,16.0,90.0,0.0,True
+ITSM-00121,Apply Fix,2026-11-10 09:53:00+00:00,ops_engineer,it_operations,18.0,90.0,0.0,True
+ITSM-00121,Verify Resolution,2026-11-10 10:13:00+00:00,qa_analyst,it_operations,12.0,90.0,0.0,True
+ITSM-00121,Close Ticket,2026-11-10 10:19:00+00:00,service_desk,it_operations,3.0,90.0,0.0,True
+ITSM-00122,Ticket Created,2026-11-04 03:32:00+00:00,portal_intake,it_operations,1.0,90.0,0.0,True
+ITSM-00122,Auto Classify,2026-11-04 03:35:00+00:00,triage_service,it_operations,1.5,90.0,0.0,True
+ITSM-00122,Assign L1 Support,2026-11-04 03:48:00+00:00,l1_queue,it_operations,8.0,90.0,0.0,True
+ITSM-00122,Diagnose Issue,2026-11-04 04:10:00+00:00,l1_engineer,it_operations,16.0,90.0,0.0,True
+ITSM-00122,Apply Fix,2026-11-04 04:40:00+00:00,ops_engineer,it_operations,18.0,90.0,0.0,True
+ITSM-00122,Verify Resolution,2026-11-04 05:03:00+00:00,qa_analyst,it_operations,12.0,90.0,0.0,True
+ITSM-00122,Close Ticket,2026-11-04 05:05:00+00:00,service_desk,it_operations,3.0,90.0,0.0,True
+ITSM-00123,Ticket Created,2026-11-06 15:44:00+00:00,portal_intake,it_operations,1.0,90.0,0.0,True
+ITSM-00123,Auto Classify,2026-11-06 15:47:00+00:00,triage_service,it_operations,1.5,90.0,0.0,True
+ITSM-00123,Assign L1 Support,2026-11-06 16:05:00+00:00,l1_queue,it_operations,8.0,90.0,0.0,True
+ITSM-00123,Diagnose Issue,2026-11-06 16:34:00+00:00,l1_engineer,it_operations,16.0,90.0,0.0,True
+ITSM-00123,Apply Fix,2026-11-06 16:51:00+00:00,ops_engineer,it_operations,18.0,90.0,0.0,True
+ITSM-00123,Verify Resolution,2026-11-06 17:23:00+00:00,qa_analyst,it_operations,12.0,90.0,0.0,True
+ITSM-00123,Close Ticket,2026-11-06 17:25:00+00:00,service_desk,it_operations,3.0,90.0,0.0,True
+ITSM-00124,Ticket Created,2026-11-11 21:35:00+00:00,portal_intake,it_operations,1.0,90.0,0.0,True
+ITSM-00124,Auto Classify,2026-11-11 21:36:00+00:00,triage_service,it_operations,1.5,90.0,0.0,True
+ITSM-00124,Assign L1 Support,2026-11-11 22:28:00+00:00,l1_queue,it_operations,8.0,90.0,0.0,True
+ITSM-00124,Diagnose Issue,2026-11-11 22:39:00+00:00,l1_engineer,it_operations,16.0,90.0,0.0,True
+ITSM-00124,Escalate L2,2026-11-12 00:08:00+00:00,l2_queue,it_operations,22.0,90.0,0.0,True
+ITSM-00124,Assign L1 Support,2026-11-12 00:47:00+00:00,l1_queue,it_operations,12.0,90.0,0.0,True
+ITSM-00124,Diagnose Issue,2026-11-12 01:17:00+00:00,l2_engineer,it_operations,25.0,90.0,0.0,True
+ITSM-00124,Apply Fix,2026-11-12 01:30:00+00:00,ops_engineer,it_operations,18.0,90.0,0.0,True
+ITSM-00124,Verify Resolution,2026-11-12 01:45:00+00:00,qa_analyst,it_operations,12.0,90.0,0.0,True
+ITSM-00124,Close Ticket,2026-11-12 01:48:00+00:00,service_desk,it_operations,3.0,90.0,0.0,True
+ITSM-00125,Ticket Created,2026-11-13 13:37:00+00:00,portal_intake,it_operations,1.0,90.0,0.0,True
+ITSM-00125,Auto Classify,2026-11-13 13:42:00+00:00,triage_service,it_operations,1.5,90.0,0.0,True
+ITSM-00125,Assign L1 Support,2026-11-13 13:52:00+00:00,l1_queue,it_operations,8.0,90.0,0.0,True
+ITSM-00125,Diagnose Issue,2026-11-13 14:20:00+00:00,l1_engineer,it_operations,16.0,90.0,0.0,True
+ITSM-00125,Apply Fix,2026-11-13 14:34:00+00:00,ops_engineer,it_operations,18.0,90.0,0.0,True
+ITSM-00125,Close Ticket,2026-11-13 14:43:00+00:00,l1_engineer,it_operations,4.0,90.0,0.0,True
+ITSM-00126,Ticket Created,2026-11-03 14:06:00+00:00,portal_intake,it_operations,1.0,90.0,0.0,True
+ITSM-00126,Auto Classify,2026-11-03 14:07:00+00:00,triage_service,it_operations,1.5,90.0,0.0,True
+ITSM-00126,Assign L1 Support,2026-11-03 14:22:00+00:00,l1_queue,it_operations,8.0,90.0,0.0,True
+ITSM-00126,Diagnose Issue,2026-11-03 14:43:00+00:00,l1_engineer,it_operations,16.0,90.0,0.0,True
+ITSM-00126,Apply Fix,2026-11-03 14:59:00+00:00,ops_engineer,it_operations,18.0,90.0,0.0,True
+ITSM-00126,Verify Resolution,2026-11-03 15:25:00+00:00,qa_analyst,it_operations,12.0,90.0,0.0,True
+ITSM-00126,Close Ticket,2026-11-03 15:30:00+00:00,service_desk,it_operations,3.0,90.0,0.0,True
+ITSM-00127,Ticket Created,2026-11-06 16:59:00+00:00,portal_intake,it_operations,1.0,90.0,0.0,True
+ITSM-00127,Auto Classify,2026-11-06 17:02:00+00:00,triage_service,it_operations,1.5,90.0,0.0,True
+ITSM-00127,Assign L1 Support,2026-11-06 18:46:00+00:00,l1_queue,it_operations,8.0,90.0,0.0,True
+ITSM-00127,Diagnose Issue,2026-11-06 19:16:00+00:00,l1_engineer,it_operations,16.0,90.0,0.0,True
+ITSM-00127,Escalate L2,2026-11-06 22:07:00+00:00,l2_queue,it_operations,22.0,90.0,0.0,True
+ITSM-00127,Assign L1 Support,2026-11-06 22:30:00+00:00,l1_queue,it_operations,12.0,90.0,0.0,True
+ITSM-00127,Diagnose Issue,2026-11-06 22:57:00+00:00,l2_engineer,it_operations,25.0,90.0,0.0,True
+ITSM-00127,Apply Fix,2026-11-06 23:15:00+00:00,ops_engineer,it_operations,18.0,90.0,0.0,True
+ITSM-00127,Verify Resolution,2026-11-06 23:33:00+00:00,qa_analyst,it_operations,12.0,90.0,0.0,True
+ITSM-00127,Close Ticket,2026-11-06 23:35:00+00:00,service_desk,it_operations,3.0,90.0,0.0,True
+ITSM-00128,Ticket Created,2026-11-11 16:23:00+00:00,portal_intake,it_operations,1.0,90.0,0.0,True
+ITSM-00128,Auto Classify,2026-11-11 16:28:00+00:00,triage_service,it_operations,1.5,90.0,0.0,True
+ITSM-00128,Assign L1 Support,2026-11-11 19:07:00+00:00,l1_queue,it_operations,8.0,90.0,0.0,True
+ITSM-00128,Diagnose Issue,2026-11-11 19:17:00+00:00,l1_engineer,it_operations,16.0,90.0,0.0,True
+ITSM-00128,Escalate L2,2026-11-11 20:49:00+00:00,l2_queue,it_operations,22.0,90.0,0.0,True
+ITSM-00128,Assign L1 Support,2026-11-11 21:30:00+00:00,l1_queue,it_operations,12.0,90.0,0.0,True
+ITSM-00128,Diagnose Issue,2026-11-11 21:52:00+00:00,l2_engineer,it_operations,25.0,90.0,0.0,True
+ITSM-00128,Apply Fix,2026-11-11 22:06:00+00:00,ops_engineer,it_operations,18.0,90.0,0.0,True
+ITSM-00128,Close Ticket,2026-11-11 22:12:00+00:00,l1_engineer,it_operations,4.0,90.0,0.0,True
+ITSM-00129,Ticket Created,2026-11-02 21:31:00+00:00,portal_intake,it_operations,1.0,90.0,0.0,True
+ITSM-00129,Auto Classify,2026-11-02 21:33:00+00:00,triage_service,it_operations,1.5,90.0,0.0,True
+ITSM-00129,Assign L1 Support,2026-11-02 21:50:00+00:00,l1_queue,it_operations,8.0,90.0,0.0,True
+ITSM-00129,Diagnose Issue,2026-11-02 22:07:00+00:00,l1_engineer,it_operations,16.0,90.0,0.0,True
+ITSM-00129,Apply Fix,2026-11-02 22:27:00+00:00,ops_engineer,it_operations,18.0,90.0,0.0,True
+ITSM-00129,Verify Resolution,2026-11-02 23:03:00+00:00,qa_analyst,it_operations,12.0,90.0,0.0,True
+ITSM-00129,Close Ticket,2026-11-02 23:06:00+00:00,service_desk,it_operations,3.0,90.0,0.0,True
+ITSM-00130,Ticket Created,2026-11-14 21:30:00+00:00,portal_intake,it_operations,1.0,90.0,0.0,True
+ITSM-00130,Auto Classify,2026-11-14 21:32:00+00:00,triage_service,it_operations,1.5,90.0,0.0,True
+ITSM-00130,Assign L1 Support,2026-11-14 21:44:00+00:00,l1_queue,it_operations,8.0,90.0,0.0,True
+ITSM-00130,Diagnose Issue,2026-11-14 22:02:00+00:00,l1_engineer,it_operations,16.0,90.0,0.0,True
+ITSM-00130,Apply Fix,2026-11-14 22:17:00+00:00,ops_engineer,it_operations,18.0,90.0,0.0,True
+ITSM-00130,Close Ticket,2026-11-14 22:21:00+00:00,l1_engineer,it_operations,4.0,90.0,0.0,True
+ITSM-00131,Ticket Created,2026-11-01 22:05:00+00:00,portal_intake,it_operations,1.0,90.0,0.0,True
+ITSM-00131,Auto Classify,2026-11-01 22:10:00+00:00,triage_service,it_operations,1.5,90.0,0.0,True
+ITSM-00131,Assign L1 Support,2026-11-01 22:19:00+00:00,l1_queue,it_operations,8.0,90.0,0.0,True
+ITSM-00131,Diagnose Issue,2026-11-01 22:29:00+00:00,l1_engineer,it_operations,16.0,90.0,0.0,True
+ITSM-00131,Apply Fix,2026-11-01 22:44:00+00:00,ops_engineer,it_operations,18.0,90.0,0.0,True
+ITSM-00131,Close Ticket,2026-11-01 22:51:00+00:00,l1_engineer,it_operations,4.0,90.0,0.0,True
+ITSM-00132,Ticket Created,2026-11-02 12:38:00+00:00,portal_intake,it_operations,1.0,90.0,0.0,True
+ITSM-00132,Auto Classify,2026-11-02 12:39:00+00:00,triage_service,it_operations,1.5,90.0,0.0,True
+ITSM-00132,Assign L1 Support,2026-11-02 12:50:00+00:00,l1_queue,it_operations,8.0,90.0,0.0,True
+ITSM-00132,Diagnose Issue,2026-11-02 13:14:00+00:00,l1_engineer,it_operations,16.0,90.0,0.0,True
+ITSM-00132,Apply Fix,2026-11-02 13:35:00+00:00,ops_engineer,it_operations,18.0,90.0,0.0,True
+ITSM-00132,Close Ticket,2026-11-02 13:39:00+00:00,l1_engineer,it_operations,4.0,90.0,0.0,True
+ITSM-00133,Ticket Created,2026-11-11 14:52:00+00:00,portal_intake,it_operations,1.0,90.0,0.0,True
+ITSM-00133,Auto Classify,2026-11-11 14:57:00+00:00,triage_service,it_operations,1.5,90.0,0.0,True
+ITSM-00133,Assign L1 Support,2026-11-11 15:05:00+00:00,l1_queue,it_operations,8.0,90.0,0.0,True
+ITSM-00133,Diagnose Issue,2026-11-11 15:29:00+00:00,l1_engineer,it_operations,16.0,90.0,0.0,True
+ITSM-00133,Apply Fix,2026-11-11 15:59:00+00:00,ops_engineer,it_operations,18.0,90.0,0.0,True
+ITSM-00133,Verify Resolution,2026-11-11 16:11:00+00:00,qa_analyst,it_operations,12.0,90.0,0.0,True
+ITSM-00133,Close Ticket,2026-11-11 16:13:00+00:00,service_desk,it_operations,3.0,90.0,0.0,True
+ITSM-00134,Ticket Created,2026-11-12 05:36:00+00:00,portal_intake,it_operations,1.0,90.0,0.0,True
+ITSM-00134,Auto Classify,2026-11-12 05:40:00+00:00,triage_service,it_operations,1.5,90.0,0.0,True
+ITSM-00134,Assign L1 Support,2026-11-12 05:55:00+00:00,l1_queue,it_operations,8.0,90.0,0.0,True
+ITSM-00134,Diagnose Issue,2026-11-12 06:19:00+00:00,l1_engineer,it_operations,16.0,90.0,0.0,True
+ITSM-00134,Apply Fix,2026-11-12 06:31:00+00:00,ops_engineer,it_operations,18.0,90.0,0.0,True
+ITSM-00134,Verify Resolution,2026-11-12 07:11:00+00:00,qa_analyst,it_operations,12.0,90.0,0.0,True
+ITSM-00134,Close Ticket,2026-11-12 07:13:00+00:00,service_desk,it_operations,3.0,90.0,0.0,True
+ITSM-00135,Ticket Created,2026-11-08 15:56:00+00:00,portal_intake,it_operations,1.0,90.0,0.0,True
+ITSM-00135,Auto Classify,2026-11-08 16:01:00+00:00,triage_service,it_operations,1.5,90.0,0.0,True
+ITSM-00135,Assign L1 Support,2026-11-08 17:57:00+00:00,l1_queue,it_operations,8.0,90.0,0.0,True
+ITSM-00135,Diagnose Issue,2026-11-08 18:25:00+00:00,l1_engineer,it_operations,16.0,90.0,0.0,True
+ITSM-00135,Escalate L2,2026-11-08 22:05:00+00:00,l2_queue,it_operations,22.0,90.0,0.0,True
+ITSM-00135,Assign L1 Support,2026-11-08 22:45:00+00:00,l1_queue,it_operations,12.0,90.0,0.0,True
+ITSM-00135,Diagnose Issue,2026-11-08 23:12:00+00:00,l2_engineer,it_operations,25.0,90.0,0.0,True
+ITSM-00135,Apply Fix,2026-11-08 23:41:00+00:00,ops_engineer,it_operations,18.0,90.0,0.0,True
+ITSM-00135,Verify Resolution,2026-11-09 00:09:00+00:00,qa_analyst,it_operations,12.0,90.0,0.0,True
+ITSM-00135,Close Ticket,2026-11-09 00:13:00+00:00,service_desk,it_operations,3.0,90.0,0.0,True
+ITSM-00136,Ticket Created,2026-11-11 15:50:00+00:00,portal_intake,it_operations,1.0,90.0,0.0,True
+ITSM-00136,Auto Classify,2026-11-11 15:51:00+00:00,triage_service,it_operations,1.5,90.0,0.0,True
+ITSM-00136,Assign L1 Support,2026-11-11 16:08:00+00:00,l1_queue,it_operations,8.0,90.0,0.0,True
+ITSM-00136,Diagnose Issue,2026-11-11 16:38:00+00:00,l1_engineer,it_operations,16.0,90.0,0.0,True
+ITSM-00136,Apply Fix,2026-11-11 17:08:00+00:00,ops_engineer,it_operations,18.0,90.0,0.0,True
+ITSM-00136,Verify Resolution,2026-11-11 17:48:00+00:00,qa_analyst,it_operations,12.0,90.0,0.0,True
+ITSM-00136,Close Ticket,2026-11-11 17:56:00+00:00,service_desk,it_operations,3.0,90.0,0.0,True
+ITSM-00137,Ticket Created,2026-11-13 21:08:00+00:00,portal_intake,it_operations,1.0,90.0,0.0,True
+ITSM-00137,Auto Classify,2026-11-13 21:10:00+00:00,triage_service,it_operations,1.5,90.0,0.0,True
+ITSM-00137,Assign L1 Support,2026-11-13 22:37:00+00:00,l1_queue,it_operations,8.0,90.0,0.0,True
+ITSM-00137,Diagnose Issue,2026-11-13 22:57:00+00:00,l1_engineer,it_operations,16.0,90.0,0.0,True
+ITSM-00137,Escalate L2,2026-11-14 02:13:00+00:00,l2_queue,it_operations,22.0,90.0,0.0,True
+ITSM-00137,Assign L1 Support,2026-11-14 02:58:00+00:00,l1_queue,it_operations,12.0,90.0,0.0,True
+ITSM-00137,Diagnose Issue,2026-11-14 03:26:00+00:00,l2_engineer,it_operations,25.0,90.0,0.0,True
+ITSM-00137,Apply Fix,2026-11-14 03:59:00+00:00,ops_engineer,it_operations,18.0,90.0,0.0,True
+ITSM-00137,Verify Resolution,2026-11-14 04:14:00+00:00,qa_analyst,it_operations,12.0,90.0,0.0,True
+ITSM-00137,Close Ticket,2026-11-14 04:18:00+00:00,service_desk,it_operations,3.0,90.0,0.0,True
+ITSM-00138,Ticket Created,2026-11-11 01:05:00+00:00,portal_intake,it_operations,1.0,90.0,0.0,True
+ITSM-00138,Auto Classify,2026-11-11 01:09:00+00:00,triage_service,it_operations,1.5,90.0,0.0,True
+ITSM-00138,Assign L1 Support,2026-11-11 01:52:00+00:00,l1_queue,it_operations,8.0,90.0,0.0,True
+ITSM-00138,Diagnose Issue,2026-11-11 02:04:00+00:00,l1_engineer,it_operations,16.0,90.0,0.0,True
+ITSM-00138,Escalate L2,2026-11-11 03:45:00+00:00,l2_queue,it_operations,22.0,90.0,0.0,True
+ITSM-00138,Assign L1 Support,2026-11-11 04:10:00+00:00,l1_queue,it_operations,12.0,90.0,0.0,True
+ITSM-00138,Diagnose Issue,2026-11-11 04:38:00+00:00,l2_engineer,it_operations,25.0,90.0,0.0,True
+ITSM-00138,Apply Fix,2026-11-11 04:51:00+00:00,ops_engineer,it_operations,18.0,90.0,0.0,True
+ITSM-00138,Verify Resolution,2026-11-11 05:26:00+00:00,qa_analyst,it_operations,12.0,90.0,0.0,True
+ITSM-00138,Close Ticket,2026-11-11 05:33:00+00:00,service_desk,it_operations,3.0,90.0,0.0,True
+ITSM-00139,Ticket Created,2026-11-09 19:33:00+00:00,portal_intake,it_operations,1.0,90.0,0.0,True
+ITSM-00139,Auto Classify,2026-11-09 19:38:00+00:00,triage_service,it_operations,1.5,90.0,0.0,True
+ITSM-00139,Assign L1 Support,2026-11-09 19:50:00+00:00,l1_queue,it_operations,8.0,90.0,0.0,True
+ITSM-00139,Diagnose Issue,2026-11-09 20:10:00+00:00,l1_engineer,it_operations,16.0,90.0,0.0,True
+ITSM-00139,Apply Fix,2026-11-09 20:41:00+00:00,ops_engineer,it_operations,18.0,90.0,0.0,True
+ITSM-00139,Verify Resolution,2026-11-09 20:56:00+00:00,qa_analyst,it_operations,12.0,90.0,0.0,True
+ITSM-00139,Close Ticket,2026-11-09 21:01:00+00:00,service_desk,it_operations,3.0,90.0,0.0,True
+ITSM-00140,Ticket Created,2026-11-09 09:08:00+00:00,portal_intake,it_operations,1.0,90.0,0.0,True
+ITSM-00140,Auto Classify,2026-11-09 09:09:00+00:00,triage_service,it_operations,1.5,90.0,0.0,True
+ITSM-00140,Assign L1 Support,2026-11-09 09:17:00+00:00,l1_queue,it_operations,8.0,90.0,0.0,True
+ITSM-00140,Diagnose Issue,2026-11-09 09:46:00+00:00,l1_engineer,it_operations,16.0,90.0,0.0,True
+ITSM-00140,Apply Fix,2026-11-09 10:05:00+00:00,ops_engineer,it_operations,18.0,90.0,0.0,True
+ITSM-00140,Verify Resolution,2026-11-09 10:28:00+00:00,qa_analyst,it_operations,12.0,90.0,0.0,True
+ITSM-00140,Close Ticket,2026-11-09 10:30:00+00:00,service_desk,it_operations,3.0,90.0,0.0,True
+ITSM-00141,Ticket Created,2026-11-14 11:39:00+00:00,portal_intake,it_operations,1.0,90.0,0.0,True
+ITSM-00141,Auto Classify,2026-11-14 11:41:00+00:00,triage_service,it_operations,1.5,90.0,0.0,True
+ITSM-00141,Assign L1 Support,2026-11-14 14:04:00+00:00,l1_queue,it_operations,8.0,90.0,0.0,True
+ITSM-00141,Diagnose Issue,2026-11-14 14:17:00+00:00,l1_engineer,it_operations,16.0,90.0,0.0,True
+ITSM-00141,Escalate L2,2026-11-14 17:06:00+00:00,l2_queue,it_operations,22.0,90.0,0.0,True
+ITSM-00141,Assign L1 Support,2026-11-14 18:01:00+00:00,l1_queue,it_operations,12.0,90.0,0.0,True
+ITSM-00141,Diagnose Issue,2026-11-14 18:27:00+00:00,l2_engineer,it_operations,25.0,90.0,0.0,True
+ITSM-00141,Apply Fix,2026-11-14 18:40:00+00:00,ops_engineer,it_operations,18.0,90.0,0.0,True
+ITSM-00141,Verify Resolution,2026-11-14 19:16:00+00:00,qa_analyst,it_operations,12.0,90.0,0.0,True
+ITSM-00141,Close Ticket,2026-11-14 19:20:00+00:00,service_desk,it_operations,3.0,90.0,0.0,True
+ITSM-00142,Ticket Created,2026-11-14 09:35:00+00:00,portal_intake,it_operations,1.0,90.0,0.0,True
+ITSM-00142,Auto Classify,2026-11-14 09:40:00+00:00,triage_service,it_operations,1.5,90.0,0.0,True
+ITSM-00142,Assign L1 Support,2026-11-14 09:53:00+00:00,l1_queue,it_operations,8.0,90.0,0.0,True
+ITSM-00142,Diagnose Issue,2026-11-14 10:24:00+00:00,l1_engineer,it_operations,16.0,90.0,0.0,True
+ITSM-00142,Apply Fix,2026-11-14 10:54:00+00:00,ops_engineer,it_operations,18.0,90.0,0.0,True
+ITSM-00142,Verify Resolution,2026-11-14 11:23:00+00:00,qa_analyst,it_operations,12.0,90.0,0.0,True
+ITSM-00142,Close Ticket,2026-11-14 11:25:00+00:00,service_desk,it_operations,3.0,90.0,0.0,True
+ITSM-00143,Ticket Created,2026-11-15 04:37:00+00:00,portal_intake,it_operations,1.0,90.0,0.0,True
+ITSM-00143,Auto Classify,2026-11-15 04:38:00+00:00,triage_service,it_operations,1.5,90.0,0.0,True
+ITSM-00143,Assign L1 Support,2026-11-15 04:44:00+00:00,l1_queue,it_operations,8.0,90.0,0.0,True
+ITSM-00143,Diagnose Issue,2026-11-15 05:02:00+00:00,l1_engineer,it_operations,16.0,90.0,0.0,True
+ITSM-00143,Apply Fix,2026-11-15 05:34:00+00:00,ops_engineer,it_operations,18.0,90.0,0.0,True
+ITSM-00143,Verify Resolution,2026-11-15 06:10:00+00:00,qa_analyst,it_operations,12.0,90.0,0.0,True
+ITSM-00143,Close Ticket,2026-11-15 06:14:00+00:00,service_desk,it_operations,3.0,90.0,0.0,True
+ITSM-00144,Ticket Created,2026-11-09 01:36:00+00:00,portal_intake,it_operations,1.0,90.0,0.0,True
+ITSM-00144,Auto Classify,2026-11-09 01:41:00+00:00,triage_service,it_operations,1.5,90.0,0.0,True
+ITSM-00144,Assign L1 Support,2026-11-09 03:40:00+00:00,l1_queue,it_operations,8.0,90.0,0.0,True
+ITSM-00144,Diagnose Issue,2026-11-09 04:02:00+00:00,l1_engineer,it_operations,16.0,90.0,0.0,True
+ITSM-00144,Escalate L2,2026-11-09 05:39:00+00:00,l2_queue,it_operations,22.0,90.0,0.0,True
+ITSM-00144,Assign L1 Support,2026-11-09 06:08:00+00:00,l1_queue,it_operations,12.0,90.0,0.0,True
+ITSM-00144,Diagnose Issue,2026-11-09 06:46:00+00:00,l2_engineer,it_operations,25.0,90.0,0.0,True
+ITSM-00144,Apply Fix,2026-11-09 07:16:00+00:00,ops_engineer,it_operations,18.0,90.0,0.0,True
+ITSM-00144,Verify Resolution,2026-11-09 07:28:00+00:00,qa_analyst,it_operations,12.0,90.0,0.0,True
+ITSM-00144,Close Ticket,2026-11-09 07:30:00+00:00,service_desk,it_operations,3.0,90.0,0.0,True
+ITSM-00145,Ticket Created,2026-11-13 09:44:00+00:00,portal_intake,it_operations,1.0,90.0,0.0,True
+ITSM-00145,Auto Classify,2026-11-13 09:46:00+00:00,triage_service,it_operations,1.5,90.0,0.0,True
+ITSM-00145,Assign L1 Support,2026-11-13 09:55:00+00:00,l1_queue,it_operations,8.0,90.0,0.0,True
+ITSM-00145,Diagnose Issue,2026-11-13 10:14:00+00:00,l1_engineer,it_operations,16.0,90.0,0.0,True
+ITSM-00145,Apply Fix,2026-11-13 10:47:00+00:00,ops_engineer,it_operations,18.0,90.0,0.0,True
+ITSM-00145,Verify Resolution,2026-11-13 11:09:00+00:00,qa_analyst,it_operations,12.0,90.0,0.0,True
+ITSM-00145,Close Ticket,2026-11-13 11:17:00+00:00,service_desk,it_operations,3.0,90.0,0.0,True
+ITSM-00146,Ticket Created,2026-11-14 05:59:00+00:00,portal_intake,it_operations,1.0,90.0,0.0,True
+ITSM-00146,Auto Classify,2026-11-14 06:01:00+00:00,triage_service,it_operations,1.5,90.0,0.0,True
+ITSM-00146,Assign L1 Support,2026-11-14 06:17:00+00:00,l1_queue,it_operations,8.0,90.0,0.0,True
+ITSM-00146,Diagnose Issue,2026-11-14 06:46:00+00:00,l1_engineer,it_operations,16.0,90.0,0.0,True
+ITSM-00146,Apply Fix,2026-11-14 06:57:00+00:00,ops_engineer,it_operations,18.0,90.0,0.0,True
+ITSM-00146,Verify Resolution,2026-11-14 07:30:00+00:00,qa_analyst,it_operations,12.0,90.0,0.0,True
+ITSM-00146,Close Ticket,2026-11-14 07:32:00+00:00,service_desk,it_operations,3.0,90.0,0.0,True
+ITSM-00147,Ticket Created,2026-11-07 12:39:00+00:00,portal_intake,it_operations,1.0,90.0,0.0,True
+ITSM-00147,Auto Classify,2026-11-07 12:43:00+00:00,triage_service,it_operations,1.5,90.0,0.0,True
+ITSM-00147,Assign L1 Support,2026-11-07 12:53:00+00:00,l1_queue,it_operations,8.0,90.0,0.0,True
+ITSM-00147,Diagnose Issue,2026-11-07 13:11:00+00:00,l1_engineer,it_operations,16.0,90.0,0.0,True
+ITSM-00147,Apply Fix,2026-11-07 13:27:00+00:00,ops_engineer,it_operations,18.0,90.0,0.0,True
+ITSM-00147,Verify Resolution,2026-11-07 14:03:00+00:00,qa_analyst,it_operations,12.0,90.0,0.0,True
+ITSM-00147,Close Ticket,2026-11-07 14:09:00+00:00,service_desk,it_operations,3.0,90.0,0.0,True
+ITSM-00148,Ticket Created,2026-11-03 22:12:00+00:00,portal_intake,it_operations,1.0,90.0,0.0,True
+ITSM-00148,Auto Classify,2026-11-03 22:17:00+00:00,triage_service,it_operations,1.5,90.0,0.0,True
+ITSM-00148,Assign L1 Support,2026-11-03 23:54:00+00:00,l1_queue,it_operations,8.0,90.0,0.0,True
+ITSM-00148,Diagnose Issue,2026-11-04 00:20:00+00:00,l1_engineer,it_operations,16.0,90.0,0.0,True
+ITSM-00148,Escalate L2,2026-11-04 04:30:00+00:00,l2_queue,it_operations,22.0,90.0,0.0,True
+ITSM-00148,Assign L1 Support,2026-11-04 05:09:00+00:00,l1_queue,it_operations,12.0,90.0,0.0,True
+ITSM-00148,Diagnose Issue,2026-11-04 05:25:00+00:00,l2_engineer,it_operations,25.0,90.0,0.0,True
+ITSM-00148,Apply Fix,2026-11-04 05:42:00+00:00,ops_engineer,it_operations,18.0,90.0,0.0,True
+ITSM-00148,Verify Resolution,2026-11-04 06:06:00+00:00,qa_analyst,it_operations,12.0,90.0,0.0,True
+ITSM-00148,Close Ticket,2026-11-04 06:12:00+00:00,service_desk,it_operations,3.0,90.0,0.0,True
+ITSM-00149,Ticket Created,2026-11-02 13:56:00+00:00,portal_intake,it_operations,1.0,90.0,0.0,True
+ITSM-00149,Auto Classify,2026-11-02 13:58:00+00:00,triage_service,it_operations,1.5,90.0,0.0,True
+ITSM-00149,Assign L1 Support,2026-11-02 16:10:00+00:00,l1_queue,it_operations,8.0,90.0,0.0,True
+ITSM-00149,Diagnose Issue,2026-11-02 16:28:00+00:00,l1_engineer,it_operations,16.0,90.0,0.0,True
+ITSM-00149,Escalate L2,2026-11-02 19:02:00+00:00,l2_queue,it_operations,22.0,90.0,0.0,True
+ITSM-00149,Assign L1 Support,2026-11-02 19:42:00+00:00,l1_queue,it_operations,12.0,90.0,0.0,True
+ITSM-00149,Diagnose Issue,2026-11-02 20:00:00+00:00,l2_engineer,it_operations,25.0,90.0,0.0,True
+ITSM-00149,Apply Fix,2026-11-02 20:10:00+00:00,ops_engineer,it_operations,18.0,90.0,0.0,True
+ITSM-00149,Close Ticket,2026-11-02 20:20:00+00:00,l1_engineer,it_operations,4.0,90.0,0.0,True
+ITSM-00150,Ticket Created,2026-11-11 03:14:00+00:00,portal_intake,it_operations,1.0,90.0,0.0,True
+ITSM-00150,Auto Classify,2026-11-11 03:16:00+00:00,triage_service,it_operations,1.5,90.0,0.0,True
+ITSM-00150,Assign L1 Support,2026-11-11 03:28:00+00:00,l1_queue,it_operations,8.0,90.0,0.0,True
+ITSM-00150,Diagnose Issue,2026-11-11 03:55:00+00:00,l1_engineer,it_operations,16.0,90.0,0.0,True
+ITSM-00150,Apply Fix,2026-11-11 04:16:00+00:00,ops_engineer,it_operations,18.0,90.0,0.0,True
+ITSM-00150,Close Ticket,2026-11-11 04:20:00+00:00,l1_engineer,it_operations,4.0,90.0,0.0,True

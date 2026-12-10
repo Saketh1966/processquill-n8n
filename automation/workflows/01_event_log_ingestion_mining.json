@@ -1,0 +1,184 @@
+{
+  "name": "ProcessQuill - Scheduled Event Log Ingestion & PM4Py Mining",
+  "nodes": [
+    {
+      "id": "a1111111-1111-4111-8111-111111111101",
+      "name": "Every 15 Minutes Trigger",
+      "type": "n8n-nodes-base.scheduleTrigger",
+      "typeVersion": 1.2,
+      "position": [180, 300],
+      "parameters": {
+        "rule": {
+          "interval": [{ "field": "minutes", "minutesInterval": 15 }]
+        }
+      }
+    },
+    {
+      "id": "a1111111-1111-4111-8111-111111111102",
+      "name": "Fetch Watermarked ERP Event Logs",
+      "type": "n8n-nodes-base.postgres",
+      "typeVersion": 2.5,
+      "position": [420, 300],
+      "retryOnFail": true,
+      "maxTries": 3,
+      "waitBetweenTries": 2000,
+      "parameters": {
+        "operation": "executeQuery",
+        "query": "SELECT case_id, activity, occurred_at AS timestamp, resource, cost_usd FROM erp_process_events WHERE occurred_at > NOW() - INTERVAL '15 minutes' ORDER BY occurred_at ASC LIMIT 5000;"
+      }
+    },
+    {
+      "id": "a1111111-1111-4111-8111-111111111103",
+      "name": "Format Events for ProcessQuill",
+      "type": "n8n-nodes-base.code",
+      "typeVersion": 2,
+      "position": [660, 300],
+      "parameters": {
+        "jsCode": "const events = $input.all().map(i => ({\n  case_id: String(i.json.case_id),\n  activity: String(i.json.activity),\n  timestamp: i.json.timestamp,\n  resource: String(i.json.resource || 'erp_worker'),\n  cost_usd: Number(i.json.cost_usd || 0)\n}));\nreturn [{ json: { dataset_name: 'erp_o2c_stream', domain: 'o2c', events } }];"
+      }
+    },
+    {
+      "id": "a1111111-1111-4111-8111-111111111104",
+      "name": "Ingest Event Batch into ProcessQuill",
+      "type": "n8n-nodes-base.httpRequest",
+      "typeVersion": 4.2,
+      "position": [900, 300],
+      "retryOnFail": true,
+      "maxTries": 3,
+      "waitBetweenTries": 2000,
+      "parameters": {
+        "method": "POST",
+        "url": "={{ ($env.PROCESSQUILL_API_URL || 'http://processquill-api:8000') + '/logs/ingest' }}",
+        "sendHeaders": true,
+        "headerParameters": {
+          "parameters": [
+            { "name": "X-API-Key", "value": "={{ $env.PROCESSQUILL_API_KEY }}" },
+            { "name": "Content-Type", "value": "application/json" }
+          ]
+        },
+        "sendBody": true,
+        "specifyBody": "json",
+        "jsonBody": "={{ JSON.stringify($json) }}",
+        "options": { "timeout": 10000 }
+      }
+    },
+    {
+      "id": "a1111111-1111-4111-8111-111111111105",
+      "name": "Run PM4Py Discovery",
+      "type": "n8n-nodes-base.httpRequest",
+      "typeVersion": 4.2,
+      "position": [1140, 300],
+      "retryOnFail": true,
+      "maxTries": 3,
+      "waitBetweenTries": 2000,
+      "parameters": {
+        "method": "POST",
+        "url": "={{ ($env.PROCESSQUILL_API_URL || 'http://processquill-api:8000') + '/mine/' + $json.dataset_id }}",
+        "sendHeaders": true,
+        "headerParameters": {
+          "parameters": [
+            { "name": "X-API-Key", "value": "={{ $env.PROCESSQUILL_API_KEY }}" }
+          ]
+        },
+        "options": { "timeout": 15000 }
+      }
+    },
+    {
+      "id": "a1111111-1111-4111-8111-111111111106",
+      "name": "P95 Cycle Time SLA Breached?",
+      "type": "n8n-nodes-base.if",
+      "typeVersion": 2,
+      "position": [1380, 300],
+      "parameters": {
+        "conditions": {
+          "conditions": [
+            {
+              "id": "cond-sla-p95",
+              "leftValue": "={{ $json.p95_cycle_minutes }}",
+              "rightValue": 300,
+              "operator": { "type": "number", "operation": "gt" }
+            }
+          ],
+          "combinator": "and"
+        }
+      }
+    },
+    {
+      "id": "a1111111-1111-4111-8111-111111111107",
+      "name": "Synthesize Remediation Workflow",
+      "type": "n8n-nodes-base.httpRequest",
+      "typeVersion": 4.2,
+      "position": [1620, 220],
+      "retryOnFail": true,
+      "maxTries": 3,
+      "waitBetweenTries": 2000,
+      "parameters": {
+        "method": "POST",
+        "url": "={{ ($env.PROCESSQUILL_API_URL || 'http://processquill-api:8000') + '/workflows/synthesize' }}",
+        "sendBody": true,
+        "specifyBody": "json",
+        "jsonBody": "={{ { \"dataset_id\": $json.dataset_id, \"include_idempotency_guard\": true } }}",
+        "options": { "timeout": 10000 }
+      }
+    },
+    {
+      "id": "a1111111-1111-4111-8111-111111111108",
+      "name": "Workflow Error Trigger",
+      "type": "n8n-nodes-base.errorTrigger",
+      "typeVersion": 1,
+      "position": [180, 560],
+      "parameters": {}
+    },
+    {
+      "id": "a1111111-1111-4111-8111-111111111109",
+      "name": "Publish Mining Failure to DLQ",
+      "type": "n8n-nodes-base.httpRequest",
+      "typeVersion": 4.2,
+      "position": [440, 560],
+      "retryOnFail": true,
+      "maxTries": 3,
+      "waitBetweenTries": 1000,
+      "parameters": {
+        "method": "POST",
+        "url": "={{ ($env.PROCESSQUILL_API_URL || 'http://processquill-api:8000') + '/workflows/dlq' }}",
+        "sendBody": true,
+        "specifyBody": "json",
+        "jsonBody": "={{ { \"workflow\": $workflow.name, \"error\": $json.execution?.error?.message || 'mining_error' } }}",
+        "options": { "timeout": 5000 }
+      }
+    }
+  ],
+  "connections": {
+    "Every 15 Minutes Trigger": {
+      "main": [[{ "node": "Fetch Watermarked ERP Event Logs", "type": "main", "index": 0 }]]
+    },
+    "Fetch Watermarked ERP Event Logs": {
+      "main": [[{ "node": "Format Events for ProcessQuill", "type": "main", "index": 0 }]]
+    },
+    "Format Events for ProcessQuill": {
+      "main": [[{ "node": "Ingest Event Batch into ProcessQuill", "type": "main", "index": 0 }]]
+    },
+    "Ingest Event Batch into ProcessQuill": {
+      "main": [[{ "node": "Run PM4Py Discovery", "type": "main", "index": 0 }]]
+    },
+    "Run PM4Py Discovery": {
+      "main": [[{ "node": "P95 Cycle Time SLA Breached?", "type": "main", "index": 0 }]]
+    },
+    "P95 Cycle Time SLA Breached?": {
+      "main": [[{ "node": "Synthesize Remediation Workflow", "type": "main", "index": 0 }], []]
+    },
+    "Workflow Error Trigger": {
+      "main": [[{ "node": "Publish Mining Failure to DLQ", "type": "main", "index": 0 }]]
+    }
+  },
+  "active": false,
+  "settings": {
+    "executionOrder": "v1",
+    "saveManualExecutions": true
+  },
+  "versionId": "b2222222-2222-4222-8222-222222222201",
+  "meta": {
+    "generatedBy": "ProcessQuill",
+    "purpose": "Scheduled PM4Py ingestion and bottleneck-triggered synthesis"
+  }
+}

@@ -1,0 +1,416 @@
+{
+  "name": "ProcessQuill [O2C] - Automate & Parallelize 'Approve Order'",
+  "nodes": [
+    {
+      "id": "941f01fb-1873-5b8a-9c4f-0491d32afde2",
+      "name": "Case Event Webhook",
+      "type": "n8n-nodes-base.webhook",
+      "typeVersion": 2,
+      "position": [
+        180,
+        300
+      ],
+      "parameters": {
+        "httpMethod": "POST",
+        "path": "processquill/o2c/opp-bn-approve-order",
+        "responseMode": "responseNode",
+        "options": {
+          "rawBody": false
+        }
+      },
+      "credentials": null,
+      "retryOnFail": null,
+      "maxTries": null,
+      "waitBetweenTries": null,
+      "onError": null
+    },
+    {
+      "id": "89e34cb4-c80a-5ddc-adce-124b93967434",
+      "name": "Normalize & Hash Event",
+      "type": "n8n-nodes-base.code",
+      "typeVersion": 2,
+      "position": [
+        420,
+        300
+      ],
+      "parameters": {
+        "jsCode": "// Deterministic idempotency key for safe n8n replay\nreturn $input.all().map(item => {\n  const body = item.json.body || item.json;\n  const caseId = String(body.case_id || 'UNKNOWN');\n  const activity = String(body.activity || 'UNKNOWN');\n  const eventId = String(body.event_id || `${caseId}:${activity}:${body.timestamp || ''}`);\n  return { json: { ...body, case_id: caseId, activity, event_id: eventId } };\n});"
+      },
+      "credentials": null,
+      "retryOnFail": null,
+      "maxTries": null,
+      "waitBetweenTries": null,
+      "onError": null
+    },
+    {
+      "id": "450483b6-d0b4-53f5-aacf-be592d6f67aa",
+      "name": "Check Idempotency Ledger",
+      "type": "n8n-nodes-base.postgres",
+      "typeVersion": 2.5,
+      "position": [
+        660,
+        300
+      ],
+      "parameters": {
+        "operation": "executeQuery",
+        "query": "INSERT INTO n8n_idempotency_keys (event_id, workflow_slug, received_at) VALUES ($1, $2, NOW()) ON CONFLICT (event_id) DO NOTHING RETURNING event_id;",
+        "options": {
+          "queryReplacement": "={{ [$json.event_id, $workflow.id] }}"
+        }
+      },
+      "credentials": null,
+      "retryOnFail": true,
+      "maxTries": 3,
+      "waitBetweenTries": 1500,
+      "onError": null
+    },
+    {
+      "id": "8e376cbe-a773-5315-960c-a73f795a9afa",
+      "name": "Is New Event?",
+      "type": "n8n-nodes-base.if",
+      "typeVersion": 2,
+      "position": [
+        900,
+        300
+      ],
+      "parameters": {
+        "conditions": {
+          "options": {
+            "caseSensitive": true,
+            "leftValue": "",
+            "typeValidation": "strict"
+          },
+          "conditions": [
+            {
+              "id": "9a4dc5f8-466d-5553-bb19-2c6d56601fec",
+              "leftValue": "={{ $json.event_id }}",
+              "rightValue": "",
+              "operator": {
+                "type": "string",
+                "operation": "notEmpty"
+              }
+            }
+          ],
+          "combinator": "and"
+        }
+      },
+      "credentials": null,
+      "retryOnFail": null,
+      "maxTries": null,
+      "waitBetweenTries": null,
+      "onError": null
+    },
+    {
+      "id": "82c18236-ddbe-519b-af09-cb47ce15289d",
+      "name": "Respond Duplicate Skipped",
+      "type": "n8n-nodes-base.respondToWebhook",
+      "typeVersion": 1.1,
+      "position": [
+        1140,
+        480
+      ],
+      "parameters": {
+        "respondWith": "json",
+        "responseBody": "={{ { \"status\": \"duplicate_skipped\", \"event_id\": $json.event_id } }}",
+        "options": {
+          "responseCode": 200
+        }
+      },
+      "credentials": null,
+      "retryOnFail": null,
+      "maxTries": null,
+      "waitBetweenTries": null,
+      "onError": null
+    },
+    {
+      "id": "12a49d41-cba2-5803-adfc-20ec2761cf13",
+      "name": "Evaluate Auto-Approval Risk Policy",
+      "type": "n8n-nodes-base.code",
+      "typeVersion": 2,
+      "position": [
+        1160,
+        260
+      ],
+      "parameters": {
+        "jsCode": "return $input.all().map(item => {\n  const d = item.json;\n  const val = Number(d.case_value_usd || 0);\n  const risk = Number(d.risk_score || 0.1);\n  const autoApprove = val <= 5000 && risk < 0.35;\n  return { json: { ...d, auto_approve: autoApprove, target_activity: 'Approve Order' } };\n});"
+      },
+      "credentials": null,
+      "retryOnFail": null,
+      "maxTries": null,
+      "waitBetweenTries": null,
+      "onError": null
+    },
+    {
+      "id": "b99adc2f-2bcc-5140-bef9-c3a0fe09f27f",
+      "name": "Eligible for Straight-Through Auto-Approval?",
+      "type": "n8n-nodes-base.if",
+      "typeVersion": 2,
+      "position": [
+        1400,
+        260
+      ],
+      "parameters": {
+        "conditions": {
+          "conditions": [
+            {
+              "id": "0459368d-7c5a-51d2-9d72-5db4ebacbc0b",
+              "leftValue": "={{ $json.auto_approve }}",
+              "rightValue": true,
+              "operator": {
+                "type": "boolean",
+                "operation": "true"
+              }
+            }
+          ],
+          "combinator": "and"
+        }
+      },
+      "credentials": null,
+      "retryOnFail": null,
+      "maxTries": null,
+      "waitBetweenTries": null,
+      "onError": null
+    },
+    {
+      "id": "8cc05e28-b1a8-5ea0-9107-d2b5b93d0a3f",
+      "name": "Execute Straight-Through Approval",
+      "type": "n8n-nodes-base.httpRequest",
+      "typeVersion": 4.2,
+      "position": [
+        1640,
+        180
+      ],
+      "parameters": {
+        "method": "POST",
+        "url": "={{ ($env.PROCESSQUILL_API_URL || 'http://processquill-api:8000') + '/integrations/erp/approve' }}",
+        "sendBody": true,
+        "specifyBody": "json",
+        "jsonBody": "={{ { \"case_id\": $json.case_id, \"mode\": \"STRAIGHT_THROUGH\", \"activity\": $json.target_activity } }}",
+        "options": {
+          "timeout": 5000
+        }
+      },
+      "credentials": null,
+      "retryOnFail": true,
+      "maxTries": 3,
+      "waitBetweenTries": 2000,
+      "onError": null
+    },
+    {
+      "id": "9ae39c9d-e1f2-5687-985c-2f6aab9e3c70",
+      "name": "Queue for Human Reviewer Approval",
+      "type": "n8n-nodes-base.httpRequest",
+      "typeVersion": 4.2,
+      "position": [
+        1640,
+        340
+      ],
+      "parameters": {
+        "method": "POST",
+        "url": "={{ ($env.PROCESSQUILL_API_URL || 'http://processquill-api:8000') + '/integrations/erp/review-queue' }}",
+        "sendBody": true,
+        "specifyBody": "json",
+        "jsonBody": "={{ { \"case_id\": $json.case_id, \"mode\": \"HUMAN_REVIEW\", \"case_value_usd\": $json.case_value_usd } }}",
+        "options": {
+          "timeout": 5000
+        }
+      },
+      "credentials": null,
+      "retryOnFail": true,
+      "maxTries": 3,
+      "waitBetweenTries": 2000,
+      "onError": null
+    },
+    {
+      "id": "f8c14918-efa0-5274-97b8-558687d539cb",
+      "name": "Respond Approval Outcome",
+      "type": "n8n-nodes-base.respondToWebhook",
+      "typeVersion": 1.1,
+      "position": [
+        1880,
+        260
+      ],
+      "parameters": {
+        "respondWith": "json",
+        "responseBody": "={{ { \"status\": $json.auto_approve ? \"auto_approved\" : \"queued_for_review\", \"case_id\": $json.case_id } }}",
+        "options": {
+          "responseCode": 200
+        }
+      },
+      "credentials": null,
+      "retryOnFail": null,
+      "maxTries": null,
+      "waitBetweenTries": null,
+      "onError": null
+    },
+    {
+      "id": "b98ef06e-a9e9-5b2f-bc95-10967057808b",
+      "name": "Workflow Error Trigger",
+      "type": "n8n-nodes-base.errorTrigger",
+      "typeVersion": 1,
+      "position": [
+        180,
+        620
+      ],
+      "parameters": {},
+      "credentials": null,
+      "retryOnFail": null,
+      "maxTries": null,
+      "waitBetweenTries": null,
+      "onError": null
+    },
+    {
+      "id": "c7d7949f-8090-5a42-8225-c0eb51c8bf0b",
+      "name": "Publish Failed Event to DLQ",
+      "type": "n8n-nodes-base.httpRequest",
+      "typeVersion": 4.2,
+      "position": [
+        440,
+        620
+      ],
+      "parameters": {
+        "method": "POST",
+        "url": "={{ ($env.PROCESSQUILL_API_URL || 'http://processquill-api:8000') + '/workflows/dlq' }}",
+        "sendBody": true,
+        "specifyBody": "json",
+        "jsonBody": "={{ { \"workflow\": $workflow.name, \"error\": $json.execution?.error?.message || \"execution_error\" } }}",
+        "options": {
+          "timeout": 5000
+        }
+      },
+      "credentials": null,
+      "retryOnFail": true,
+      "maxTries": 3,
+      "waitBetweenTries": 1000,
+      "onError": null
+    }
+  ],
+  "connections": {
+    "Case Event Webhook": {
+      "main": [
+        [
+          {
+            "node": "Normalize & Hash Event",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Normalize & Hash Event": {
+      "main": [
+        [
+          {
+            "node": "Check Idempotency Ledger",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Check Idempotency Ledger": {
+      "main": [
+        [
+          {
+            "node": "Is New Event?",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Is New Event?": {
+      "main": [
+        [
+          {
+            "node": "Evaluate Auto-Approval Risk Policy",
+            "type": "main",
+            "index": 0
+          }
+        ],
+        [
+          {
+            "node": "Respond Duplicate Skipped",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Evaluate Auto-Approval Risk Policy": {
+      "main": [
+        [
+          {
+            "node": "Eligible for Straight-Through Auto-Approval?",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Eligible for Straight-Through Auto-Approval?": {
+      "main": [
+        [
+          {
+            "node": "Execute Straight-Through Approval",
+            "type": "main",
+            "index": 0
+          }
+        ],
+        [
+          {
+            "node": "Queue for Human Reviewer Approval",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Execute Straight-Through Approval": {
+      "main": [
+        [
+          {
+            "node": "Respond Approval Outcome",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Queue for Human Reviewer Approval": {
+      "main": [
+        [
+          {
+            "node": "Respond Approval Outcome",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Workflow Error Trigger": {
+      "main": [
+        [
+          {
+            "node": "Publish Failed Event to DLQ",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    }
+  },
+  "active": false,
+  "settings": {
+    "executionOrder": "v1",
+    "saveManualExecutions": true,
+    "callerPolicy": "workflowsFromSameOwner"
+  },
+  "versionId": "9203f24f-a06c-5133-9362-09f00e496c57",
+  "meta": {
+    "generatedBy": "ProcessQuill",
+    "domain": "o2c",
+    "opportunityId": "OPP-BN-approve_order",
+    "patternType": "BOTTLENECK_AUTO_APPROVAL"
+  }
+}

@@ -1,0 +1,416 @@
+{
+  "name": "ProcessQuill [ITSM] - Eliminate Ping-Pong Rework on 'Assign L1 Support'",
+  "nodes": [
+    {
+      "id": "00478674-6e54-5f89-9484-50ed88326a28",
+      "name": "Case Event Webhook",
+      "type": "n8n-nodes-base.webhook",
+      "typeVersion": 2,
+      "position": [
+        180,
+        300
+      ],
+      "parameters": {
+        "httpMethod": "POST",
+        "path": "processquill/itsm/opp-rw-assign-l1-support",
+        "responseMode": "responseNode",
+        "options": {
+          "rawBody": false
+        }
+      },
+      "credentials": null,
+      "retryOnFail": null,
+      "maxTries": null,
+      "waitBetweenTries": null,
+      "onError": null
+    },
+    {
+      "id": "ed97057a-e1f5-548b-9db6-6a826f632372",
+      "name": "Normalize & Hash Event",
+      "type": "n8n-nodes-base.code",
+      "typeVersion": 2,
+      "position": [
+        420,
+        300
+      ],
+      "parameters": {
+        "jsCode": "// Deterministic idempotency key for safe n8n replay\nreturn $input.all().map(item => {\n  const body = item.json.body || item.json;\n  const caseId = String(body.case_id || 'UNKNOWN');\n  const activity = String(body.activity || 'UNKNOWN');\n  const eventId = String(body.event_id || `${caseId}:${activity}:${body.timestamp || ''}`);\n  return { json: { ...body, case_id: caseId, activity, event_id: eventId } };\n});"
+      },
+      "credentials": null,
+      "retryOnFail": null,
+      "maxTries": null,
+      "waitBetweenTries": null,
+      "onError": null
+    },
+    {
+      "id": "cdaf75a0-6567-581f-8ff9-0af891c448b8",
+      "name": "Check Idempotency Ledger",
+      "type": "n8n-nodes-base.postgres",
+      "typeVersion": 2.5,
+      "position": [
+        660,
+        300
+      ],
+      "parameters": {
+        "operation": "executeQuery",
+        "query": "INSERT INTO n8n_idempotency_keys (event_id, workflow_slug, received_at) VALUES ($1, $2, NOW()) ON CONFLICT (event_id) DO NOTHING RETURNING event_id;",
+        "options": {
+          "queryReplacement": "={{ [$json.event_id, $workflow.id] }}"
+        }
+      },
+      "credentials": null,
+      "retryOnFail": true,
+      "maxTries": 3,
+      "waitBetweenTries": 1500,
+      "onError": null
+    },
+    {
+      "id": "e484aac9-6da8-595b-8939-25aeffa7cd42",
+      "name": "Is New Event?",
+      "type": "n8n-nodes-base.if",
+      "typeVersion": 2,
+      "position": [
+        900,
+        300
+      ],
+      "parameters": {
+        "conditions": {
+          "options": {
+            "caseSensitive": true,
+            "leftValue": "",
+            "typeValidation": "strict"
+          },
+          "conditions": [
+            {
+              "id": "ebd9ce17-9b4f-5cd2-9911-3f69bc4aa1dc",
+              "leftValue": "={{ $json.event_id }}",
+              "rightValue": "",
+              "operator": {
+                "type": "string",
+                "operation": "notEmpty"
+              }
+            }
+          ],
+          "combinator": "and"
+        }
+      },
+      "credentials": null,
+      "retryOnFail": null,
+      "maxTries": null,
+      "waitBetweenTries": null,
+      "onError": null
+    },
+    {
+      "id": "0736bafb-9a04-527d-aa5d-20543cb69369",
+      "name": "Respond Duplicate Skipped",
+      "type": "n8n-nodes-base.respondToWebhook",
+      "typeVersion": 1.1,
+      "position": [
+        1140,
+        480
+      ],
+      "parameters": {
+        "respondWith": "json",
+        "responseBody": "={{ { \"status\": \"duplicate_skipped\", \"event_id\": $json.event_id } }}",
+        "options": {
+          "responseCode": 200
+        }
+      },
+      "credentials": null,
+      "retryOnFail": null,
+      "maxTries": null,
+      "waitBetweenTries": null,
+      "onError": null
+    },
+    {
+      "id": "23b0a9b2-f25c-5347-b70b-7153942cb158",
+      "name": "Compute Ticket Complexity & Routing",
+      "type": "n8n-nodes-base.code",
+      "typeVersion": 2,
+      "position": [
+        1160,
+        260
+      ],
+      "parameters": {
+        "jsCode": "return $input.all().map(item => {\n  const d = item.json;\n  const bounces = Number(d.rework_count || 0);\n  const targetTier = (bounces >= 1 || Number(d.severity_score || 0) >= 7) ? 'L2_SPECIALIST' : 'L1_AUTO_RESOLVE';\n  return { json: { ...d, target_tier: targetTier } };\n});"
+      },
+      "credentials": null,
+      "retryOnFail": null,
+      "maxTries": null,
+      "waitBetweenTries": null,
+      "onError": null
+    },
+    {
+      "id": "8c316175-9cbc-5169-a081-f70966b82b89",
+      "name": "Route Directly to L2?",
+      "type": "n8n-nodes-base.if",
+      "typeVersion": 2,
+      "position": [
+        1400,
+        260
+      ],
+      "parameters": {
+        "conditions": {
+          "conditions": [
+            {
+              "id": "21bc6ad4-3a08-5dd8-a3c1-71158d2cd3f1",
+              "leftValue": "={{ $json.target_tier }}",
+              "rightValue": "L2_SPECIALIST",
+              "operator": {
+                "type": "string",
+                "operation": "equals"
+              }
+            }
+          ],
+          "combinator": "and"
+        }
+      },
+      "credentials": null,
+      "retryOnFail": null,
+      "maxTries": null,
+      "waitBetweenTries": null,
+      "onError": null
+    },
+    {
+      "id": "ce0e707a-8862-55a6-9b08-06a78d4ced2d",
+      "name": "Dispatch to L2 Specialist Queue",
+      "type": "n8n-nodes-base.httpRequest",
+      "typeVersion": 4.2,
+      "position": [
+        1640,
+        180
+      ],
+      "parameters": {
+        "method": "POST",
+        "url": "={{ ($env.PROCESSQUILL_API_URL || 'http://processquill-api:8000') + '/integrations/itsm/assign' }}",
+        "sendBody": true,
+        "specifyBody": "json",
+        "jsonBody": "={{ { \"case_id\": $json.case_id, \"queue\": \"L2_SPECIALIST\", \"bypass_l1_bounce\": true } }}",
+        "options": {
+          "timeout": 5000
+        }
+      },
+      "credentials": null,
+      "retryOnFail": true,
+      "maxTries": 3,
+      "waitBetweenTries": 1500,
+      "onError": null
+    },
+    {
+      "id": "b4bb0e15-41b5-544f-b06a-35deed1002c8",
+      "name": "Trigger L1 Auto-Resolution",
+      "type": "n8n-nodes-base.httpRequest",
+      "typeVersion": 4.2,
+      "position": [
+        1640,
+        340
+      ],
+      "parameters": {
+        "method": "POST",
+        "url": "={{ ($env.PROCESSQUILL_API_URL || 'http://processquill-api:8000') + '/integrations/itsm/assign' }}",
+        "sendBody": true,
+        "specifyBody": "json",
+        "jsonBody": "={{ { \"case_id\": $json.case_id, \"queue\": \"L1_AUTO_RESOLVE\", \"bypass_l1_bounce\": false } }}",
+        "options": {
+          "timeout": 5000
+        }
+      },
+      "credentials": null,
+      "retryOnFail": true,
+      "maxTries": 3,
+      "waitBetweenTries": 1500,
+      "onError": null
+    },
+    {
+      "id": "e59dc2f8-f49c-5065-8767-b1255cd8706a",
+      "name": "Respond Routing Decision",
+      "type": "n8n-nodes-base.respondToWebhook",
+      "typeVersion": 1.1,
+      "position": [
+        1880,
+        260
+      ],
+      "parameters": {
+        "respondWith": "json",
+        "responseBody": "={{ { \"status\": \"routed\", \"case_id\": $json.case_id, \"tier\": $json.target_tier } }}",
+        "options": {
+          "responseCode": 200
+        }
+      },
+      "credentials": null,
+      "retryOnFail": null,
+      "maxTries": null,
+      "waitBetweenTries": null,
+      "onError": null
+    },
+    {
+      "id": "cf4b69b6-04ba-5b71-ba5d-03f07ef85404",
+      "name": "Workflow Error Trigger",
+      "type": "n8n-nodes-base.errorTrigger",
+      "typeVersion": 1,
+      "position": [
+        180,
+        620
+      ],
+      "parameters": {},
+      "credentials": null,
+      "retryOnFail": null,
+      "maxTries": null,
+      "waitBetweenTries": null,
+      "onError": null
+    },
+    {
+      "id": "6479d588-37ff-53a7-9449-753c23d2a0d2",
+      "name": "Publish Failed Event to DLQ",
+      "type": "n8n-nodes-base.httpRequest",
+      "typeVersion": 4.2,
+      "position": [
+        440,
+        620
+      ],
+      "parameters": {
+        "method": "POST",
+        "url": "={{ ($env.PROCESSQUILL_API_URL || 'http://processquill-api:8000') + '/workflows/dlq' }}",
+        "sendBody": true,
+        "specifyBody": "json",
+        "jsonBody": "={{ { \"workflow\": $workflow.name, \"error\": $json.execution?.error?.message || \"execution_error\" } }}",
+        "options": {
+          "timeout": 5000
+        }
+      },
+      "credentials": null,
+      "retryOnFail": true,
+      "maxTries": 3,
+      "waitBetweenTries": 1000,
+      "onError": null
+    }
+  ],
+  "connections": {
+    "Case Event Webhook": {
+      "main": [
+        [
+          {
+            "node": "Normalize & Hash Event",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Normalize & Hash Event": {
+      "main": [
+        [
+          {
+            "node": "Check Idempotency Ledger",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Check Idempotency Ledger": {
+      "main": [
+        [
+          {
+            "node": "Is New Event?",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Is New Event?": {
+      "main": [
+        [
+          {
+            "node": "Compute Ticket Complexity & Routing",
+            "type": "main",
+            "index": 0
+          }
+        ],
+        [
+          {
+            "node": "Respond Duplicate Skipped",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Compute Ticket Complexity & Routing": {
+      "main": [
+        [
+          {
+            "node": "Route Directly to L2?",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Route Directly to L2?": {
+      "main": [
+        [
+          {
+            "node": "Dispatch to L2 Specialist Queue",
+            "type": "main",
+            "index": 0
+          }
+        ],
+        [
+          {
+            "node": "Trigger L1 Auto-Resolution",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Dispatch to L2 Specialist Queue": {
+      "main": [
+        [
+          {
+            "node": "Respond Routing Decision",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Trigger L1 Auto-Resolution": {
+      "main": [
+        [
+          {
+            "node": "Respond Routing Decision",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Workflow Error Trigger": {
+      "main": [
+        [
+          {
+            "node": "Publish Failed Event to DLQ",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    }
+  },
+  "active": false,
+  "settings": {
+    "executionOrder": "v1",
+    "saveManualExecutions": true,
+    "callerPolicy": "workflowsFromSameOwner"
+  },
+  "versionId": "abbadea3-4e45-5e1b-820f-0eb5390b911c",
+  "meta": {
+    "generatedBy": "ProcessQuill",
+    "domain": "itsm",
+    "opportunityId": "OPP-RW-assign_l1_support",
+    "patternType": "REWORK_SMART_ROUTING"
+  }
+}

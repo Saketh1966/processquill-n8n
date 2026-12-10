@@ -1,0 +1,71 @@
+services:
+  postgres:
+    image: postgres:16-alpine
+    container_name: processquill-postgres
+    environment:
+      POSTGRES_USER: ${POSTGRES_USER:-processquill}
+      POSTGRES_PASSWORD: ${POSTGRES_PASSWORD:-processquill_local_dev}
+      POSTGRES_DB: ${POSTGRES_DB:-processquill}
+    ports:
+      - "5432:5432"
+    volumes:
+      - pg_data:/var/lib/postgresql/data
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U ${POSTGRES_USER:-processquill}"]
+      interval: 5s
+      timeout: 5s
+      retries: 5
+
+  processquill-api:
+    build: .
+    container_name: processquill-api
+    ports:
+      - "8000:8000"
+    environment:
+      PROCESSQUILL_HOST: 0.0.0.0
+      PROCESSQUILL_PORT: 8000
+      PROCESSQUILL_DB_PATH: /app/data/runtime/processquill.db
+      PROCESSQUILL_API_KEY: ${PROCESSQUILL_API_KEY:-dev-local-processquill-key-change-me}
+    volumes:
+      - runtime_data:/app/data/runtime
+    command: ["uvicorn", "processquill.api.app:app", "--host", "0.0.0.0", "--port", "8000"]
+
+  processquill-ui:
+    build: .
+    container_name: processquill-ui
+    ports:
+      - "8501:8501"
+    depends_on:
+      - processquill-api
+    command: ["streamlit", "run", "frontend/app.py", "--server.port", "8501", "--server.address", "0.0.0.0"]
+
+  n8n:
+    image: n8nio/n8n:latest
+    container_name: processquill-n8n
+    ports:
+      - "5678:5678"
+    depends_on:
+      postgres:
+        condition: service_healthy
+      processquill-api:
+        condition: service_started
+    environment:
+      DB_TYPE: postgresdb
+      DB_POSTGRESDB_HOST: postgres
+      DB_POSTGRESDB_PORT: 5432
+      DB_POSTGRESDB_DATABASE: ${POSTGRES_DB:-processquill}
+      DB_POSTGRESDB_USER: ${POSTGRES_USER:-processquill}
+      DB_POSTGRESDB_PASSWORD: ${POSTGRES_PASSWORD:-processquill_local_dev}
+      N8N_HOST: ${N8N_HOST:-localhost}
+      N8N_PORT: 5678
+      N8N_PROTOCOL: http
+      PROCESSQUILL_API_URL: http://processquill-api:8000
+      PROCESSQUILL_API_KEY: ${PROCESSQUILL_API_KEY:-dev-local-processquill-key-change-me}
+    volumes:
+      - n8n_data:/home/node/.n8n
+      - ./automation/workflows:/home/node/workflows:ro
+
+volumes:
+  pg_data:
+  runtime_data:
+  n8n_data:

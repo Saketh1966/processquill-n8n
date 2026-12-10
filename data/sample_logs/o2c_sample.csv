@@ -1,0 +1,1207 @@
+case:concept:name,concept:name,time:timestamp,org:resource,department,cost_usd,sla_minutes,case_value_usd,is_synthetic
+O2C-00001,Order Received,2026-11-03 20:49:00+00:00,erp_gateway,order_to_cash,2.0,120.0,6599.46,True
+O2C-00001,Validate Customer,2026-11-03 21:01:00+00:00,crm_bot,order_to_cash,4.0,120.0,6599.46,True
+O2C-00001,Credit Check,2026-11-04 00:55:00+00:00,finance_analyst,order_to_cash,18.0,120.0,6599.46,True
+O2C-00001,Pick & Pack,2026-11-04 01:12:00+00:00,warehouse_ops,order_to_cash,15.0,120.0,6599.46,True
+O2C-00001,Ship Order,2026-11-04 02:09:00+00:00,logistics_carrier,order_to_cash,12.0,120.0,6599.46,True
+O2C-00001,Send Invoice,2026-11-04 02:19:00+00:00,billing_service,order_to_cash,3.0,120.0,6599.46,True
+O2C-00001,Payment Received,2026-11-04 02:57:00+00:00,payment_gateway,order_to_cash,2.5,120.0,6599.46,True
+O2C-00002,Order Received,2026-11-02 00:21:00+00:00,erp_gateway,order_to_cash,2.0,120.0,17035.62,True
+O2C-00002,Validate Customer,2026-11-02 00:26:00+00:00,crm_bot,order_to_cash,4.0,120.0,17035.62,True
+O2C-00002,Credit Check,2026-11-02 05:00:00+00:00,finance_analyst,order_to_cash,18.0,120.0,17035.62,True
+O2C-00002,Pick & Pack,2026-11-02 05:32:00+00:00,warehouse_ops,order_to_cash,15.0,120.0,17035.62,True
+O2C-00002,Ship Order,2026-11-02 06:18:00+00:00,logistics_carrier,order_to_cash,12.0,120.0,17035.62,True
+O2C-00002,Send Invoice,2026-11-02 06:25:00+00:00,billing_service,order_to_cash,3.0,120.0,17035.62,True
+O2C-00002,Payment Received,2026-11-02 08:49:00+00:00,payment_gateway,order_to_cash,2.5,120.0,17035.62,True
+O2C-00003,Order Received,2026-11-14 17:51:00+00:00,erp_gateway,order_to_cash,2.0,120.0,21355.14,True
+O2C-00003,Validate Customer,2026-11-14 17:59:00+00:00,crm_bot,order_to_cash,4.0,120.0,21355.14,True
+O2C-00003,Credit Check,2026-11-14 18:14:00+00:00,finance_analyst,order_to_cash,18.0,120.0,21355.14,True
+O2C-00003,Approve Order,2026-11-14 18:30:00+00:00,finance_manager,order_to_cash,24.0,120.0,21355.14,True
+O2C-00003,Pick & Pack,2026-11-14 18:49:00+00:00,warehouse_ops,order_to_cash,15.0,120.0,21355.14,True
+O2C-00003,Ship Order,2026-11-14 19:22:00+00:00,logistics_carrier,order_to_cash,12.0,120.0,21355.14,True
+O2C-00003,Send Invoice,2026-11-14 19:31:00+00:00,billing_service,order_to_cash,3.0,120.0,21355.14,True
+O2C-00003,Payment Received,2026-11-14 20:27:00+00:00,payment_gateway,order_to_cash,2.5,120.0,21355.14,True
+O2C-00004,Order Received,2026-11-03 10:42:00+00:00,erp_gateway,order_to_cash,2.0,120.0,9925.98,True
+O2C-00004,Validate Customer,2026-11-03 10:44:00+00:00,crm_bot,order_to_cash,4.0,120.0,9925.98,True
+O2C-00004,Credit Check,2026-11-03 11:03:00+00:00,finance_analyst,order_to_cash,18.0,120.0,9925.98,True
+O2C-00004,Approve Order,2026-11-03 11:28:00+00:00,finance_manager,order_to_cash,24.0,120.0,9925.98,True
+O2C-00004,Pick & Pack,2026-11-03 11:46:00+00:00,warehouse_ops,order_to_cash,15.0,120.0,9925.98,True
+O2C-00004,Ship Order,2026-11-03 12:30:00+00:00,logistics_carrier,order_to_cash,12.0,120.0,9925.98,True
+O2C-00004,Send Invoice,2026-11-03 12:35:00+00:00,billing_service,order_to_cash,3.0,120.0,9925.98,True
+O2C-00004,Payment Received,2026-11-03 15:26:00+00:00,payment_gateway,order_to_cash,2.5,120.0,9925.98,True
+O2C-00005,Order Received,2026-11-08 00:11:00+00:00,erp_gateway,order_to_cash,2.0,120.0,24190.03,True
+O2C-00005,Validate Customer,2026-11-08 00:16:00+00:00,crm_bot,order_to_cash,4.0,120.0,24190.03,True
+O2C-00005,Credit Check,2026-11-08 00:23:00+00:00,finance_analyst,order_to_cash,18.0,120.0,24190.03,True
+O2C-00005,Approve Order,2026-11-08 00:32:00+00:00,finance_manager,order_to_cash,24.0,120.0,24190.03,True
+O2C-00005,Pick & Pack,2026-11-08 01:08:00+00:00,warehouse_ops,order_to_cash,15.0,120.0,24190.03,True
+O2C-00005,Ship Order,2026-11-08 01:42:00+00:00,logistics_carrier,order_to_cash,12.0,120.0,24190.03,True
+O2C-00005,Send Invoice,2026-11-08 01:50:00+00:00,billing_service,order_to_cash,3.0,120.0,24190.03,True
+O2C-00005,Payment Received,2026-11-08 02:40:00+00:00,payment_gateway,order_to_cash,2.5,120.0,24190.03,True
+O2C-00006,Order Received,2026-11-06 15:11:00+00:00,erp_gateway,order_to_cash,2.0,120.0,12941.45,True
+O2C-00006,Validate Customer,2026-11-06 15:15:00+00:00,crm_bot,order_to_cash,4.0,120.0,12941.45,True
+O2C-00006,Credit Check,2026-11-06 15:31:00+00:00,finance_analyst,order_to_cash,18.0,120.0,12941.45,True
+O2C-00006,Approve Order,2026-11-06 15:50:00+00:00,finance_manager,order_to_cash,24.0,120.0,12941.45,True
+O2C-00006,Pick & Pack,2026-11-06 16:11:00+00:00,warehouse_ops,order_to_cash,15.0,120.0,12941.45,True
+O2C-00006,Ship Order,2026-11-06 16:48:00+00:00,logistics_carrier,order_to_cash,12.0,120.0,12941.45,True
+O2C-00006,Send Invoice,2026-11-06 17:03:00+00:00,billing_service,order_to_cash,3.0,120.0,12941.45,True
+O2C-00006,Payment Received,2026-11-06 17:51:00+00:00,payment_gateway,order_to_cash,2.5,120.0,12941.45,True
+O2C-00007,Order Received,2026-11-15 04:44:00+00:00,erp_gateway,order_to_cash,2.0,120.0,7194.54,True
+O2C-00007,Validate Customer,2026-11-15 04:52:00+00:00,crm_bot,order_to_cash,4.0,120.0,7194.54,True
+O2C-00007,Credit Check,2026-11-15 05:05:00+00:00,finance_analyst,order_to_cash,18.0,120.0,7194.54,True
+O2C-00007,Approve Order,2026-11-15 05:33:00+00:00,finance_manager,order_to_cash,24.0,120.0,7194.54,True
+O2C-00007,Pick & Pack,2026-11-15 06:10:00+00:00,warehouse_ops,order_to_cash,15.0,120.0,7194.54,True
+O2C-00007,Ship Order,2026-11-15 07:05:00+00:00,logistics_carrier,order_to_cash,12.0,120.0,7194.54,True
+O2C-00007,Send Invoice,2026-11-15 07:12:00+00:00,billing_service,order_to_cash,3.0,120.0,7194.54,True
+O2C-00007,Payment Received,2026-11-15 09:05:00+00:00,payment_gateway,order_to_cash,2.5,120.0,7194.54,True
+O2C-00008,Order Received,2026-11-02 14:35:00+00:00,erp_gateway,order_to_cash,2.0,120.0,9140.73,True
+O2C-00008,Validate Customer,2026-11-02 14:38:00+00:00,crm_bot,order_to_cash,4.0,120.0,9140.73,True
+O2C-00008,Credit Check,2026-11-02 18:38:00+00:00,finance_analyst,order_to_cash,18.0,120.0,9140.73,True
+O2C-00008,Approve Order,2026-11-03 00:12:00+00:00,finance_manager,order_to_cash,24.0,120.0,9140.73,True
+O2C-00008,Validate Customer,2026-11-03 00:57:00+00:00,crm_analyst,order_to_cash,14.0,120.0,9140.73,True
+O2C-00008,Approve Order,2026-11-03 01:23:00+00:00,finance_manager,order_to_cash,18.0,120.0,9140.73,True
+O2C-00008,Pick & Pack,2026-11-03 01:58:00+00:00,warehouse_ops,order_to_cash,15.0,120.0,9140.73,True
+O2C-00008,Ship Order,2026-11-03 02:49:00+00:00,logistics_carrier,order_to_cash,12.0,120.0,9140.73,True
+O2C-00008,Send Invoice,2026-11-03 02:59:00+00:00,billing_service,order_to_cash,3.0,120.0,9140.73,True
+O2C-00008,Payment Received,2026-11-03 05:26:00+00:00,payment_gateway,order_to_cash,2.5,120.0,9140.73,True
+O2C-00009,Order Received,2026-11-04 14:04:00+00:00,erp_gateway,order_to_cash,2.0,120.0,15915.69,True
+O2C-00009,Validate Customer,2026-11-04 14:15:00+00:00,crm_bot,order_to_cash,4.0,120.0,15915.69,True
+O2C-00009,Credit Check,2026-11-04 18:19:00+00:00,finance_analyst,order_to_cash,18.0,120.0,15915.69,True
+O2C-00009,Approve Order,2026-11-04 21:51:00+00:00,finance_manager,order_to_cash,24.0,120.0,15915.69,True
+O2C-00009,Validate Customer,2026-11-04 22:39:00+00:00,crm_analyst,order_to_cash,14.0,120.0,15915.69,True
+O2C-00009,Approve Order,2026-11-04 23:06:00+00:00,finance_manager,order_to_cash,18.0,120.0,15915.69,True
+O2C-00009,Pick & Pack,2026-11-04 23:25:00+00:00,warehouse_ops,order_to_cash,15.0,120.0,15915.69,True
+O2C-00009,Ship Order,2026-11-05 00:17:00+00:00,logistics_carrier,order_to_cash,12.0,120.0,15915.69,True
+O2C-00009,Send Invoice,2026-11-05 00:28:00+00:00,billing_service,order_to_cash,3.0,120.0,15915.69,True
+O2C-00009,Payment Received,2026-11-05 01:21:00+00:00,payment_gateway,order_to_cash,2.5,120.0,15915.69,True
+O2C-00010,Order Received,2026-11-02 09:47:00+00:00,erp_gateway,order_to_cash,2.0,120.0,4857.5,True
+O2C-00010,Validate Customer,2026-11-02 09:58:00+00:00,crm_bot,order_to_cash,4.0,120.0,4857.5,True
+O2C-00010,Credit Check,2026-11-02 13:10:00+00:00,finance_analyst,order_to_cash,18.0,120.0,4857.5,True
+O2C-00010,Approve Order,2026-11-02 17:32:00+00:00,finance_manager,order_to_cash,24.0,120.0,4857.5,True
+O2C-00010,Validate Customer,2026-11-02 18:26:00+00:00,crm_analyst,order_to_cash,14.0,120.0,4857.5,True
+O2C-00010,Approve Order,2026-11-02 19:02:00+00:00,finance_manager,order_to_cash,18.0,120.0,4857.5,True
+O2C-00010,Pick & Pack,2026-11-02 19:25:00+00:00,warehouse_ops,order_to_cash,15.0,120.0,4857.5,True
+O2C-00010,Ship Order,2026-11-02 20:20:00+00:00,logistics_carrier,order_to_cash,12.0,120.0,4857.5,True
+O2C-00010,Send Invoice,2026-11-02 20:24:00+00:00,billing_service,order_to_cash,3.0,120.0,4857.5,True
+O2C-00010,Payment Received,2026-11-02 21:23:00+00:00,payment_gateway,order_to_cash,2.5,120.0,4857.5,True
+O2C-00011,Order Received,2026-11-13 13:18:00+00:00,erp_gateway,order_to_cash,2.0,120.0,9821.83,True
+O2C-00011,Validate Customer,2026-11-13 13:26:00+00:00,crm_bot,order_to_cash,4.0,120.0,9821.83,True
+O2C-00011,Credit Check,2026-11-13 13:36:00+00:00,finance_analyst,order_to_cash,18.0,120.0,9821.83,True
+O2C-00011,Approve Order,2026-11-13 13:58:00+00:00,finance_manager,order_to_cash,24.0,120.0,9821.83,True
+O2C-00011,Pick & Pack,2026-11-13 14:13:00+00:00,warehouse_ops,order_to_cash,15.0,120.0,9821.83,True
+O2C-00011,Ship Order,2026-11-13 14:49:00+00:00,logistics_carrier,order_to_cash,12.0,120.0,9821.83,True
+O2C-00011,Send Invoice,2026-11-13 15:01:00+00:00,billing_service,order_to_cash,3.0,120.0,9821.83,True
+O2C-00011,Payment Received,2026-11-13 16:16:00+00:00,payment_gateway,order_to_cash,2.5,120.0,9821.83,True
+O2C-00012,Order Received,2026-11-12 21:20:00+00:00,erp_gateway,order_to_cash,2.0,120.0,8672.15,True
+O2C-00012,Validate Customer,2026-11-12 21:31:00+00:00,crm_bot,order_to_cash,4.0,120.0,8672.15,True
+O2C-00012,Credit Check,2026-11-12 21:42:00+00:00,finance_analyst,order_to_cash,18.0,120.0,8672.15,True
+O2C-00012,Approve Order,2026-11-12 21:54:00+00:00,finance_manager,order_to_cash,24.0,120.0,8672.15,True
+O2C-00012,Pick & Pack,2026-11-12 22:20:00+00:00,warehouse_ops,order_to_cash,15.0,120.0,8672.15,True
+O2C-00012,Ship Order,2026-11-12 22:50:00+00:00,logistics_carrier,order_to_cash,12.0,120.0,8672.15,True
+O2C-00012,Send Invoice,2026-11-12 23:02:00+00:00,billing_service,order_to_cash,3.0,120.0,8672.15,True
+O2C-00012,Payment Received,2026-11-13 01:47:00+00:00,payment_gateway,order_to_cash,2.5,120.0,8672.15,True
+O2C-00013,Order Received,2026-11-01 08:21:00+00:00,erp_gateway,order_to_cash,2.0,120.0,3531.96,True
+O2C-00013,Validate Customer,2026-11-01 08:27:00+00:00,crm_bot,order_to_cash,4.0,120.0,3531.96,True
+O2C-00013,Credit Check,2026-11-01 08:39:00+00:00,finance_analyst,order_to_cash,18.0,120.0,3531.96,True
+O2C-00013,Approve Order,2026-11-01 08:48:00+00:00,finance_manager,order_to_cash,24.0,120.0,3531.96,True
+O2C-00013,Pick & Pack,2026-11-01 09:10:00+00:00,warehouse_ops,order_to_cash,15.0,120.0,3531.96,True
+O2C-00013,Ship Order,2026-11-01 10:06:00+00:00,logistics_carrier,order_to_cash,12.0,120.0,3531.96,True
+O2C-00013,Send Invoice,2026-11-01 10:11:00+00:00,billing_service,order_to_cash,3.0,120.0,3531.96,True
+O2C-00013,Payment Received,2026-11-01 11:02:00+00:00,payment_gateway,order_to_cash,2.5,120.0,3531.96,True
+O2C-00014,Order Received,2026-11-12 09:26:00+00:00,erp_gateway,order_to_cash,2.0,120.0,15126.05,True
+O2C-00014,Validate Customer,2026-11-12 09:30:00+00:00,crm_bot,order_to_cash,4.0,120.0,15126.05,True
+O2C-00014,Credit Check,2026-11-12 09:50:00+00:00,finance_analyst,order_to_cash,18.0,120.0,15126.05,True
+O2C-00014,Approve Order,2026-11-12 10:15:00+00:00,finance_manager,order_to_cash,24.0,120.0,15126.05,True
+O2C-00014,Pick & Pack,2026-11-12 10:35:00+00:00,warehouse_ops,order_to_cash,15.0,120.0,15126.05,True
+O2C-00014,Ship Order,2026-11-12 11:11:00+00:00,logistics_carrier,order_to_cash,12.0,120.0,15126.05,True
+O2C-00014,Send Invoice,2026-11-12 11:23:00+00:00,billing_service,order_to_cash,3.0,120.0,15126.05,True
+O2C-00014,Payment Received,2026-11-12 13:41:00+00:00,payment_gateway,order_to_cash,2.5,120.0,15126.05,True
+O2C-00015,Order Received,2026-11-06 03:43:00+00:00,erp_gateway,order_to_cash,2.0,120.0,19455.85,True
+O2C-00015,Validate Customer,2026-11-06 03:51:00+00:00,crm_bot,order_to_cash,4.0,120.0,19455.85,True
+O2C-00015,Credit Check,2026-11-06 04:07:00+00:00,finance_analyst,order_to_cash,18.0,120.0,19455.85,True
+O2C-00015,Approve Order,2026-11-06 04:29:00+00:00,finance_manager,order_to_cash,24.0,120.0,19455.85,True
+O2C-00015,Pick & Pack,2026-11-06 05:12:00+00:00,warehouse_ops,order_to_cash,15.0,120.0,19455.85,True
+O2C-00015,Ship Order,2026-11-06 06:05:00+00:00,logistics_carrier,order_to_cash,12.0,120.0,19455.85,True
+O2C-00015,Send Invoice,2026-11-06 06:16:00+00:00,billing_service,order_to_cash,3.0,120.0,19455.85,True
+O2C-00015,Payment Received,2026-11-06 07:16:00+00:00,payment_gateway,order_to_cash,2.5,120.0,19455.85,True
+O2C-00016,Order Received,2026-11-06 23:25:00+00:00,erp_gateway,order_to_cash,2.0,120.0,16657.91,True
+O2C-00016,Validate Customer,2026-11-06 23:36:00+00:00,crm_bot,order_to_cash,4.0,120.0,16657.91,True
+O2C-00016,Credit Check,2026-11-07 01:29:00+00:00,finance_analyst,order_to_cash,18.0,120.0,16657.91,True
+O2C-00016,Approve Order,2026-11-07 06:20:00+00:00,finance_manager,order_to_cash,24.0,120.0,16657.91,True
+O2C-00016,Validate Customer,2026-11-07 07:25:00+00:00,crm_analyst,order_to_cash,14.0,120.0,16657.91,True
+O2C-00016,Approve Order,2026-11-07 07:46:00+00:00,finance_manager,order_to_cash,18.0,120.0,16657.91,True
+O2C-00016,Pick & Pack,2026-11-07 08:08:00+00:00,warehouse_ops,order_to_cash,15.0,120.0,16657.91,True
+O2C-00016,Ship Order,2026-11-07 08:32:00+00:00,logistics_carrier,order_to_cash,12.0,120.0,16657.91,True
+O2C-00016,Send Invoice,2026-11-07 08:36:00+00:00,billing_service,order_to_cash,3.0,120.0,16657.91,True
+O2C-00016,Payment Received,2026-11-07 10:30:00+00:00,payment_gateway,order_to_cash,2.5,120.0,16657.91,True
+O2C-00017,Order Received,2026-11-02 22:46:00+00:00,erp_gateway,order_to_cash,2.0,120.0,13823.17,True
+O2C-00017,Validate Customer,2026-11-02 22:50:00+00:00,crm_bot,order_to_cash,4.0,120.0,13823.17,True
+O2C-00017,Credit Check,2026-11-03 02:51:00+00:00,finance_analyst,order_to_cash,18.0,120.0,13823.17,True
+O2C-00017,Approve Order,2026-11-03 07:08:00+00:00,finance_manager,order_to_cash,24.0,120.0,13823.17,True
+O2C-00017,Pick & Pack,2026-11-03 07:38:00+00:00,warehouse_ops,order_to_cash,15.0,120.0,13823.17,True
+O2C-00017,Ship Order,2026-11-03 08:13:00+00:00,logistics_carrier,order_to_cash,12.0,120.0,13823.17,True
+O2C-00017,Send Invoice,2026-11-03 08:24:00+00:00,billing_service,order_to_cash,3.0,120.0,13823.17,True
+O2C-00017,Payment Received,2026-11-03 10:38:00+00:00,payment_gateway,order_to_cash,2.5,120.0,13823.17,True
+O2C-00018,Order Received,2026-11-05 16:03:00+00:00,erp_gateway,order_to_cash,2.0,120.0,10210.9,True
+O2C-00018,Validate Customer,2026-11-05 16:12:00+00:00,crm_bot,order_to_cash,4.0,120.0,10210.9,True
+O2C-00018,Credit Check,2026-11-05 16:18:00+00:00,finance_analyst,order_to_cash,18.0,120.0,10210.9,True
+O2C-00018,Pick & Pack,2026-11-05 16:54:00+00:00,warehouse_ops,order_to_cash,15.0,120.0,10210.9,True
+O2C-00018,Ship Order,2026-11-05 17:20:00+00:00,logistics_carrier,order_to_cash,12.0,120.0,10210.9,True
+O2C-00018,Send Invoice,2026-11-05 17:24:00+00:00,billing_service,order_to_cash,3.0,120.0,10210.9,True
+O2C-00018,Payment Received,2026-11-05 19:37:00+00:00,payment_gateway,order_to_cash,2.5,120.0,10210.9,True
+O2C-00019,Order Received,2026-11-09 01:23:00+00:00,erp_gateway,order_to_cash,2.0,120.0,5728.31,True
+O2C-00019,Validate Customer,2026-11-09 01:32:00+00:00,crm_bot,order_to_cash,4.0,120.0,5728.31,True
+O2C-00019,Credit Check,2026-11-09 03:53:00+00:00,finance_analyst,order_to_cash,18.0,120.0,5728.31,True
+O2C-00019,Approve Order,2026-11-09 06:54:00+00:00,finance_manager,order_to_cash,24.0,120.0,5728.31,True
+O2C-00019,Validate Customer,2026-11-09 07:48:00+00:00,crm_analyst,order_to_cash,14.0,120.0,5728.31,True
+O2C-00019,Approve Order,2026-11-09 08:15:00+00:00,finance_manager,order_to_cash,18.0,120.0,5728.31,True
+O2C-00019,Pick & Pack,2026-11-09 08:57:00+00:00,warehouse_ops,order_to_cash,15.0,120.0,5728.31,True
+O2C-00019,Ship Order,2026-11-09 09:21:00+00:00,logistics_carrier,order_to_cash,12.0,120.0,5728.31,True
+O2C-00019,Send Invoice,2026-11-09 09:32:00+00:00,billing_service,order_to_cash,3.0,120.0,5728.31,True
+O2C-00019,Payment Received,2026-11-09 12:22:00+00:00,payment_gateway,order_to_cash,2.5,120.0,5728.31,True
+O2C-00020,Order Received,2026-11-03 13:29:00+00:00,erp_gateway,order_to_cash,2.0,120.0,23482.56,True
+O2C-00020,Validate Customer,2026-11-03 13:34:00+00:00,crm_bot,order_to_cash,4.0,120.0,23482.56,True
+O2C-00020,Approve Order,2026-11-03 13:57:00+00:00,finance_manager,order_to_cash,24.0,120.0,23482.56,True
+O2C-00020,Pick & Pack,2026-11-03 14:27:00+00:00,warehouse_ops,order_to_cash,15.0,120.0,23482.56,True
+O2C-00020,Ship Order,2026-11-03 15:00:00+00:00,logistics_carrier,order_to_cash,12.0,120.0,23482.56,True
+O2C-00020,Send Invoice,2026-11-03 15:10:00+00:00,billing_service,order_to_cash,3.0,120.0,23482.56,True
+O2C-00020,Payment Received,2026-11-03 15:55:00+00:00,payment_gateway,order_to_cash,2.5,120.0,23482.56,True
+O2C-00021,Order Received,2026-11-05 01:58:00+00:00,erp_gateway,order_to_cash,2.0,120.0,7756.34,True
+O2C-00021,Validate Customer,2026-11-05 02:04:00+00:00,crm_bot,order_to_cash,4.0,120.0,7756.34,True
+O2C-00021,Credit Check,2026-11-05 02:22:00+00:00,finance_analyst,order_to_cash,18.0,120.0,7756.34,True
+O2C-00021,Approve Order,2026-11-05 02:52:00+00:00,finance_manager,order_to_cash,24.0,120.0,7756.34,True
+O2C-00021,Pick & Pack,2026-11-05 03:37:00+00:00,warehouse_ops,order_to_cash,15.0,120.0,7756.34,True
+O2C-00021,Ship Order,2026-11-05 04:32:00+00:00,logistics_carrier,order_to_cash,12.0,120.0,7756.34,True
+O2C-00021,Send Invoice,2026-11-05 04:46:00+00:00,billing_service,order_to_cash,3.0,120.0,7756.34,True
+O2C-00021,Payment Received,2026-11-05 07:20:00+00:00,payment_gateway,order_to_cash,2.5,120.0,7756.34,True
+O2C-00022,Order Received,2026-11-04 20:37:00+00:00,erp_gateway,order_to_cash,2.0,120.0,2061.21,True
+O2C-00022,Validate Customer,2026-11-04 20:39:00+00:00,crm_bot,order_to_cash,4.0,120.0,2061.21,True
+O2C-00022,Credit Check,2026-11-04 22:28:00+00:00,finance_analyst,order_to_cash,18.0,120.0,2061.21,True
+O2C-00022,Approve Order,2026-11-05 00:30:00+00:00,finance_manager,order_to_cash,24.0,120.0,2061.21,True
+O2C-00022,Pick & Pack,2026-11-05 01:03:00+00:00,warehouse_ops,order_to_cash,15.0,120.0,2061.21,True
+O2C-00022,Ship Order,2026-11-05 01:53:00+00:00,logistics_carrier,order_to_cash,12.0,120.0,2061.21,True
+O2C-00022,Send Invoice,2026-11-05 02:05:00+00:00,billing_service,order_to_cash,3.0,120.0,2061.21,True
+O2C-00022,Payment Received,2026-11-05 04:50:00+00:00,payment_gateway,order_to_cash,2.5,120.0,2061.21,True
+O2C-00023,Order Received,2026-11-04 21:59:00+00:00,erp_gateway,order_to_cash,2.0,120.0,23904.49,True
+O2C-00023,Validate Customer,2026-11-04 22:10:00+00:00,crm_bot,order_to_cash,4.0,120.0,23904.49,True
+O2C-00023,Approve Order,2026-11-04 22:25:00+00:00,finance_manager,order_to_cash,24.0,120.0,23904.49,True
+O2C-00023,Pick & Pack,2026-11-04 22:52:00+00:00,warehouse_ops,order_to_cash,15.0,120.0,23904.49,True
+O2C-00023,Ship Order,2026-11-04 23:19:00+00:00,logistics_carrier,order_to_cash,12.0,120.0,23904.49,True
+O2C-00023,Send Invoice,2026-11-04 23:32:00+00:00,billing_service,order_to_cash,3.0,120.0,23904.49,True
+O2C-00023,Payment Received,2026-11-05 01:05:00+00:00,payment_gateway,order_to_cash,2.5,120.0,23904.49,True
+O2C-00024,Order Received,2026-11-14 12:15:00+00:00,erp_gateway,order_to_cash,2.0,120.0,11999.65,True
+O2C-00024,Validate Customer,2026-11-14 12:26:00+00:00,crm_bot,order_to_cash,4.0,120.0,11999.65,True
+O2C-00024,Credit Check,2026-11-14 12:47:00+00:00,finance_analyst,order_to_cash,18.0,120.0,11999.65,True
+O2C-00024,Approve Order,2026-11-14 13:05:00+00:00,finance_manager,order_to_cash,24.0,120.0,11999.65,True
+O2C-00024,Pick & Pack,2026-11-14 13:49:00+00:00,warehouse_ops,order_to_cash,15.0,120.0,11999.65,True
+O2C-00024,Ship Order,2026-11-14 14:25:00+00:00,logistics_carrier,order_to_cash,12.0,120.0,11999.65,True
+O2C-00024,Send Invoice,2026-11-14 14:32:00+00:00,billing_service,order_to_cash,3.0,120.0,11999.65,True
+O2C-00024,Payment Received,2026-11-14 16:22:00+00:00,payment_gateway,order_to_cash,2.5,120.0,11999.65,True
+O2C-00025,Order Received,2026-11-06 18:25:00+00:00,erp_gateway,order_to_cash,2.0,120.0,18233.55,True
+O2C-00025,Validate Customer,2026-11-06 18:32:00+00:00,crm_bot,order_to_cash,4.0,120.0,18233.55,True
+O2C-00025,Credit Check,2026-11-06 20:25:00+00:00,finance_analyst,order_to_cash,18.0,120.0,18233.55,True
+O2C-00025,Approve Order,2026-11-06 22:17:00+00:00,finance_manager,order_to_cash,24.0,120.0,18233.55,True
+O2C-00025,Pick & Pack,2026-11-06 22:46:00+00:00,warehouse_ops,order_to_cash,15.0,120.0,18233.55,True
+O2C-00025,Ship Order,2026-11-06 23:45:00+00:00,logistics_carrier,order_to_cash,12.0,120.0,18233.55,True
+O2C-00025,Send Invoice,2026-11-06 23:58:00+00:00,billing_service,order_to_cash,3.0,120.0,18233.55,True
+O2C-00025,Payment Received,2026-11-07 00:53:00+00:00,payment_gateway,order_to_cash,2.5,120.0,18233.55,True
+O2C-00026,Order Received,2026-11-03 00:03:00+00:00,erp_gateway,order_to_cash,2.0,120.0,4099.18,True
+O2C-00026,Validate Customer,2026-11-03 00:06:00+00:00,crm_bot,order_to_cash,4.0,120.0,4099.18,True
+O2C-00026,Credit Check,2026-11-03 00:18:00+00:00,finance_analyst,order_to_cash,18.0,120.0,4099.18,True
+O2C-00026,Approve Order,2026-11-03 00:37:00+00:00,finance_manager,order_to_cash,24.0,120.0,4099.18,True
+O2C-00026,Pick & Pack,2026-11-03 01:01:00+00:00,warehouse_ops,order_to_cash,15.0,120.0,4099.18,True
+O2C-00026,Ship Order,2026-11-03 01:31:00+00:00,logistics_carrier,order_to_cash,12.0,120.0,4099.18,True
+O2C-00026,Send Invoice,2026-11-03 01:42:00+00:00,billing_service,order_to_cash,3.0,120.0,4099.18,True
+O2C-00026,Payment Received,2026-11-03 04:31:00+00:00,payment_gateway,order_to_cash,2.5,120.0,4099.18,True
+O2C-00027,Order Received,2026-11-08 05:13:00+00:00,erp_gateway,order_to_cash,2.0,120.0,18467.05,True
+O2C-00027,Validate Customer,2026-11-08 05:25:00+00:00,crm_bot,order_to_cash,4.0,120.0,18467.05,True
+O2C-00027,Credit Check,2026-11-08 05:47:00+00:00,finance_analyst,order_to_cash,18.0,120.0,18467.05,True
+O2C-00027,Approve Order,2026-11-08 06:04:00+00:00,finance_manager,order_to_cash,24.0,120.0,18467.05,True
+O2C-00027,Pick & Pack,2026-11-08 06:48:00+00:00,warehouse_ops,order_to_cash,15.0,120.0,18467.05,True
+O2C-00027,Ship Order,2026-11-08 07:14:00+00:00,logistics_carrier,order_to_cash,12.0,120.0,18467.05,True
+O2C-00027,Send Invoice,2026-11-08 07:20:00+00:00,billing_service,order_to_cash,3.0,120.0,18467.05,True
+O2C-00027,Payment Received,2026-11-08 08:57:00+00:00,payment_gateway,order_to_cash,2.5,120.0,18467.05,True
+O2C-00028,Order Received,2026-11-03 23:05:00+00:00,erp_gateway,order_to_cash,2.0,120.0,4732.59,True
+O2C-00028,Validate Customer,2026-11-03 23:16:00+00:00,crm_bot,order_to_cash,4.0,120.0,4732.59,True
+O2C-00028,Credit Check,2026-11-03 23:27:00+00:00,finance_analyst,order_to_cash,18.0,120.0,4732.59,True
+O2C-00028,Approve Order,2026-11-03 23:57:00+00:00,finance_manager,order_to_cash,24.0,120.0,4732.59,True
+O2C-00028,Pick & Pack,2026-11-04 00:22:00+00:00,warehouse_ops,order_to_cash,15.0,120.0,4732.59,True
+O2C-00028,Ship Order,2026-11-04 00:55:00+00:00,logistics_carrier,order_to_cash,12.0,120.0,4732.59,True
+O2C-00028,Send Invoice,2026-11-04 01:09:00+00:00,billing_service,order_to_cash,3.0,120.0,4732.59,True
+O2C-00028,Payment Received,2026-11-04 02:46:00+00:00,payment_gateway,order_to_cash,2.5,120.0,4732.59,True
+O2C-00029,Order Received,2026-11-12 20:02:00+00:00,erp_gateway,order_to_cash,2.0,120.0,23760.16,True
+O2C-00029,Validate Customer,2026-11-12 20:14:00+00:00,crm_bot,order_to_cash,4.0,120.0,23760.16,True
+O2C-00029,Credit Check,2026-11-12 20:32:00+00:00,finance_analyst,order_to_cash,18.0,120.0,23760.16,True
+O2C-00029,Approve Order,2026-11-12 20:48:00+00:00,finance_manager,order_to_cash,24.0,120.0,23760.16,True
+O2C-00029,Pick & Pack,2026-11-12 21:04:00+00:00,warehouse_ops,order_to_cash,15.0,120.0,23760.16,True
+O2C-00029,Ship Order,2026-11-12 21:24:00+00:00,logistics_carrier,order_to_cash,12.0,120.0,23760.16,True
+O2C-00029,Send Invoice,2026-11-12 21:33:00+00:00,billing_service,order_to_cash,3.0,120.0,23760.16,True
+O2C-00029,Payment Received,2026-11-12 22:36:00+00:00,payment_gateway,order_to_cash,2.5,120.0,23760.16,True
+O2C-00030,Order Received,2026-11-07 07:08:00+00:00,erp_gateway,order_to_cash,2.0,120.0,19891.14,True
+O2C-00030,Validate Customer,2026-11-07 07:10:00+00:00,crm_bot,order_to_cash,4.0,120.0,19891.14,True
+O2C-00030,Approve Order,2026-11-07 07:40:00+00:00,finance_manager,order_to_cash,24.0,120.0,19891.14,True
+O2C-00030,Pick & Pack,2026-11-07 08:23:00+00:00,warehouse_ops,order_to_cash,15.0,120.0,19891.14,True
+O2C-00030,Ship Order,2026-11-07 08:52:00+00:00,logistics_carrier,order_to_cash,12.0,120.0,19891.14,True
+O2C-00030,Send Invoice,2026-11-07 09:04:00+00:00,billing_service,order_to_cash,3.0,120.0,19891.14,True
+O2C-00030,Payment Received,2026-11-07 09:43:00+00:00,payment_gateway,order_to_cash,2.5,120.0,19891.14,True
+O2C-00031,Order Received,2026-11-09 17:41:00+00:00,erp_gateway,order_to_cash,2.0,120.0,3961.12,True
+O2C-00031,Validate Customer,2026-11-09 17:48:00+00:00,crm_bot,order_to_cash,4.0,120.0,3961.12,True
+O2C-00031,Credit Check,2026-11-09 19:33:00+00:00,finance_analyst,order_to_cash,18.0,120.0,3961.12,True
+O2C-00031,Approve Order,2026-11-10 01:13:00+00:00,finance_manager,order_to_cash,24.0,120.0,3961.12,True
+O2C-00031,Pick & Pack,2026-11-10 01:39:00+00:00,warehouse_ops,order_to_cash,15.0,120.0,3961.12,True
+O2C-00031,Ship Order,2026-11-10 02:12:00+00:00,logistics_carrier,order_to_cash,12.0,120.0,3961.12,True
+O2C-00031,Send Invoice,2026-11-10 02:26:00+00:00,billing_service,order_to_cash,3.0,120.0,3961.12,True
+O2C-00031,Payment Received,2026-11-10 03:59:00+00:00,payment_gateway,order_to_cash,2.5,120.0,3961.12,True
+O2C-00032,Order Received,2026-11-03 16:13:00+00:00,erp_gateway,order_to_cash,2.0,120.0,24548.34,True
+O2C-00032,Validate Customer,2026-11-03 16:17:00+00:00,crm_bot,order_to_cash,4.0,120.0,24548.34,True
+O2C-00032,Credit Check,2026-11-03 16:29:00+00:00,finance_analyst,order_to_cash,18.0,120.0,24548.34,True
+O2C-00032,Approve Order,2026-11-03 16:42:00+00:00,finance_manager,order_to_cash,24.0,120.0,24548.34,True
+O2C-00032,Pick & Pack,2026-11-03 17:22:00+00:00,warehouse_ops,order_to_cash,15.0,120.0,24548.34,True
+O2C-00032,Ship Order,2026-11-03 17:53:00+00:00,logistics_carrier,order_to_cash,12.0,120.0,24548.34,True
+O2C-00032,Send Invoice,2026-11-03 18:03:00+00:00,billing_service,order_to_cash,3.0,120.0,24548.34,True
+O2C-00032,Payment Received,2026-11-03 18:39:00+00:00,payment_gateway,order_to_cash,2.5,120.0,24548.34,True
+O2C-00033,Order Received,2026-11-05 09:59:00+00:00,erp_gateway,order_to_cash,2.0,120.0,26093.98,True
+O2C-00033,Validate Customer,2026-11-05 10:05:00+00:00,crm_bot,order_to_cash,4.0,120.0,26093.98,True
+O2C-00033,Credit Check,2026-11-05 14:39:00+00:00,finance_analyst,order_to_cash,18.0,120.0,26093.98,True
+O2C-00033,Approve Order,2026-11-05 16:56:00+00:00,finance_manager,order_to_cash,24.0,120.0,26093.98,True
+O2C-00033,Validate Customer,2026-11-05 17:45:00+00:00,crm_analyst,order_to_cash,14.0,120.0,26093.98,True
+O2C-00033,Approve Order,2026-11-05 18:32:00+00:00,finance_manager,order_to_cash,18.0,120.0,26093.98,True
+O2C-00033,Pick & Pack,2026-11-05 18:48:00+00:00,warehouse_ops,order_to_cash,15.0,120.0,26093.98,True
+O2C-00033,Ship Order,2026-11-05 19:38:00+00:00,logistics_carrier,order_to_cash,12.0,120.0,26093.98,True
+O2C-00033,Send Invoice,2026-11-05 19:45:00+00:00,billing_service,order_to_cash,3.0,120.0,26093.98,True
+O2C-00033,Payment Received,2026-11-05 21:06:00+00:00,payment_gateway,order_to_cash,2.5,120.0,26093.98,True
+O2C-00034,Order Received,2026-11-11 19:25:00+00:00,erp_gateway,order_to_cash,2.0,120.0,24454.95,True
+O2C-00034,Validate Customer,2026-11-11 19:27:00+00:00,crm_bot,order_to_cash,4.0,120.0,24454.95,True
+O2C-00034,Credit Check,2026-11-11 19:38:00+00:00,finance_analyst,order_to_cash,18.0,120.0,24454.95,True
+O2C-00034,Approve Order,2026-11-11 19:58:00+00:00,finance_manager,order_to_cash,24.0,120.0,24454.95,True
+O2C-00034,Pick & Pack,2026-11-11 20:23:00+00:00,warehouse_ops,order_to_cash,15.0,120.0,24454.95,True
+O2C-00034,Ship Order,2026-11-11 21:00:00+00:00,logistics_carrier,order_to_cash,12.0,120.0,24454.95,True
+O2C-00034,Send Invoice,2026-11-11 21:05:00+00:00,billing_service,order_to_cash,3.0,120.0,24454.95,True
+O2C-00034,Payment Received,2026-11-11 22:46:00+00:00,payment_gateway,order_to_cash,2.5,120.0,24454.95,True
+O2C-00035,Order Received,2026-11-09 07:51:00+00:00,erp_gateway,order_to_cash,2.0,120.0,27480.67,True
+O2C-00035,Validate Customer,2026-11-09 07:58:00+00:00,crm_bot,order_to_cash,4.0,120.0,27480.67,True
+O2C-00035,Credit Check,2026-11-09 08:03:00+00:00,finance_analyst,order_to_cash,18.0,120.0,27480.67,True
+O2C-00035,Approve Order,2026-11-09 08:14:00+00:00,finance_manager,order_to_cash,24.0,120.0,27480.67,True
+O2C-00035,Pick & Pack,2026-11-09 08:57:00+00:00,warehouse_ops,order_to_cash,15.0,120.0,27480.67,True
+O2C-00035,Ship Order,2026-11-09 09:33:00+00:00,logistics_carrier,order_to_cash,12.0,120.0,27480.67,True
+O2C-00035,Send Invoice,2026-11-09 09:39:00+00:00,billing_service,order_to_cash,3.0,120.0,27480.67,True
+O2C-00035,Payment Received,2026-11-09 12:37:00+00:00,payment_gateway,order_to_cash,2.5,120.0,27480.67,True
+O2C-00036,Order Received,2026-11-07 09:01:00+00:00,erp_gateway,order_to_cash,2.0,120.0,9973.68,True
+O2C-00036,Validate Customer,2026-11-07 09:09:00+00:00,crm_bot,order_to_cash,4.0,120.0,9973.68,True
+O2C-00036,Credit Check,2026-11-07 09:30:00+00:00,finance_analyst,order_to_cash,18.0,120.0,9973.68,True
+O2C-00036,Pick & Pack,2026-11-07 09:48:00+00:00,warehouse_ops,order_to_cash,15.0,120.0,9973.68,True
+O2C-00036,Ship Order,2026-11-07 10:32:00+00:00,logistics_carrier,order_to_cash,12.0,120.0,9973.68,True
+O2C-00036,Send Invoice,2026-11-07 10:45:00+00:00,billing_service,order_to_cash,3.0,120.0,9973.68,True
+O2C-00036,Payment Received,2026-11-07 12:03:00+00:00,payment_gateway,order_to_cash,2.5,120.0,9973.68,True
+O2C-00037,Order Received,2026-11-07 03:11:00+00:00,erp_gateway,order_to_cash,2.0,120.0,14773.81,True
+O2C-00037,Validate Customer,2026-11-07 03:23:00+00:00,crm_bot,order_to_cash,4.0,120.0,14773.81,True
+O2C-00037,Credit Check,2026-11-07 03:34:00+00:00,finance_analyst,order_to_cash,18.0,120.0,14773.81,True
+O2C-00037,Pick & Pack,2026-11-07 04:00:00+00:00,warehouse_ops,order_to_cash,15.0,120.0,14773.81,True
+O2C-00037,Ship Order,2026-11-07 04:47:00+00:00,logistics_carrier,order_to_cash,12.0,120.0,14773.81,True
+O2C-00037,Send Invoice,2026-11-07 04:52:00+00:00,billing_service,order_to_cash,3.0,120.0,14773.81,True
+O2C-00037,Payment Received,2026-11-07 06:46:00+00:00,payment_gateway,order_to_cash,2.5,120.0,14773.81,True
+O2C-00038,Order Received,2026-11-08 11:31:00+00:00,erp_gateway,order_to_cash,2.0,120.0,25246.29,True
+O2C-00038,Validate Customer,2026-11-08 11:37:00+00:00,crm_bot,order_to_cash,4.0,120.0,25246.29,True
+O2C-00038,Credit Check,2026-11-08 14:35:00+00:00,finance_analyst,order_to_cash,18.0,120.0,25246.29,True
+O2C-00038,Approve Order,2026-11-08 18:08:00+00:00,finance_manager,order_to_cash,24.0,120.0,25246.29,True
+O2C-00038,Pick & Pack,2026-11-08 18:45:00+00:00,warehouse_ops,order_to_cash,15.0,120.0,25246.29,True
+O2C-00038,Ship Order,2026-11-08 19:23:00+00:00,logistics_carrier,order_to_cash,12.0,120.0,25246.29,True
+O2C-00038,Send Invoice,2026-11-08 19:35:00+00:00,billing_service,order_to_cash,3.0,120.0,25246.29,True
+O2C-00038,Payment Received,2026-11-08 20:37:00+00:00,payment_gateway,order_to_cash,2.5,120.0,25246.29,True
+O2C-00039,Order Received,2026-11-05 16:48:00+00:00,erp_gateway,order_to_cash,2.0,120.0,19110.11,True
+O2C-00039,Validate Customer,2026-11-05 16:59:00+00:00,crm_bot,order_to_cash,4.0,120.0,19110.11,True
+O2C-00039,Credit Check,2026-11-05 17:13:00+00:00,finance_analyst,order_to_cash,18.0,120.0,19110.11,True
+O2C-00039,Approve Order,2026-11-05 17:33:00+00:00,finance_manager,order_to_cash,24.0,120.0,19110.11,True
+O2C-00039,Pick & Pack,2026-11-05 18:05:00+00:00,warehouse_ops,order_to_cash,15.0,120.0,19110.11,True
+O2C-00039,Ship Order,2026-11-05 18:25:00+00:00,logistics_carrier,order_to_cash,12.0,120.0,19110.11,True
+O2C-00039,Send Invoice,2026-11-05 18:33:00+00:00,billing_service,order_to_cash,3.0,120.0,19110.11,True
+O2C-00039,Payment Received,2026-11-05 20:16:00+00:00,payment_gateway,order_to_cash,2.5,120.0,19110.11,True
+O2C-00040,Order Received,2026-11-06 02:51:00+00:00,erp_gateway,order_to_cash,2.0,120.0,18487.14,True
+O2C-00040,Validate Customer,2026-11-06 03:00:00+00:00,crm_bot,order_to_cash,4.0,120.0,18487.14,True
+O2C-00040,Credit Check,2026-11-06 03:19:00+00:00,finance_analyst,order_to_cash,18.0,120.0,18487.14,True
+O2C-00040,Approve Order,2026-11-06 03:48:00+00:00,finance_manager,order_to_cash,24.0,120.0,18487.14,True
+O2C-00040,Pick & Pack,2026-11-06 04:09:00+00:00,warehouse_ops,order_to_cash,15.0,120.0,18487.14,True
+O2C-00040,Ship Order,2026-11-06 05:01:00+00:00,logistics_carrier,order_to_cash,12.0,120.0,18487.14,True
+O2C-00040,Send Invoice,2026-11-06 05:12:00+00:00,billing_service,order_to_cash,3.0,120.0,18487.14,True
+O2C-00040,Payment Received,2026-11-06 06:25:00+00:00,payment_gateway,order_to_cash,2.5,120.0,18487.14,True
+O2C-00041,Order Received,2026-11-03 06:19:00+00:00,erp_gateway,order_to_cash,2.0,120.0,17510.64,True
+O2C-00041,Validate Customer,2026-11-03 06:24:00+00:00,crm_bot,order_to_cash,4.0,120.0,17510.64,True
+O2C-00041,Credit Check,2026-11-03 06:38:00+00:00,finance_analyst,order_to_cash,18.0,120.0,17510.64,True
+O2C-00041,Approve Order,2026-11-03 06:53:00+00:00,finance_manager,order_to_cash,24.0,120.0,17510.64,True
+O2C-00041,Pick & Pack,2026-11-03 07:33:00+00:00,warehouse_ops,order_to_cash,15.0,120.0,17510.64,True
+O2C-00041,Ship Order,2026-11-03 08:05:00+00:00,logistics_carrier,order_to_cash,12.0,120.0,17510.64,True
+O2C-00041,Send Invoice,2026-11-03 08:11:00+00:00,billing_service,order_to_cash,3.0,120.0,17510.64,True
+O2C-00041,Payment Received,2026-11-03 08:47:00+00:00,payment_gateway,order_to_cash,2.5,120.0,17510.64,True
+O2C-00042,Order Received,2026-11-02 09:15:00+00:00,erp_gateway,order_to_cash,2.0,120.0,23860.27,True
+O2C-00042,Validate Customer,2026-11-02 09:24:00+00:00,crm_bot,order_to_cash,4.0,120.0,23860.27,True
+O2C-00042,Credit Check,2026-11-02 09:42:00+00:00,finance_analyst,order_to_cash,18.0,120.0,23860.27,True
+O2C-00042,Approve Order,2026-11-02 10:10:00+00:00,finance_manager,order_to_cash,24.0,120.0,23860.27,True
+O2C-00042,Pick & Pack,2026-11-02 10:43:00+00:00,warehouse_ops,order_to_cash,15.0,120.0,23860.27,True
+O2C-00042,Ship Order,2026-11-02 11:15:00+00:00,logistics_carrier,order_to_cash,12.0,120.0,23860.27,True
+O2C-00042,Send Invoice,2026-11-02 11:30:00+00:00,billing_service,order_to_cash,3.0,120.0,23860.27,True
+O2C-00042,Payment Received,2026-11-02 13:38:00+00:00,payment_gateway,order_to_cash,2.5,120.0,23860.27,True
+O2C-00043,Order Received,2026-11-12 14:00:00+00:00,erp_gateway,order_to_cash,2.0,120.0,19394.0,True
+O2C-00043,Validate Customer,2026-11-12 14:08:00+00:00,crm_bot,order_to_cash,4.0,120.0,19394.0,True
+O2C-00043,Credit Check,2026-11-12 18:41:00+00:00,finance_analyst,order_to_cash,18.0,120.0,19394.0,True
+O2C-00043,Approve Order,2026-11-12 22:43:00+00:00,finance_manager,order_to_cash,24.0,120.0,19394.0,True
+O2C-00043,Validate Customer,2026-11-12 23:37:00+00:00,crm_analyst,order_to_cash,14.0,120.0,19394.0,True
+O2C-00043,Approve Order,2026-11-12 23:58:00+00:00,finance_manager,order_to_cash,18.0,120.0,19394.0,True
+O2C-00043,Pick & Pack,2026-11-13 00:30:00+00:00,warehouse_ops,order_to_cash,15.0,120.0,19394.0,True
+O2C-00043,Ship Order,2026-11-13 01:05:00+00:00,logistics_carrier,order_to_cash,12.0,120.0,19394.0,True
+O2C-00043,Send Invoice,2026-11-13 01:10:00+00:00,billing_service,order_to_cash,3.0,120.0,19394.0,True
+O2C-00043,Payment Received,2026-11-13 03:36:00+00:00,payment_gateway,order_to_cash,2.5,120.0,19394.0,True
+O2C-00044,Order Received,2026-11-04 08:54:00+00:00,erp_gateway,order_to_cash,2.0,120.0,27666.44,True
+O2C-00044,Validate Customer,2026-11-04 09:01:00+00:00,crm_bot,order_to_cash,4.0,120.0,27666.44,True
+O2C-00044,Credit Check,2026-11-04 09:20:00+00:00,finance_analyst,order_to_cash,18.0,120.0,27666.44,True
+O2C-00044,Approve Order,2026-11-04 09:47:00+00:00,finance_manager,order_to_cash,24.0,120.0,27666.44,True
+O2C-00044,Pick & Pack,2026-11-04 10:28:00+00:00,warehouse_ops,order_to_cash,15.0,120.0,27666.44,True
+O2C-00044,Ship Order,2026-11-04 11:20:00+00:00,logistics_carrier,order_to_cash,12.0,120.0,27666.44,True
+O2C-00044,Send Invoice,2026-11-04 11:30:00+00:00,billing_service,order_to_cash,3.0,120.0,27666.44,True
+O2C-00044,Payment Received,2026-11-04 14:20:00+00:00,payment_gateway,order_to_cash,2.5,120.0,27666.44,True
+O2C-00045,Order Received,2026-11-11 11:34:00+00:00,erp_gateway,order_to_cash,2.0,120.0,13527.28,True
+O2C-00045,Validate Customer,2026-11-11 11:39:00+00:00,crm_bot,order_to_cash,4.0,120.0,13527.28,True
+O2C-00045,Credit Check,2026-11-11 11:52:00+00:00,finance_analyst,order_to_cash,18.0,120.0,13527.28,True
+O2C-00045,Approve Order,2026-11-11 12:16:00+00:00,finance_manager,order_to_cash,24.0,120.0,13527.28,True
+O2C-00045,Pick & Pack,2026-11-11 12:46:00+00:00,warehouse_ops,order_to_cash,15.0,120.0,13527.28,True
+O2C-00045,Ship Order,2026-11-11 13:46:00+00:00,logistics_carrier,order_to_cash,12.0,120.0,13527.28,True
+O2C-00045,Send Invoice,2026-11-11 13:53:00+00:00,billing_service,order_to_cash,3.0,120.0,13527.28,True
+O2C-00045,Payment Received,2026-11-11 15:33:00+00:00,payment_gateway,order_to_cash,2.5,120.0,13527.28,True
+O2C-00046,Order Received,2026-11-11 08:16:00+00:00,erp_gateway,order_to_cash,2.0,120.0,7935.75,True
+O2C-00046,Validate Customer,2026-11-11 08:26:00+00:00,crm_bot,order_to_cash,4.0,120.0,7935.75,True
+O2C-00046,Approve Order,2026-11-11 10:54:00+00:00,finance_manager,order_to_cash,24.0,120.0,7935.75,True
+O2C-00046,Pick & Pack,2026-11-11 11:16:00+00:00,warehouse_ops,order_to_cash,15.0,120.0,7935.75,True
+O2C-00046,Ship Order,2026-11-11 12:00:00+00:00,logistics_carrier,order_to_cash,12.0,120.0,7935.75,True
+O2C-00046,Send Invoice,2026-11-11 12:15:00+00:00,billing_service,order_to_cash,3.0,120.0,7935.75,True
+O2C-00046,Payment Received,2026-11-11 13:24:00+00:00,payment_gateway,order_to_cash,2.5,120.0,7935.75,True
+O2C-00047,Order Received,2026-11-06 04:54:00+00:00,erp_gateway,order_to_cash,2.0,120.0,15398.94,True
+O2C-00047,Validate Customer,2026-11-06 04:56:00+00:00,crm_bot,order_to_cash,4.0,120.0,15398.94,True
+O2C-00047,Approve Order,2026-11-06 05:17:00+00:00,finance_manager,order_to_cash,24.0,120.0,15398.94,True
+O2C-00047,Pick & Pack,2026-11-06 05:44:00+00:00,warehouse_ops,order_to_cash,15.0,120.0,15398.94,True
+O2C-00047,Ship Order,2026-11-06 06:41:00+00:00,logistics_carrier,order_to_cash,12.0,120.0,15398.94,True
+O2C-00047,Send Invoice,2026-11-06 06:56:00+00:00,billing_service,order_to_cash,3.0,120.0,15398.94,True
+O2C-00047,Payment Received,2026-11-06 07:31:00+00:00,payment_gateway,order_to_cash,2.5,120.0,15398.94,True
+O2C-00048,Order Received,2026-11-14 10:28:00+00:00,erp_gateway,order_to_cash,2.0,120.0,10140.96,True
+O2C-00048,Validate Customer,2026-11-14 10:36:00+00:00,crm_bot,order_to_cash,4.0,120.0,10140.96,True
+O2C-00048,Credit Check,2026-11-14 15:19:00+00:00,finance_analyst,order_to_cash,18.0,120.0,10140.96,True
+O2C-00048,Approve Order,2026-11-14 19:28:00+00:00,finance_manager,order_to_cash,24.0,120.0,10140.96,True
+O2C-00048,Pick & Pack,2026-11-14 20:08:00+00:00,warehouse_ops,order_to_cash,15.0,120.0,10140.96,True
+O2C-00048,Ship Order,2026-11-14 21:06:00+00:00,logistics_carrier,order_to_cash,12.0,120.0,10140.96,True
+O2C-00048,Send Invoice,2026-11-14 21:13:00+00:00,billing_service,order_to_cash,3.0,120.0,10140.96,True
+O2C-00048,Payment Received,2026-11-14 23:47:00+00:00,payment_gateway,order_to_cash,2.5,120.0,10140.96,True
+O2C-00049,Order Received,2026-11-06 07:54:00+00:00,erp_gateway,order_to_cash,2.0,120.0,11163.02,True
+O2C-00049,Validate Customer,2026-11-06 07:58:00+00:00,crm_bot,order_to_cash,4.0,120.0,11163.02,True
+O2C-00049,Credit Check,2026-11-06 08:17:00+00:00,finance_analyst,order_to_cash,18.0,120.0,11163.02,True
+O2C-00049,Approve Order,2026-11-06 08:29:00+00:00,finance_manager,order_to_cash,24.0,120.0,11163.02,True
+O2C-00049,Pick & Pack,2026-11-06 09:03:00+00:00,warehouse_ops,order_to_cash,15.0,120.0,11163.02,True
+O2C-00049,Ship Order,2026-11-06 09:57:00+00:00,logistics_carrier,order_to_cash,12.0,120.0,11163.02,True
+O2C-00049,Send Invoice,2026-11-06 10:01:00+00:00,billing_service,order_to_cash,3.0,120.0,11163.02,True
+O2C-00049,Payment Received,2026-11-06 12:11:00+00:00,payment_gateway,order_to_cash,2.5,120.0,11163.02,True
+O2C-00050,Order Received,2026-11-14 19:17:00+00:00,erp_gateway,order_to_cash,2.0,120.0,18157.75,True
+O2C-00050,Validate Customer,2026-11-14 19:26:00+00:00,crm_bot,order_to_cash,4.0,120.0,18157.75,True
+O2C-00050,Credit Check,2026-11-14 22:07:00+00:00,finance_analyst,order_to_cash,18.0,120.0,18157.75,True
+O2C-00050,Approve Order,2026-11-15 01:34:00+00:00,finance_manager,order_to_cash,24.0,120.0,18157.75,True
+O2C-00050,Validate Customer,2026-11-15 02:19:00+00:00,crm_analyst,order_to_cash,14.0,120.0,18157.75,True
+O2C-00050,Approve Order,2026-11-15 02:45:00+00:00,finance_manager,order_to_cash,18.0,120.0,18157.75,True
+O2C-00050,Pick & Pack,2026-11-15 03:14:00+00:00,warehouse_ops,order_to_cash,15.0,120.0,18157.75,True
+O2C-00050,Ship Order,2026-11-15 03:54:00+00:00,logistics_carrier,order_to_cash,12.0,120.0,18157.75,True
+O2C-00050,Send Invoice,2026-11-15 04:03:00+00:00,billing_service,order_to_cash,3.0,120.0,18157.75,True
+O2C-00050,Payment Received,2026-11-15 06:10:00+00:00,payment_gateway,order_to_cash,2.5,120.0,18157.75,True
+O2C-00051,Order Received,2026-11-07 15:58:00+00:00,erp_gateway,order_to_cash,2.0,120.0,7400.08,True
+O2C-00051,Validate Customer,2026-11-07 16:07:00+00:00,crm_bot,order_to_cash,4.0,120.0,7400.08,True
+O2C-00051,Credit Check,2026-11-07 16:12:00+00:00,finance_analyst,order_to_cash,18.0,120.0,7400.08,True
+O2C-00051,Approve Order,2026-11-07 16:37:00+00:00,finance_manager,order_to_cash,24.0,120.0,7400.08,True
+O2C-00051,Pick & Pack,2026-11-07 16:53:00+00:00,warehouse_ops,order_to_cash,15.0,120.0,7400.08,True
+O2C-00051,Ship Order,2026-11-07 17:35:00+00:00,logistics_carrier,order_to_cash,12.0,120.0,7400.08,True
+O2C-00051,Send Invoice,2026-11-07 17:42:00+00:00,billing_service,order_to_cash,3.0,120.0,7400.08,True
+O2C-00051,Payment Received,2026-11-07 18:29:00+00:00,payment_gateway,order_to_cash,2.5,120.0,7400.08,True
+O2C-00052,Order Received,2026-11-02 06:00:00+00:00,erp_gateway,order_to_cash,2.0,120.0,5942.39,True
+O2C-00052,Validate Customer,2026-11-02 06:11:00+00:00,crm_bot,order_to_cash,4.0,120.0,5942.39,True
+O2C-00052,Credit Check,2026-11-02 06:20:00+00:00,finance_analyst,order_to_cash,18.0,120.0,5942.39,True
+O2C-00052,Approve Order,2026-11-02 06:35:00+00:00,finance_manager,order_to_cash,24.0,120.0,5942.39,True
+O2C-00052,Pick & Pack,2026-11-02 06:54:00+00:00,warehouse_ops,order_to_cash,15.0,120.0,5942.39,True
+O2C-00052,Ship Order,2026-11-02 07:44:00+00:00,logistics_carrier,order_to_cash,12.0,120.0,5942.39,True
+O2C-00052,Send Invoice,2026-11-02 07:58:00+00:00,billing_service,order_to_cash,3.0,120.0,5942.39,True
+O2C-00052,Payment Received,2026-11-02 08:57:00+00:00,payment_gateway,order_to_cash,2.5,120.0,5942.39,True
+O2C-00053,Order Received,2026-11-14 04:03:00+00:00,erp_gateway,order_to_cash,2.0,120.0,7509.51,True
+O2C-00053,Validate Customer,2026-11-14 04:07:00+00:00,crm_bot,order_to_cash,4.0,120.0,7509.51,True
+O2C-00053,Credit Check,2026-11-14 04:15:00+00:00,finance_analyst,order_to_cash,18.0,120.0,7509.51,True
+O2C-00053,Approve Order,2026-11-14 04:28:00+00:00,finance_manager,order_to_cash,24.0,120.0,7509.51,True
+O2C-00053,Pick & Pack,2026-11-14 05:13:00+00:00,warehouse_ops,order_to_cash,15.0,120.0,7509.51,True
+O2C-00053,Ship Order,2026-11-14 05:52:00+00:00,logistics_carrier,order_to_cash,12.0,120.0,7509.51,True
+O2C-00053,Send Invoice,2026-11-14 05:57:00+00:00,billing_service,order_to_cash,3.0,120.0,7509.51,True
+O2C-00053,Payment Received,2026-11-14 08:55:00+00:00,payment_gateway,order_to_cash,2.5,120.0,7509.51,True
+O2C-00054,Order Received,2026-11-01 22:05:00+00:00,erp_gateway,order_to_cash,2.0,120.0,25466.12,True
+O2C-00054,Validate Customer,2026-11-01 22:13:00+00:00,crm_bot,order_to_cash,4.0,120.0,25466.12,True
+O2C-00054,Credit Check,2026-11-01 22:24:00+00:00,finance_analyst,order_to_cash,18.0,120.0,25466.12,True
+O2C-00054,Approve Order,2026-11-01 22:34:00+00:00,finance_manager,order_to_cash,24.0,120.0,25466.12,True
+O2C-00054,Pick & Pack,2026-11-01 23:07:00+00:00,warehouse_ops,order_to_cash,15.0,120.0,25466.12,True
+O2C-00054,Ship Order,2026-11-02 00:07:00+00:00,logistics_carrier,order_to_cash,12.0,120.0,25466.12,True
+O2C-00054,Send Invoice,2026-11-02 00:14:00+00:00,billing_service,order_to_cash,3.0,120.0,25466.12,True
+O2C-00054,Payment Received,2026-11-02 01:10:00+00:00,payment_gateway,order_to_cash,2.5,120.0,25466.12,True
+O2C-00055,Order Received,2026-11-08 04:47:00+00:00,erp_gateway,order_to_cash,2.0,120.0,3785.07,True
+O2C-00055,Validate Customer,2026-11-08 04:49:00+00:00,crm_bot,order_to_cash,4.0,120.0,3785.07,True
+O2C-00055,Credit Check,2026-11-08 05:05:00+00:00,finance_analyst,order_to_cash,18.0,120.0,3785.07,True
+O2C-00055,Approve Order,2026-11-08 05:30:00+00:00,finance_manager,order_to_cash,24.0,120.0,3785.07,True
+O2C-00055,Pick & Pack,2026-11-08 05:58:00+00:00,warehouse_ops,order_to_cash,15.0,120.0,3785.07,True
+O2C-00055,Ship Order,2026-11-08 06:41:00+00:00,logistics_carrier,order_to_cash,12.0,120.0,3785.07,True
+O2C-00055,Send Invoice,2026-11-08 06:46:00+00:00,billing_service,order_to_cash,3.0,120.0,3785.07,True
+O2C-00055,Payment Received,2026-11-08 09:25:00+00:00,payment_gateway,order_to_cash,2.5,120.0,3785.07,True
+O2C-00056,Order Received,2026-11-09 02:25:00+00:00,erp_gateway,order_to_cash,2.0,120.0,13955.06,True
+O2C-00056,Validate Customer,2026-11-09 02:32:00+00:00,crm_bot,order_to_cash,4.0,120.0,13955.06,True
+O2C-00056,Credit Check,2026-11-09 02:51:00+00:00,finance_analyst,order_to_cash,18.0,120.0,13955.06,True
+O2C-00056,Pick & Pack,2026-11-09 03:28:00+00:00,warehouse_ops,order_to_cash,15.0,120.0,13955.06,True
+O2C-00056,Ship Order,2026-11-09 03:57:00+00:00,logistics_carrier,order_to_cash,12.0,120.0,13955.06,True
+O2C-00056,Send Invoice,2026-11-09 04:07:00+00:00,billing_service,order_to_cash,3.0,120.0,13955.06,True
+O2C-00056,Payment Received,2026-11-09 05:22:00+00:00,payment_gateway,order_to_cash,2.5,120.0,13955.06,True
+O2C-00057,Order Received,2026-11-13 05:01:00+00:00,erp_gateway,order_to_cash,2.0,120.0,22715.89,True
+O2C-00057,Validate Customer,2026-11-13 05:10:00+00:00,crm_bot,order_to_cash,4.0,120.0,22715.89,True
+O2C-00057,Credit Check,2026-11-13 09:52:00+00:00,finance_analyst,order_to_cash,18.0,120.0,22715.89,True
+O2C-00057,Approve Order,2026-11-13 14:13:00+00:00,finance_manager,order_to_cash,24.0,120.0,22715.89,True
+O2C-00057,Pick & Pack,2026-11-13 14:36:00+00:00,warehouse_ops,order_to_cash,15.0,120.0,22715.89,True
+O2C-00057,Ship Order,2026-11-13 15:16:00+00:00,logistics_carrier,order_to_cash,12.0,120.0,22715.89,True
+O2C-00057,Send Invoice,2026-11-13 15:23:00+00:00,billing_service,order_to_cash,3.0,120.0,22715.89,True
+O2C-00057,Payment Received,2026-11-13 16:15:00+00:00,payment_gateway,order_to_cash,2.5,120.0,22715.89,True
+O2C-00058,Order Received,2026-11-07 16:24:00+00:00,erp_gateway,order_to_cash,2.0,120.0,13252.72,True
+O2C-00058,Validate Customer,2026-11-07 16:36:00+00:00,crm_bot,order_to_cash,4.0,120.0,13252.72,True
+O2C-00058,Credit Check,2026-11-07 18:18:00+00:00,finance_analyst,order_to_cash,18.0,120.0,13252.72,True
+O2C-00058,Approve Order,2026-11-07 22:14:00+00:00,finance_manager,order_to_cash,24.0,120.0,13252.72,True
+O2C-00058,Validate Customer,2026-11-07 22:59:00+00:00,crm_analyst,order_to_cash,14.0,120.0,13252.72,True
+O2C-00058,Approve Order,2026-11-07 23:24:00+00:00,finance_manager,order_to_cash,18.0,120.0,13252.72,True
+O2C-00058,Pick & Pack,2026-11-07 23:54:00+00:00,warehouse_ops,order_to_cash,15.0,120.0,13252.72,True
+O2C-00058,Ship Order,2026-11-08 00:27:00+00:00,logistics_carrier,order_to_cash,12.0,120.0,13252.72,True
+O2C-00058,Send Invoice,2026-11-08 00:36:00+00:00,billing_service,order_to_cash,3.0,120.0,13252.72,True
+O2C-00058,Payment Received,2026-11-08 02:12:00+00:00,payment_gateway,order_to_cash,2.5,120.0,13252.72,True
+O2C-00059,Order Received,2026-11-09 01:57:00+00:00,erp_gateway,order_to_cash,2.0,120.0,24696.96,True
+O2C-00059,Validate Customer,2026-11-09 01:59:00+00:00,crm_bot,order_to_cash,4.0,120.0,24696.96,True
+O2C-00059,Credit Check,2026-11-09 02:20:00+00:00,finance_analyst,order_to_cash,18.0,120.0,24696.96,True
+O2C-00059,Approve Order,2026-11-09 02:34:00+00:00,finance_manager,order_to_cash,24.0,120.0,24696.96,True
+O2C-00059,Pick & Pack,2026-11-09 02:51:00+00:00,warehouse_ops,order_to_cash,15.0,120.0,24696.96,True
+O2C-00059,Ship Order,2026-11-09 03:26:00+00:00,logistics_carrier,order_to_cash,12.0,120.0,24696.96,True
+O2C-00059,Send Invoice,2026-11-09 03:41:00+00:00,billing_service,order_to_cash,3.0,120.0,24696.96,True
+O2C-00059,Payment Received,2026-11-09 05:55:00+00:00,payment_gateway,order_to_cash,2.5,120.0,24696.96,True
+O2C-00060,Order Received,2026-11-12 10:53:00+00:00,erp_gateway,order_to_cash,2.0,120.0,13566.37,True
+O2C-00060,Validate Customer,2026-11-12 11:02:00+00:00,crm_bot,order_to_cash,4.0,120.0,13566.37,True
+O2C-00060,Credit Check,2026-11-12 13:00:00+00:00,finance_analyst,order_to_cash,18.0,120.0,13566.37,True
+O2C-00060,Approve Order,2026-11-12 16:05:00+00:00,finance_manager,order_to_cash,24.0,120.0,13566.37,True
+O2C-00060,Pick & Pack,2026-11-12 16:27:00+00:00,warehouse_ops,order_to_cash,15.0,120.0,13566.37,True
+O2C-00060,Ship Order,2026-11-12 17:12:00+00:00,logistics_carrier,order_to_cash,12.0,120.0,13566.37,True
+O2C-00060,Send Invoice,2026-11-12 17:27:00+00:00,billing_service,order_to_cash,3.0,120.0,13566.37,True
+O2C-00060,Payment Received,2026-11-12 18:59:00+00:00,payment_gateway,order_to_cash,2.5,120.0,13566.37,True
+O2C-00061,Order Received,2026-11-08 07:16:00+00:00,erp_gateway,order_to_cash,2.0,120.0,15698.18,True
+O2C-00061,Validate Customer,2026-11-08 07:24:00+00:00,crm_bot,order_to_cash,4.0,120.0,15698.18,True
+O2C-00061,Credit Check,2026-11-08 07:46:00+00:00,finance_analyst,order_to_cash,18.0,120.0,15698.18,True
+O2C-00061,Approve Order,2026-11-08 08:04:00+00:00,finance_manager,order_to_cash,24.0,120.0,15698.18,True
+O2C-00061,Pick & Pack,2026-11-08 08:30:00+00:00,warehouse_ops,order_to_cash,15.0,120.0,15698.18,True
+O2C-00061,Ship Order,2026-11-08 09:19:00+00:00,logistics_carrier,order_to_cash,12.0,120.0,15698.18,True
+O2C-00061,Send Invoice,2026-11-08 09:27:00+00:00,billing_service,order_to_cash,3.0,120.0,15698.18,True
+O2C-00061,Payment Received,2026-11-08 11:15:00+00:00,payment_gateway,order_to_cash,2.5,120.0,15698.18,True
+O2C-00062,Order Received,2026-11-07 01:22:00+00:00,erp_gateway,order_to_cash,2.0,120.0,9143.35,True
+O2C-00062,Validate Customer,2026-11-07 01:26:00+00:00,crm_bot,order_to_cash,4.0,120.0,9143.35,True
+O2C-00062,Credit Check,2026-11-07 01:37:00+00:00,finance_analyst,order_to_cash,18.0,120.0,9143.35,True
+O2C-00062,Approve Order,2026-11-07 01:51:00+00:00,finance_manager,order_to_cash,24.0,120.0,9143.35,True
+O2C-00062,Pick & Pack,2026-11-07 02:29:00+00:00,warehouse_ops,order_to_cash,15.0,120.0,9143.35,True
+O2C-00062,Ship Order,2026-11-07 03:19:00+00:00,logistics_carrier,order_to_cash,12.0,120.0,9143.35,True
+O2C-00062,Send Invoice,2026-11-07 03:27:00+00:00,billing_service,order_to_cash,3.0,120.0,9143.35,True
+O2C-00062,Payment Received,2026-11-07 06:27:00+00:00,payment_gateway,order_to_cash,2.5,120.0,9143.35,True
+O2C-00063,Order Received,2026-11-13 06:34:00+00:00,erp_gateway,order_to_cash,2.0,120.0,23388.91,True
+O2C-00063,Validate Customer,2026-11-13 06:39:00+00:00,crm_bot,order_to_cash,4.0,120.0,23388.91,True
+O2C-00063,Credit Check,2026-11-13 06:55:00+00:00,finance_analyst,order_to_cash,18.0,120.0,23388.91,True
+O2C-00063,Approve Order,2026-11-13 07:08:00+00:00,finance_manager,order_to_cash,24.0,120.0,23388.91,True
+O2C-00063,Pick & Pack,2026-11-13 07:32:00+00:00,warehouse_ops,order_to_cash,15.0,120.0,23388.91,True
+O2C-00063,Ship Order,2026-11-13 07:52:00+00:00,logistics_carrier,order_to_cash,12.0,120.0,23388.91,True
+O2C-00063,Send Invoice,2026-11-13 08:07:00+00:00,billing_service,order_to_cash,3.0,120.0,23388.91,True
+O2C-00063,Payment Received,2026-11-13 10:53:00+00:00,payment_gateway,order_to_cash,2.5,120.0,23388.91,True
+O2C-00064,Order Received,2026-11-04 05:09:00+00:00,erp_gateway,order_to_cash,2.0,120.0,15695.04,True
+O2C-00064,Validate Customer,2026-11-04 05:21:00+00:00,crm_bot,order_to_cash,4.0,120.0,15695.04,True
+O2C-00064,Credit Check,2026-11-04 05:41:00+00:00,finance_analyst,order_to_cash,18.0,120.0,15695.04,True
+O2C-00064,Approve Order,2026-11-04 05:52:00+00:00,finance_manager,order_to_cash,24.0,120.0,15695.04,True
+O2C-00064,Pick & Pack,2026-11-04 06:34:00+00:00,warehouse_ops,order_to_cash,15.0,120.0,15695.04,True
+O2C-00064,Ship Order,2026-11-04 06:54:00+00:00,logistics_carrier,order_to_cash,12.0,120.0,15695.04,True
+O2C-00064,Send Invoice,2026-11-04 07:07:00+00:00,billing_service,order_to_cash,3.0,120.0,15695.04,True
+O2C-00064,Payment Received,2026-11-04 08:49:00+00:00,payment_gateway,order_to_cash,2.5,120.0,15695.04,True
+O2C-00065,Order Received,2026-11-12 00:24:00+00:00,erp_gateway,order_to_cash,2.0,120.0,27049.46,True
+O2C-00065,Validate Customer,2026-11-12 00:33:00+00:00,crm_bot,order_to_cash,4.0,120.0,27049.46,True
+O2C-00065,Credit Check,2026-11-12 02:24:00+00:00,finance_analyst,order_to_cash,18.0,120.0,27049.46,True
+O2C-00065,Approve Order,2026-11-12 05:56:00+00:00,finance_manager,order_to_cash,24.0,120.0,27049.46,True
+O2C-00065,Validate Customer,2026-11-12 06:52:00+00:00,crm_analyst,order_to_cash,14.0,120.0,27049.46,True
+O2C-00065,Approve Order,2026-11-12 07:14:00+00:00,finance_manager,order_to_cash,18.0,120.0,27049.46,True
+O2C-00065,Pick & Pack,2026-11-12 07:47:00+00:00,warehouse_ops,order_to_cash,15.0,120.0,27049.46,True
+O2C-00065,Ship Order,2026-11-12 08:47:00+00:00,logistics_carrier,order_to_cash,12.0,120.0,27049.46,True
+O2C-00065,Send Invoice,2026-11-12 09:01:00+00:00,billing_service,order_to_cash,3.0,120.0,27049.46,True
+O2C-00065,Payment Received,2026-11-12 09:44:00+00:00,payment_gateway,order_to_cash,2.5,120.0,27049.46,True
+O2C-00066,Order Received,2026-11-04 18:53:00+00:00,erp_gateway,order_to_cash,2.0,120.0,8820.67,True
+O2C-00066,Validate Customer,2026-11-04 18:56:00+00:00,crm_bot,order_to_cash,4.0,120.0,8820.67,True
+O2C-00066,Credit Check,2026-11-04 19:14:00+00:00,finance_analyst,order_to_cash,18.0,120.0,8820.67,True
+O2C-00066,Pick & Pack,2026-11-04 19:48:00+00:00,warehouse_ops,order_to_cash,15.0,120.0,8820.67,True
+O2C-00066,Ship Order,2026-11-04 20:46:00+00:00,logistics_carrier,order_to_cash,12.0,120.0,8820.67,True
+O2C-00066,Send Invoice,2026-11-04 20:59:00+00:00,billing_service,order_to_cash,3.0,120.0,8820.67,True
+O2C-00066,Payment Received,2026-11-04 22:26:00+00:00,payment_gateway,order_to_cash,2.5,120.0,8820.67,True
+O2C-00067,Order Received,2026-11-13 05:28:00+00:00,erp_gateway,order_to_cash,2.0,120.0,8642.08,True
+O2C-00067,Validate Customer,2026-11-13 05:36:00+00:00,crm_bot,order_to_cash,4.0,120.0,8642.08,True
+O2C-00067,Credit Check,2026-11-13 05:50:00+00:00,finance_analyst,order_to_cash,18.0,120.0,8642.08,True
+O2C-00067,Approve Order,2026-11-13 06:16:00+00:00,finance_manager,order_to_cash,24.0,120.0,8642.08,True
+O2C-00067,Pick & Pack,2026-11-13 06:50:00+00:00,warehouse_ops,order_to_cash,15.0,120.0,8642.08,True
+O2C-00067,Ship Order,2026-11-13 07:13:00+00:00,logistics_carrier,order_to_cash,12.0,120.0,8642.08,True
+O2C-00067,Send Invoice,2026-11-13 07:26:00+00:00,billing_service,order_to_cash,3.0,120.0,8642.08,True
+O2C-00067,Payment Received,2026-11-13 08:21:00+00:00,payment_gateway,order_to_cash,2.5,120.0,8642.08,True
+O2C-00068,Order Received,2026-11-06 01:30:00+00:00,erp_gateway,order_to_cash,2.0,120.0,2686.71,True
+O2C-00068,Validate Customer,2026-11-06 01:34:00+00:00,crm_bot,order_to_cash,4.0,120.0,2686.71,True
+O2C-00068,Credit Check,2026-11-06 03:49:00+00:00,finance_analyst,order_to_cash,18.0,120.0,2686.71,True
+O2C-00068,Approve Order,2026-11-06 05:39:00+00:00,finance_manager,order_to_cash,24.0,120.0,2686.71,True
+O2C-00068,Pick & Pack,2026-11-06 06:07:00+00:00,warehouse_ops,order_to_cash,15.0,120.0,2686.71,True
+O2C-00068,Ship Order,2026-11-06 06:55:00+00:00,logistics_carrier,order_to_cash,12.0,120.0,2686.71,True
+O2C-00068,Send Invoice,2026-11-06 07:10:00+00:00,billing_service,order_to_cash,3.0,120.0,2686.71,True
+O2C-00068,Payment Received,2026-11-06 09:40:00+00:00,payment_gateway,order_to_cash,2.5,120.0,2686.71,True
+O2C-00069,Order Received,2026-11-07 23:07:00+00:00,erp_gateway,order_to_cash,2.0,120.0,8238.89,True
+O2C-00069,Validate Customer,2026-11-07 23:10:00+00:00,crm_bot,order_to_cash,4.0,120.0,8238.89,True
+O2C-00069,Credit Check,2026-11-08 01:52:00+00:00,finance_analyst,order_to_cash,18.0,120.0,8238.89,True
+O2C-00069,Pick & Pack,2026-11-08 02:32:00+00:00,warehouse_ops,order_to_cash,15.0,120.0,8238.89,True
+O2C-00069,Ship Order,2026-11-08 03:32:00+00:00,logistics_carrier,order_to_cash,12.0,120.0,8238.89,True
+O2C-00069,Send Invoice,2026-11-08 03:45:00+00:00,billing_service,order_to_cash,3.0,120.0,8238.89,True
+O2C-00069,Payment Received,2026-11-08 05:05:00+00:00,payment_gateway,order_to_cash,2.5,120.0,8238.89,True
+O2C-00070,Order Received,2026-11-11 00:13:00+00:00,erp_gateway,order_to_cash,2.0,120.0,4554.66,True
+O2C-00070,Validate Customer,2026-11-11 00:17:00+00:00,crm_bot,order_to_cash,4.0,120.0,4554.66,True
+O2C-00070,Approve Order,2026-11-11 02:49:00+00:00,finance_manager,order_to_cash,24.0,120.0,4554.66,True
+O2C-00070,Pick & Pack,2026-11-11 03:29:00+00:00,warehouse_ops,order_to_cash,15.0,120.0,4554.66,True
+O2C-00070,Ship Order,2026-11-11 04:08:00+00:00,logistics_carrier,order_to_cash,12.0,120.0,4554.66,True
+O2C-00070,Send Invoice,2026-11-11 04:21:00+00:00,billing_service,order_to_cash,3.0,120.0,4554.66,True
+O2C-00070,Payment Received,2026-11-11 07:16:00+00:00,payment_gateway,order_to_cash,2.5,120.0,4554.66,True
+O2C-00071,Order Received,2026-11-07 21:41:00+00:00,erp_gateway,order_to_cash,2.0,120.0,8827.71,True
+O2C-00071,Validate Customer,2026-11-07 21:47:00+00:00,crm_bot,order_to_cash,4.0,120.0,8827.71,True
+O2C-00071,Credit Check,2026-11-07 22:08:00+00:00,finance_analyst,order_to_cash,18.0,120.0,8827.71,True
+O2C-00071,Approve Order,2026-11-07 22:33:00+00:00,finance_manager,order_to_cash,24.0,120.0,8827.71,True
+O2C-00071,Pick & Pack,2026-11-07 23:03:00+00:00,warehouse_ops,order_to_cash,15.0,120.0,8827.71,True
+O2C-00071,Ship Order,2026-11-07 23:51:00+00:00,logistics_carrier,order_to_cash,12.0,120.0,8827.71,True
+O2C-00071,Send Invoice,2026-11-07 23:56:00+00:00,billing_service,order_to_cash,3.0,120.0,8827.71,True
+O2C-00071,Payment Received,2026-11-08 00:36:00+00:00,payment_gateway,order_to_cash,2.5,120.0,8827.71,True
+O2C-00072,Order Received,2026-11-11 03:58:00+00:00,erp_gateway,order_to_cash,2.0,120.0,1162.58,True
+O2C-00072,Validate Customer,2026-11-11 04:10:00+00:00,crm_bot,order_to_cash,4.0,120.0,1162.58,True
+O2C-00072,Credit Check,2026-11-11 04:15:00+00:00,finance_analyst,order_to_cash,18.0,120.0,1162.58,True
+O2C-00072,Approve Order,2026-11-11 04:44:00+00:00,finance_manager,order_to_cash,24.0,120.0,1162.58,True
+O2C-00072,Pick & Pack,2026-11-11 05:25:00+00:00,warehouse_ops,order_to_cash,15.0,120.0,1162.58,True
+O2C-00072,Ship Order,2026-11-11 06:02:00+00:00,logistics_carrier,order_to_cash,12.0,120.0,1162.58,True
+O2C-00072,Send Invoice,2026-11-11 06:15:00+00:00,billing_service,order_to_cash,3.0,120.0,1162.58,True
+O2C-00072,Payment Received,2026-11-11 06:55:00+00:00,payment_gateway,order_to_cash,2.5,120.0,1162.58,True
+O2C-00073,Order Received,2026-11-05 07:42:00+00:00,erp_gateway,order_to_cash,2.0,120.0,25687.81,True
+O2C-00073,Validate Customer,2026-11-05 07:53:00+00:00,crm_bot,order_to_cash,4.0,120.0,25687.81,True
+O2C-00073,Credit Check,2026-11-05 08:11:00+00:00,finance_analyst,order_to_cash,18.0,120.0,25687.81,True
+O2C-00073,Approve Order,2026-11-05 08:39:00+00:00,finance_manager,order_to_cash,24.0,120.0,25687.81,True
+O2C-00073,Pick & Pack,2026-11-05 09:20:00+00:00,warehouse_ops,order_to_cash,15.0,120.0,25687.81,True
+O2C-00073,Ship Order,2026-11-05 10:11:00+00:00,logistics_carrier,order_to_cash,12.0,120.0,25687.81,True
+O2C-00073,Send Invoice,2026-11-05 10:16:00+00:00,billing_service,order_to_cash,3.0,120.0,25687.81,True
+O2C-00073,Payment Received,2026-11-05 12:46:00+00:00,payment_gateway,order_to_cash,2.5,120.0,25687.81,True
+O2C-00074,Order Received,2026-11-09 06:03:00+00:00,erp_gateway,order_to_cash,2.0,120.0,3331.73,True
+O2C-00074,Validate Customer,2026-11-09 06:10:00+00:00,crm_bot,order_to_cash,4.0,120.0,3331.73,True
+O2C-00074,Credit Check,2026-11-09 09:51:00+00:00,finance_analyst,order_to_cash,18.0,120.0,3331.73,True
+O2C-00074,Approve Order,2026-11-09 12:54:00+00:00,finance_manager,order_to_cash,24.0,120.0,3331.73,True
+O2C-00074,Validate Customer,2026-11-09 13:44:00+00:00,crm_analyst,order_to_cash,14.0,120.0,3331.73,True
+O2C-00074,Approve Order,2026-11-09 14:30:00+00:00,finance_manager,order_to_cash,18.0,120.0,3331.73,True
+O2C-00074,Pick & Pack,2026-11-09 15:09:00+00:00,warehouse_ops,order_to_cash,15.0,120.0,3331.73,True
+O2C-00074,Ship Order,2026-11-09 16:04:00+00:00,logistics_carrier,order_to_cash,12.0,120.0,3331.73,True
+O2C-00074,Send Invoice,2026-11-09 16:08:00+00:00,billing_service,order_to_cash,3.0,120.0,3331.73,True
+O2C-00074,Payment Received,2026-11-09 18:34:00+00:00,payment_gateway,order_to_cash,2.5,120.0,3331.73,True
+O2C-00075,Order Received,2026-11-03 08:09:00+00:00,erp_gateway,order_to_cash,2.0,120.0,27178.59,True
+O2C-00075,Validate Customer,2026-11-03 08:19:00+00:00,crm_bot,order_to_cash,4.0,120.0,27178.59,True
+O2C-00075,Credit Check,2026-11-03 09:54:00+00:00,finance_analyst,order_to_cash,18.0,120.0,27178.59,True
+O2C-00075,Approve Order,2026-11-03 14:32:00+00:00,finance_manager,order_to_cash,24.0,120.0,27178.59,True
+O2C-00075,Pick & Pack,2026-11-03 15:14:00+00:00,warehouse_ops,order_to_cash,15.0,120.0,27178.59,True
+O2C-00075,Ship Order,2026-11-03 16:08:00+00:00,logistics_carrier,order_to_cash,12.0,120.0,27178.59,True
+O2C-00075,Send Invoice,2026-11-03 16:19:00+00:00,billing_service,order_to_cash,3.0,120.0,27178.59,True
+O2C-00075,Payment Received,2026-11-03 18:34:00+00:00,payment_gateway,order_to_cash,2.5,120.0,27178.59,True
+O2C-00076,Order Received,2026-11-02 13:40:00+00:00,erp_gateway,order_to_cash,2.0,120.0,21290.01,True
+O2C-00076,Validate Customer,2026-11-02 13:42:00+00:00,crm_bot,order_to_cash,4.0,120.0,21290.01,True
+O2C-00076,Credit Check,2026-11-02 13:53:00+00:00,finance_analyst,order_to_cash,18.0,120.0,21290.01,True
+O2C-00076,Approve Order,2026-11-02 14:09:00+00:00,finance_manager,order_to_cash,24.0,120.0,21290.01,True
+O2C-00076,Pick & Pack,2026-11-02 14:41:00+00:00,warehouse_ops,order_to_cash,15.0,120.0,21290.01,True
+O2C-00076,Ship Order,2026-11-02 15:09:00+00:00,logistics_carrier,order_to_cash,12.0,120.0,21290.01,True
+O2C-00076,Send Invoice,2026-11-02 15:17:00+00:00,billing_service,order_to_cash,3.0,120.0,21290.01,True
+O2C-00076,Payment Received,2026-11-02 17:39:00+00:00,payment_gateway,order_to_cash,2.5,120.0,21290.01,True
+O2C-00077,Order Received,2026-11-12 08:45:00+00:00,erp_gateway,order_to_cash,2.0,120.0,17224.41,True
+O2C-00077,Validate Customer,2026-11-12 08:49:00+00:00,crm_bot,order_to_cash,4.0,120.0,17224.41,True
+O2C-00077,Approve Order,2026-11-12 08:57:00+00:00,finance_manager,order_to_cash,24.0,120.0,17224.41,True
+O2C-00077,Pick & Pack,2026-11-12 09:29:00+00:00,warehouse_ops,order_to_cash,15.0,120.0,17224.41,True
+O2C-00077,Ship Order,2026-11-12 10:15:00+00:00,logistics_carrier,order_to_cash,12.0,120.0,17224.41,True
+O2C-00077,Send Invoice,2026-11-12 10:20:00+00:00,billing_service,order_to_cash,3.0,120.0,17224.41,True
+O2C-00077,Payment Received,2026-11-12 11:47:00+00:00,payment_gateway,order_to_cash,2.5,120.0,17224.41,True
+O2C-00078,Order Received,2026-11-03 22:01:00+00:00,erp_gateway,order_to_cash,2.0,120.0,23375.54,True
+O2C-00078,Validate Customer,2026-11-03 22:07:00+00:00,crm_bot,order_to_cash,4.0,120.0,23375.54,True
+O2C-00078,Credit Check,2026-11-04 00:51:00+00:00,finance_analyst,order_to_cash,18.0,120.0,23375.54,True
+O2C-00078,Approve Order,2026-11-04 04:27:00+00:00,finance_manager,order_to_cash,24.0,120.0,23375.54,True
+O2C-00078,Pick & Pack,2026-11-04 05:08:00+00:00,warehouse_ops,order_to_cash,15.0,120.0,23375.54,True
+O2C-00078,Ship Order,2026-11-04 05:58:00+00:00,logistics_carrier,order_to_cash,12.0,120.0,23375.54,True
+O2C-00078,Send Invoice,2026-11-04 06:09:00+00:00,billing_service,order_to_cash,3.0,120.0,23375.54,True
+O2C-00078,Payment Received,2026-11-04 07:41:00+00:00,payment_gateway,order_to_cash,2.5,120.0,23375.54,True
+O2C-00079,Order Received,2026-11-11 17:32:00+00:00,erp_gateway,order_to_cash,2.0,120.0,25847.47,True
+O2C-00079,Validate Customer,2026-11-11 17:36:00+00:00,crm_bot,order_to_cash,4.0,120.0,25847.47,True
+O2C-00079,Credit Check,2026-11-11 17:43:00+00:00,finance_analyst,order_to_cash,18.0,120.0,25847.47,True
+O2C-00079,Approve Order,2026-11-11 17:59:00+00:00,finance_manager,order_to_cash,24.0,120.0,25847.47,True
+O2C-00079,Pick & Pack,2026-11-11 18:38:00+00:00,warehouse_ops,order_to_cash,15.0,120.0,25847.47,True
+O2C-00079,Ship Order,2026-11-11 19:24:00+00:00,logistics_carrier,order_to_cash,12.0,120.0,25847.47,True
+O2C-00079,Send Invoice,2026-11-11 19:33:00+00:00,billing_service,order_to_cash,3.0,120.0,25847.47,True
+O2C-00079,Payment Received,2026-11-11 22:12:00+00:00,payment_gateway,order_to_cash,2.5,120.0,25847.47,True
+O2C-00080,Order Received,2026-11-07 09:59:00+00:00,erp_gateway,order_to_cash,2.0,120.0,8675.21,True
+O2C-00080,Validate Customer,2026-11-07 10:10:00+00:00,crm_bot,order_to_cash,4.0,120.0,8675.21,True
+O2C-00080,Credit Check,2026-11-07 13:50:00+00:00,finance_analyst,order_to_cash,18.0,120.0,8675.21,True
+O2C-00080,Approve Order,2026-11-07 19:21:00+00:00,finance_manager,order_to_cash,24.0,120.0,8675.21,True
+O2C-00080,Pick & Pack,2026-11-07 19:40:00+00:00,warehouse_ops,order_to_cash,15.0,120.0,8675.21,True
+O2C-00080,Ship Order,2026-11-07 20:28:00+00:00,logistics_carrier,order_to_cash,12.0,120.0,8675.21,True
+O2C-00080,Send Invoice,2026-11-07 20:40:00+00:00,billing_service,order_to_cash,3.0,120.0,8675.21,True
+O2C-00080,Payment Received,2026-11-07 23:13:00+00:00,payment_gateway,order_to_cash,2.5,120.0,8675.21,True
+O2C-00081,Order Received,2026-11-09 04:32:00+00:00,erp_gateway,order_to_cash,2.0,120.0,10842.14,True
+O2C-00081,Validate Customer,2026-11-09 04:37:00+00:00,crm_bot,order_to_cash,4.0,120.0,10842.14,True
+O2C-00081,Credit Check,2026-11-09 04:49:00+00:00,finance_analyst,order_to_cash,18.0,120.0,10842.14,True
+O2C-00081,Approve Order,2026-11-09 05:15:00+00:00,finance_manager,order_to_cash,24.0,120.0,10842.14,True
+O2C-00081,Pick & Pack,2026-11-09 05:42:00+00:00,warehouse_ops,order_to_cash,15.0,120.0,10842.14,True
+O2C-00081,Ship Order,2026-11-09 06:16:00+00:00,logistics_carrier,order_to_cash,12.0,120.0,10842.14,True
+O2C-00081,Send Invoice,2026-11-09 06:26:00+00:00,billing_service,order_to_cash,3.0,120.0,10842.14,True
+O2C-00081,Payment Received,2026-11-09 07:07:00+00:00,payment_gateway,order_to_cash,2.5,120.0,10842.14,True
+O2C-00082,Order Received,2026-11-08 13:50:00+00:00,erp_gateway,order_to_cash,2.0,120.0,22804.32,True
+O2C-00082,Validate Customer,2026-11-08 14:02:00+00:00,crm_bot,order_to_cash,4.0,120.0,22804.32,True
+O2C-00082,Credit Check,2026-11-08 14:11:00+00:00,finance_analyst,order_to_cash,18.0,120.0,22804.32,True
+O2C-00082,Approve Order,2026-11-08 14:34:00+00:00,finance_manager,order_to_cash,24.0,120.0,22804.32,True
+O2C-00082,Pick & Pack,2026-11-08 15:19:00+00:00,warehouse_ops,order_to_cash,15.0,120.0,22804.32,True
+O2C-00082,Ship Order,2026-11-08 15:41:00+00:00,logistics_carrier,order_to_cash,12.0,120.0,22804.32,True
+O2C-00082,Send Invoice,2026-11-08 15:47:00+00:00,billing_service,order_to_cash,3.0,120.0,22804.32,True
+O2C-00082,Payment Received,2026-11-08 18:25:00+00:00,payment_gateway,order_to_cash,2.5,120.0,22804.32,True
+O2C-00083,Order Received,2026-11-14 18:20:00+00:00,erp_gateway,order_to_cash,2.0,120.0,23730.84,True
+O2C-00083,Validate Customer,2026-11-14 18:30:00+00:00,crm_bot,order_to_cash,4.0,120.0,23730.84,True
+O2C-00083,Credit Check,2026-11-14 20:08:00+00:00,finance_analyst,order_to_cash,18.0,120.0,23730.84,True
+O2C-00083,Approve Order,2026-11-15 01:02:00+00:00,finance_manager,order_to_cash,24.0,120.0,23730.84,True
+O2C-00083,Pick & Pack,2026-11-15 01:21:00+00:00,warehouse_ops,order_to_cash,15.0,120.0,23730.84,True
+O2C-00083,Ship Order,2026-11-15 02:07:00+00:00,logistics_carrier,order_to_cash,12.0,120.0,23730.84,True
+O2C-00083,Send Invoice,2026-11-15 02:21:00+00:00,billing_service,order_to_cash,3.0,120.0,23730.84,True
+O2C-00083,Payment Received,2026-11-15 03:30:00+00:00,payment_gateway,order_to_cash,2.5,120.0,23730.84,True
+O2C-00084,Order Received,2026-11-03 00:55:00+00:00,erp_gateway,order_to_cash,2.0,120.0,9777.36,True
+O2C-00084,Validate Customer,2026-11-03 01:07:00+00:00,crm_bot,order_to_cash,4.0,120.0,9777.36,True
+O2C-00084,Credit Check,2026-11-03 01:14:00+00:00,finance_analyst,order_to_cash,18.0,120.0,9777.36,True
+O2C-00084,Approve Order,2026-11-03 01:32:00+00:00,finance_manager,order_to_cash,24.0,120.0,9777.36,True
+O2C-00084,Pick & Pack,2026-11-03 02:14:00+00:00,warehouse_ops,order_to_cash,15.0,120.0,9777.36,True
+O2C-00084,Ship Order,2026-11-03 03:08:00+00:00,logistics_carrier,order_to_cash,12.0,120.0,9777.36,True
+O2C-00084,Send Invoice,2026-11-03 03:18:00+00:00,billing_service,order_to_cash,3.0,120.0,9777.36,True
+O2C-00084,Payment Received,2026-11-03 05:09:00+00:00,payment_gateway,order_to_cash,2.5,120.0,9777.36,True
+O2C-00085,Order Received,2026-11-12 10:32:00+00:00,erp_gateway,order_to_cash,2.0,120.0,2334.99,True
+O2C-00085,Validate Customer,2026-11-12 10:37:00+00:00,crm_bot,order_to_cash,4.0,120.0,2334.99,True
+O2C-00085,Credit Check,2026-11-12 14:03:00+00:00,finance_analyst,order_to_cash,18.0,120.0,2334.99,True
+O2C-00085,Approve Order,2026-11-12 16:18:00+00:00,finance_manager,order_to_cash,24.0,120.0,2334.99,True
+O2C-00085,Pick & Pack,2026-11-12 16:57:00+00:00,warehouse_ops,order_to_cash,15.0,120.0,2334.99,True
+O2C-00085,Ship Order,2026-11-12 17:57:00+00:00,logistics_carrier,order_to_cash,12.0,120.0,2334.99,True
+O2C-00085,Send Invoice,2026-11-12 18:12:00+00:00,billing_service,order_to_cash,3.0,120.0,2334.99,True
+O2C-00085,Payment Received,2026-11-12 19:07:00+00:00,payment_gateway,order_to_cash,2.5,120.0,2334.99,True
+O2C-00086,Order Received,2026-11-11 10:21:00+00:00,erp_gateway,order_to_cash,2.0,120.0,1247.5,True
+O2C-00086,Validate Customer,2026-11-11 10:23:00+00:00,crm_bot,order_to_cash,4.0,120.0,1247.5,True
+O2C-00086,Approve Order,2026-11-11 13:48:00+00:00,finance_manager,order_to_cash,24.0,120.0,1247.5,True
+O2C-00086,Pick & Pack,2026-11-11 14:16:00+00:00,warehouse_ops,order_to_cash,15.0,120.0,1247.5,True
+O2C-00086,Ship Order,2026-11-11 14:45:00+00:00,logistics_carrier,order_to_cash,12.0,120.0,1247.5,True
+O2C-00086,Send Invoice,2026-11-11 14:52:00+00:00,billing_service,order_to_cash,3.0,120.0,1247.5,True
+O2C-00086,Payment Received,2026-11-11 17:37:00+00:00,payment_gateway,order_to_cash,2.5,120.0,1247.5,True
+O2C-00087,Order Received,2026-11-10 17:03:00+00:00,erp_gateway,order_to_cash,2.0,120.0,5133.05,True
+O2C-00087,Validate Customer,2026-11-10 17:14:00+00:00,crm_bot,order_to_cash,4.0,120.0,5133.05,True
+O2C-00087,Credit Check,2026-11-10 17:31:00+00:00,finance_analyst,order_to_cash,18.0,120.0,5133.05,True
+O2C-00087,Approve Order,2026-11-10 17:58:00+00:00,finance_manager,order_to_cash,24.0,120.0,5133.05,True
+O2C-00087,Pick & Pack,2026-11-10 18:34:00+00:00,warehouse_ops,order_to_cash,15.0,120.0,5133.05,True
+O2C-00087,Ship Order,2026-11-10 19:09:00+00:00,logistics_carrier,order_to_cash,12.0,120.0,5133.05,True
+O2C-00087,Send Invoice,2026-11-10 19:20:00+00:00,billing_service,order_to_cash,3.0,120.0,5133.05,True
+O2C-00087,Payment Received,2026-11-10 22:19:00+00:00,payment_gateway,order_to_cash,2.5,120.0,5133.05,True
+O2C-00088,Order Received,2026-11-04 14:10:00+00:00,erp_gateway,order_to_cash,2.0,120.0,13111.17,True
+O2C-00088,Validate Customer,2026-11-04 14:19:00+00:00,crm_bot,order_to_cash,4.0,120.0,13111.17,True
+O2C-00088,Credit Check,2026-11-04 14:33:00+00:00,finance_analyst,order_to_cash,18.0,120.0,13111.17,True
+O2C-00088,Approve Order,2026-11-04 15:02:00+00:00,finance_manager,order_to_cash,24.0,120.0,13111.17,True
+O2C-00088,Pick & Pack,2026-11-04 15:34:00+00:00,warehouse_ops,order_to_cash,15.0,120.0,13111.17,True
+O2C-00088,Ship Order,2026-11-04 16:04:00+00:00,logistics_carrier,order_to_cash,12.0,120.0,13111.17,True
+O2C-00088,Send Invoice,2026-11-04 16:09:00+00:00,billing_service,order_to_cash,3.0,120.0,13111.17,True
+O2C-00088,Payment Received,2026-11-04 18:32:00+00:00,payment_gateway,order_to_cash,2.5,120.0,13111.17,True
+O2C-00089,Order Received,2026-11-09 04:46:00+00:00,erp_gateway,order_to_cash,2.0,120.0,26953.9,True
+O2C-00089,Validate Customer,2026-11-09 04:55:00+00:00,crm_bot,order_to_cash,4.0,120.0,26953.9,True
+O2C-00089,Credit Check,2026-11-09 07:20:00+00:00,finance_analyst,order_to_cash,18.0,120.0,26953.9,True
+O2C-00089,Approve Order,2026-11-09 10:48:00+00:00,finance_manager,order_to_cash,24.0,120.0,26953.9,True
+O2C-00089,Pick & Pack,2026-11-09 11:30:00+00:00,warehouse_ops,order_to_cash,15.0,120.0,26953.9,True
+O2C-00089,Ship Order,2026-11-09 12:20:00+00:00,logistics_carrier,order_to_cash,12.0,120.0,26953.9,True
+O2C-00089,Send Invoice,2026-11-09 12:25:00+00:00,billing_service,order_to_cash,3.0,120.0,26953.9,True
+O2C-00089,Payment Received,2026-11-09 13:55:00+00:00,payment_gateway,order_to_cash,2.5,120.0,26953.9,True
+O2C-00090,Order Received,2026-11-10 00:19:00+00:00,erp_gateway,order_to_cash,2.0,120.0,27798.67,True
+O2C-00090,Validate Customer,2026-11-10 00:21:00+00:00,crm_bot,order_to_cash,4.0,120.0,27798.67,True
+O2C-00090,Credit Check,2026-11-10 00:38:00+00:00,finance_analyst,order_to_cash,18.0,120.0,27798.67,True
+O2C-00090,Approve Order,2026-11-10 00:54:00+00:00,finance_manager,order_to_cash,24.0,120.0,27798.67,True
+O2C-00090,Pick & Pack,2026-11-10 01:09:00+00:00,warehouse_ops,order_to_cash,15.0,120.0,27798.67,True
+O2C-00090,Ship Order,2026-11-10 02:05:00+00:00,logistics_carrier,order_to_cash,12.0,120.0,27798.67,True
+O2C-00090,Send Invoice,2026-11-10 02:19:00+00:00,billing_service,order_to_cash,3.0,120.0,27798.67,True
+O2C-00090,Payment Received,2026-11-10 03:01:00+00:00,payment_gateway,order_to_cash,2.5,120.0,27798.67,True
+O2C-00091,Order Received,2026-11-15 03:12:00+00:00,erp_gateway,order_to_cash,2.0,120.0,25325.86,True
+O2C-00091,Validate Customer,2026-11-15 03:23:00+00:00,crm_bot,order_to_cash,4.0,120.0,25325.86,True
+O2C-00091,Credit Check,2026-11-15 03:39:00+00:00,finance_analyst,order_to_cash,18.0,120.0,25325.86,True
+O2C-00091,Approve Order,2026-11-15 03:54:00+00:00,finance_manager,order_to_cash,24.0,120.0,25325.86,True
+O2C-00091,Pick & Pack,2026-11-15 04:29:00+00:00,warehouse_ops,order_to_cash,15.0,120.0,25325.86,True
+O2C-00091,Ship Order,2026-11-15 05:01:00+00:00,logistics_carrier,order_to_cash,12.0,120.0,25325.86,True
+O2C-00091,Send Invoice,2026-11-15 05:14:00+00:00,billing_service,order_to_cash,3.0,120.0,25325.86,True
+O2C-00091,Payment Received,2026-11-15 06:48:00+00:00,payment_gateway,order_to_cash,2.5,120.0,25325.86,True
+O2C-00092,Order Received,2026-11-04 10:44:00+00:00,erp_gateway,order_to_cash,2.0,120.0,18256.68,True
+O2C-00092,Validate Customer,2026-11-04 10:53:00+00:00,crm_bot,order_to_cash,4.0,120.0,18256.68,True
+O2C-00092,Credit Check,2026-11-04 10:59:00+00:00,finance_analyst,order_to_cash,18.0,120.0,18256.68,True
+O2C-00092,Approve Order,2026-11-04 11:25:00+00:00,finance_manager,order_to_cash,24.0,120.0,18256.68,True
+O2C-00092,Pick & Pack,2026-11-04 11:51:00+00:00,warehouse_ops,order_to_cash,15.0,120.0,18256.68,True
+O2C-00092,Ship Order,2026-11-04 12:19:00+00:00,logistics_carrier,order_to_cash,12.0,120.0,18256.68,True
+O2C-00092,Send Invoice,2026-11-04 12:24:00+00:00,billing_service,order_to_cash,3.0,120.0,18256.68,True
+O2C-00092,Payment Received,2026-11-04 14:09:00+00:00,payment_gateway,order_to_cash,2.5,120.0,18256.68,True
+O2C-00093,Order Received,2026-11-08 18:30:00+00:00,erp_gateway,order_to_cash,2.0,120.0,4091.0,True
+O2C-00093,Validate Customer,2026-11-08 18:37:00+00:00,crm_bot,order_to_cash,4.0,120.0,4091.0,True
+O2C-00093,Credit Check,2026-11-08 21:21:00+00:00,finance_analyst,order_to_cash,18.0,120.0,4091.0,True
+O2C-00093,Approve Order,2026-11-09 02:43:00+00:00,finance_manager,order_to_cash,24.0,120.0,4091.0,True
+O2C-00093,Pick & Pack,2026-11-09 03:03:00+00:00,warehouse_ops,order_to_cash,15.0,120.0,4091.0,True
+O2C-00093,Ship Order,2026-11-09 03:39:00+00:00,logistics_carrier,order_to_cash,12.0,120.0,4091.0,True
+O2C-00093,Send Invoice,2026-11-09 03:50:00+00:00,billing_service,order_to_cash,3.0,120.0,4091.0,True
+O2C-00093,Payment Received,2026-11-09 05:35:00+00:00,payment_gateway,order_to_cash,2.5,120.0,4091.0,True
+O2C-00094,Order Received,2026-11-09 01:01:00+00:00,erp_gateway,order_to_cash,2.0,120.0,2524.5,True
+O2C-00094,Validate Customer,2026-11-09 01:13:00+00:00,crm_bot,order_to_cash,4.0,120.0,2524.5,True
+O2C-00094,Credit Check,2026-11-09 01:30:00+00:00,finance_analyst,order_to_cash,18.0,120.0,2524.5,True
+O2C-00094,Approve Order,2026-11-09 01:55:00+00:00,finance_manager,order_to_cash,24.0,120.0,2524.5,True
+O2C-00094,Pick & Pack,2026-11-09 02:21:00+00:00,warehouse_ops,order_to_cash,15.0,120.0,2524.5,True
+O2C-00094,Ship Order,2026-11-09 02:46:00+00:00,logistics_carrier,order_to_cash,12.0,120.0,2524.5,True
+O2C-00094,Send Invoice,2026-11-09 02:56:00+00:00,billing_service,order_to_cash,3.0,120.0,2524.5,True
+O2C-00094,Payment Received,2026-11-09 03:29:00+00:00,payment_gateway,order_to_cash,2.5,120.0,2524.5,True
+O2C-00095,Order Received,2026-11-07 08:28:00+00:00,erp_gateway,order_to_cash,2.0,120.0,18986.42,True
+O2C-00095,Validate Customer,2026-11-07 08:39:00+00:00,crm_bot,order_to_cash,4.0,120.0,18986.42,True
+O2C-00095,Credit Check,2026-11-07 08:56:00+00:00,finance_analyst,order_to_cash,18.0,120.0,18986.42,True
+O2C-00095,Approve Order,2026-11-07 09:24:00+00:00,finance_manager,order_to_cash,24.0,120.0,18986.42,True
+O2C-00095,Pick & Pack,2026-11-07 10:09:00+00:00,warehouse_ops,order_to_cash,15.0,120.0,18986.42,True
+O2C-00095,Ship Order,2026-11-07 10:52:00+00:00,logistics_carrier,order_to_cash,12.0,120.0,18986.42,True
+O2C-00095,Send Invoice,2026-11-07 10:57:00+00:00,billing_service,order_to_cash,3.0,120.0,18986.42,True
+O2C-00095,Payment Received,2026-11-07 12:26:00+00:00,payment_gateway,order_to_cash,2.5,120.0,18986.42,True
+O2C-00096,Order Received,2026-11-12 01:34:00+00:00,erp_gateway,order_to_cash,2.0,120.0,15916.77,True
+O2C-00096,Validate Customer,2026-11-12 01:39:00+00:00,crm_bot,order_to_cash,4.0,120.0,15916.77,True
+O2C-00096,Credit Check,2026-11-12 01:58:00+00:00,finance_analyst,order_to_cash,18.0,120.0,15916.77,True
+O2C-00096,Pick & Pack,2026-11-12 02:42:00+00:00,warehouse_ops,order_to_cash,15.0,120.0,15916.77,True
+O2C-00096,Ship Order,2026-11-12 03:21:00+00:00,logistics_carrier,order_to_cash,12.0,120.0,15916.77,True
+O2C-00096,Send Invoice,2026-11-12 03:35:00+00:00,billing_service,order_to_cash,3.0,120.0,15916.77,True
+O2C-00096,Payment Received,2026-11-12 05:49:00+00:00,payment_gateway,order_to_cash,2.5,120.0,15916.77,True
+O2C-00097,Order Received,2026-11-03 23:47:00+00:00,erp_gateway,order_to_cash,2.0,120.0,8835.24,True
+O2C-00097,Validate Customer,2026-11-03 23:50:00+00:00,crm_bot,order_to_cash,4.0,120.0,8835.24,True
+O2C-00097,Approve Order,2026-11-04 00:15:00+00:00,finance_manager,order_to_cash,24.0,120.0,8835.24,True
+O2C-00097,Pick & Pack,2026-11-04 00:34:00+00:00,warehouse_ops,order_to_cash,15.0,120.0,8835.24,True
+O2C-00097,Ship Order,2026-11-04 01:18:00+00:00,logistics_carrier,order_to_cash,12.0,120.0,8835.24,True
+O2C-00097,Send Invoice,2026-11-04 01:29:00+00:00,billing_service,order_to_cash,3.0,120.0,8835.24,True
+O2C-00097,Payment Received,2026-11-04 03:33:00+00:00,payment_gateway,order_to_cash,2.5,120.0,8835.24,True
+O2C-00098,Order Received,2026-11-13 15:05:00+00:00,erp_gateway,order_to_cash,2.0,120.0,4707.11,True
+O2C-00098,Validate Customer,2026-11-13 15:17:00+00:00,crm_bot,order_to_cash,4.0,120.0,4707.11,True
+O2C-00098,Credit Check,2026-11-13 15:25:00+00:00,finance_analyst,order_to_cash,18.0,120.0,4707.11,True
+O2C-00098,Approve Order,2026-11-13 15:48:00+00:00,finance_manager,order_to_cash,24.0,120.0,4707.11,True
+O2C-00098,Pick & Pack,2026-11-13 16:22:00+00:00,warehouse_ops,order_to_cash,15.0,120.0,4707.11,True
+O2C-00098,Ship Order,2026-11-13 17:08:00+00:00,logistics_carrier,order_to_cash,12.0,120.0,4707.11,True
+O2C-00098,Send Invoice,2026-11-13 17:16:00+00:00,billing_service,order_to_cash,3.0,120.0,4707.11,True
+O2C-00098,Payment Received,2026-11-13 17:54:00+00:00,payment_gateway,order_to_cash,2.5,120.0,4707.11,True
+O2C-00099,Order Received,2026-11-09 18:24:00+00:00,erp_gateway,order_to_cash,2.0,120.0,6954.9,True
+O2C-00099,Validate Customer,2026-11-09 18:27:00+00:00,crm_bot,order_to_cash,4.0,120.0,6954.9,True
+O2C-00099,Credit Check,2026-11-09 18:43:00+00:00,finance_analyst,order_to_cash,18.0,120.0,6954.9,True
+O2C-00099,Approve Order,2026-11-09 19:08:00+00:00,finance_manager,order_to_cash,24.0,120.0,6954.9,True
+O2C-00099,Pick & Pack,2026-11-09 19:51:00+00:00,warehouse_ops,order_to_cash,15.0,120.0,6954.9,True
+O2C-00099,Ship Order,2026-11-09 20:33:00+00:00,logistics_carrier,order_to_cash,12.0,120.0,6954.9,True
+O2C-00099,Send Invoice,2026-11-09 20:37:00+00:00,billing_service,order_to_cash,3.0,120.0,6954.9,True
+O2C-00099,Payment Received,2026-11-09 22:48:00+00:00,payment_gateway,order_to_cash,2.5,120.0,6954.9,True
+O2C-00100,Order Received,2026-11-07 14:44:00+00:00,erp_gateway,order_to_cash,2.0,120.0,23813.31,True
+O2C-00100,Validate Customer,2026-11-07 14:47:00+00:00,crm_bot,order_to_cash,4.0,120.0,23813.31,True
+O2C-00100,Credit Check,2026-11-07 19:06:00+00:00,finance_analyst,order_to_cash,18.0,120.0,23813.31,True
+O2C-00100,Approve Order,2026-11-07 23:39:00+00:00,finance_manager,order_to_cash,24.0,120.0,23813.31,True
+O2C-00100,Pick & Pack,2026-11-08 00:13:00+00:00,warehouse_ops,order_to_cash,15.0,120.0,23813.31,True
+O2C-00100,Ship Order,2026-11-08 00:34:00+00:00,logistics_carrier,order_to_cash,12.0,120.0,23813.31,True
+O2C-00100,Send Invoice,2026-11-08 00:38:00+00:00,billing_service,order_to_cash,3.0,120.0,23813.31,True
+O2C-00100,Payment Received,2026-11-08 02:33:00+00:00,payment_gateway,order_to_cash,2.5,120.0,23813.31,True
+O2C-00101,Order Received,2026-11-06 21:06:00+00:00,erp_gateway,order_to_cash,2.0,120.0,6103.41,True
+O2C-00101,Validate Customer,2026-11-06 21:11:00+00:00,crm_bot,order_to_cash,4.0,120.0,6103.41,True
+O2C-00101,Credit Check,2026-11-06 21:22:00+00:00,finance_analyst,order_to_cash,18.0,120.0,6103.41,True
+O2C-00101,Approve Order,2026-11-06 21:37:00+00:00,finance_manager,order_to_cash,24.0,120.0,6103.41,True
+O2C-00101,Pick & Pack,2026-11-06 22:02:00+00:00,warehouse_ops,order_to_cash,15.0,120.0,6103.41,True
+O2C-00101,Ship Order,2026-11-06 22:31:00+00:00,logistics_carrier,order_to_cash,12.0,120.0,6103.41,True
+O2C-00101,Send Invoice,2026-11-06 22:44:00+00:00,billing_service,order_to_cash,3.0,120.0,6103.41,True
+O2C-00101,Payment Received,2026-11-06 23:14:00+00:00,payment_gateway,order_to_cash,2.5,120.0,6103.41,True
+O2C-00102,Order Received,2026-11-07 15:28:00+00:00,erp_gateway,order_to_cash,2.0,120.0,4031.28,True
+O2C-00102,Validate Customer,2026-11-07 15:32:00+00:00,crm_bot,order_to_cash,4.0,120.0,4031.28,True
+O2C-00102,Credit Check,2026-11-07 17:13:00+00:00,finance_analyst,order_to_cash,18.0,120.0,4031.28,True
+O2C-00102,Approve Order,2026-11-07 19:36:00+00:00,finance_manager,order_to_cash,24.0,120.0,4031.28,True
+O2C-00102,Validate Customer,2026-11-07 20:01:00+00:00,crm_analyst,order_to_cash,14.0,120.0,4031.28,True
+O2C-00102,Approve Order,2026-11-07 20:32:00+00:00,finance_manager,order_to_cash,18.0,120.0,4031.28,True
+O2C-00102,Pick & Pack,2026-11-07 21:12:00+00:00,warehouse_ops,order_to_cash,15.0,120.0,4031.28,True
+O2C-00102,Ship Order,2026-11-07 21:47:00+00:00,logistics_carrier,order_to_cash,12.0,120.0,4031.28,True
+O2C-00102,Send Invoice,2026-11-07 22:00:00+00:00,billing_service,order_to_cash,3.0,120.0,4031.28,True
+O2C-00102,Payment Received,2026-11-07 23:52:00+00:00,payment_gateway,order_to_cash,2.5,120.0,4031.28,True
+O2C-00103,Order Received,2026-11-01 16:42:00+00:00,erp_gateway,order_to_cash,2.0,120.0,20884.33,True
+O2C-00103,Validate Customer,2026-11-01 16:45:00+00:00,crm_bot,order_to_cash,4.0,120.0,20884.33,True
+O2C-00103,Credit Check,2026-11-01 20:21:00+00:00,finance_analyst,order_to_cash,18.0,120.0,20884.33,True
+O2C-00103,Pick & Pack,2026-11-01 20:50:00+00:00,warehouse_ops,order_to_cash,15.0,120.0,20884.33,True
+O2C-00103,Ship Order,2026-11-01 21:33:00+00:00,logistics_carrier,order_to_cash,12.0,120.0,20884.33,True
+O2C-00103,Send Invoice,2026-11-01 21:45:00+00:00,billing_service,order_to_cash,3.0,120.0,20884.33,True
+O2C-00103,Payment Received,2026-11-01 22:42:00+00:00,payment_gateway,order_to_cash,2.5,120.0,20884.33,True
+O2C-00104,Order Received,2026-11-11 14:56:00+00:00,erp_gateway,order_to_cash,2.0,120.0,1644.71,True
+O2C-00104,Validate Customer,2026-11-11 15:02:00+00:00,crm_bot,order_to_cash,4.0,120.0,1644.71,True
+O2C-00104,Credit Check,2026-11-11 15:21:00+00:00,finance_analyst,order_to_cash,18.0,120.0,1644.71,True
+O2C-00104,Approve Order,2026-11-11 15:49:00+00:00,finance_manager,order_to_cash,24.0,120.0,1644.71,True
+O2C-00104,Pick & Pack,2026-11-11 16:34:00+00:00,warehouse_ops,order_to_cash,15.0,120.0,1644.71,True
+O2C-00104,Ship Order,2026-11-11 16:55:00+00:00,logistics_carrier,order_to_cash,12.0,120.0,1644.71,True
+O2C-00104,Send Invoice,2026-11-11 16:59:00+00:00,billing_service,order_to_cash,3.0,120.0,1644.71,True
+O2C-00104,Payment Received,2026-11-11 19:31:00+00:00,payment_gateway,order_to_cash,2.5,120.0,1644.71,True
+O2C-00105,Order Received,2026-11-10 11:24:00+00:00,erp_gateway,order_to_cash,2.0,120.0,20076.66,True
+O2C-00105,Validate Customer,2026-11-10 11:27:00+00:00,crm_bot,order_to_cash,4.0,120.0,20076.66,True
+O2C-00105,Credit Check,2026-11-10 14:24:00+00:00,finance_analyst,order_to_cash,18.0,120.0,20076.66,True
+O2C-00105,Approve Order,2026-11-10 18:49:00+00:00,finance_manager,order_to_cash,24.0,120.0,20076.66,True
+O2C-00105,Pick & Pack,2026-11-10 19:08:00+00:00,warehouse_ops,order_to_cash,15.0,120.0,20076.66,True
+O2C-00105,Ship Order,2026-11-10 19:32:00+00:00,logistics_carrier,order_to_cash,12.0,120.0,20076.66,True
+O2C-00105,Send Invoice,2026-11-10 19:38:00+00:00,billing_service,order_to_cash,3.0,120.0,20076.66,True
+O2C-00105,Payment Received,2026-11-10 21:18:00+00:00,payment_gateway,order_to_cash,2.5,120.0,20076.66,True
+O2C-00106,Order Received,2026-11-14 15:46:00+00:00,erp_gateway,order_to_cash,2.0,120.0,27851.99,True
+O2C-00106,Validate Customer,2026-11-14 15:52:00+00:00,crm_bot,order_to_cash,4.0,120.0,27851.99,True
+O2C-00106,Credit Check,2026-11-14 20:01:00+00:00,finance_analyst,order_to_cash,18.0,120.0,27851.99,True
+O2C-00106,Approve Order,2026-11-14 23:41:00+00:00,finance_manager,order_to_cash,24.0,120.0,27851.99,True
+O2C-00106,Pick & Pack,2026-11-14 23:59:00+00:00,warehouse_ops,order_to_cash,15.0,120.0,27851.99,True
+O2C-00106,Ship Order,2026-11-15 00:26:00+00:00,logistics_carrier,order_to_cash,12.0,120.0,27851.99,True
+O2C-00106,Send Invoice,2026-11-15 00:40:00+00:00,billing_service,order_to_cash,3.0,120.0,27851.99,True
+O2C-00106,Payment Received,2026-11-15 03:31:00+00:00,payment_gateway,order_to_cash,2.5,120.0,27851.99,True
+O2C-00107,Order Received,2026-11-06 05:29:00+00:00,erp_gateway,order_to_cash,2.0,120.0,11850.56,True
+O2C-00107,Validate Customer,2026-11-06 05:37:00+00:00,crm_bot,order_to_cash,4.0,120.0,11850.56,True
+O2C-00107,Credit Check,2026-11-06 05:55:00+00:00,finance_analyst,order_to_cash,18.0,120.0,11850.56,True
+O2C-00107,Approve Order,2026-11-06 06:06:00+00:00,finance_manager,order_to_cash,24.0,120.0,11850.56,True
+O2C-00107,Pick & Pack,2026-11-06 06:31:00+00:00,warehouse_ops,order_to_cash,15.0,120.0,11850.56,True
+O2C-00107,Ship Order,2026-11-06 07:18:00+00:00,logistics_carrier,order_to_cash,12.0,120.0,11850.56,True
+O2C-00107,Send Invoice,2026-11-06 07:27:00+00:00,billing_service,order_to_cash,3.0,120.0,11850.56,True
+O2C-00107,Payment Received,2026-11-06 09:02:00+00:00,payment_gateway,order_to_cash,2.5,120.0,11850.56,True
+O2C-00108,Order Received,2026-11-09 20:26:00+00:00,erp_gateway,order_to_cash,2.0,120.0,13516.08,True
+O2C-00108,Validate Customer,2026-11-09 20:29:00+00:00,crm_bot,order_to_cash,4.0,120.0,13516.08,True
+O2C-00108,Credit Check,2026-11-09 20:36:00+00:00,finance_analyst,order_to_cash,18.0,120.0,13516.08,True
+O2C-00108,Approve Order,2026-11-09 20:57:00+00:00,finance_manager,order_to_cash,24.0,120.0,13516.08,True
+O2C-00108,Pick & Pack,2026-11-09 21:15:00+00:00,warehouse_ops,order_to_cash,15.0,120.0,13516.08,True
+O2C-00108,Ship Order,2026-11-09 21:58:00+00:00,logistics_carrier,order_to_cash,12.0,120.0,13516.08,True
+O2C-00108,Send Invoice,2026-11-09 22:04:00+00:00,billing_service,order_to_cash,3.0,120.0,13516.08,True
+O2C-00108,Payment Received,2026-11-10 00:56:00+00:00,payment_gateway,order_to_cash,2.5,120.0,13516.08,True
+O2C-00109,Order Received,2026-11-02 16:46:00+00:00,erp_gateway,order_to_cash,2.0,120.0,9531.75,True
+O2C-00109,Validate Customer,2026-11-02 16:54:00+00:00,crm_bot,order_to_cash,4.0,120.0,9531.75,True
+O2C-00109,Credit Check,2026-11-02 17:10:00+00:00,finance_analyst,order_to_cash,18.0,120.0,9531.75,True
+O2C-00109,Approve Order,2026-11-02 17:39:00+00:00,finance_manager,order_to_cash,24.0,120.0,9531.75,True
+O2C-00109,Pick & Pack,2026-11-02 18:24:00+00:00,warehouse_ops,order_to_cash,15.0,120.0,9531.75,True
+O2C-00109,Ship Order,2026-11-02 19:11:00+00:00,logistics_carrier,order_to_cash,12.0,120.0,9531.75,True
+O2C-00109,Send Invoice,2026-11-02 19:26:00+00:00,billing_service,order_to_cash,3.0,120.0,9531.75,True
+O2C-00109,Payment Received,2026-11-02 20:09:00+00:00,payment_gateway,order_to_cash,2.5,120.0,9531.75,True
+O2C-00110,Order Received,2026-11-07 21:07:00+00:00,erp_gateway,order_to_cash,2.0,120.0,16371.66,True
+O2C-00110,Validate Customer,2026-11-07 21:11:00+00:00,crm_bot,order_to_cash,4.0,120.0,16371.66,True
+O2C-00110,Credit Check,2026-11-07 21:31:00+00:00,finance_analyst,order_to_cash,18.0,120.0,16371.66,True
+O2C-00110,Approve Order,2026-11-07 21:46:00+00:00,finance_manager,order_to_cash,24.0,120.0,16371.66,True
+O2C-00110,Pick & Pack,2026-11-07 22:28:00+00:00,warehouse_ops,order_to_cash,15.0,120.0,16371.66,True
+O2C-00110,Ship Order,2026-11-07 22:54:00+00:00,logistics_carrier,order_to_cash,12.0,120.0,16371.66,True
+O2C-00110,Send Invoice,2026-11-07 23:03:00+00:00,billing_service,order_to_cash,3.0,120.0,16371.66,True
+O2C-00110,Payment Received,2026-11-08 01:55:00+00:00,payment_gateway,order_to_cash,2.5,120.0,16371.66,True
+O2C-00111,Order Received,2026-11-09 16:48:00+00:00,erp_gateway,order_to_cash,2.0,120.0,6680.68,True
+O2C-00111,Validate Customer,2026-11-09 16:58:00+00:00,crm_bot,order_to_cash,4.0,120.0,6680.68,True
+O2C-00111,Credit Check,2026-11-09 21:12:00+00:00,finance_analyst,order_to_cash,18.0,120.0,6680.68,True
+O2C-00111,Pick & Pack,2026-11-09 21:46:00+00:00,warehouse_ops,order_to_cash,15.0,120.0,6680.68,True
+O2C-00111,Ship Order,2026-11-09 22:41:00+00:00,logistics_carrier,order_to_cash,12.0,120.0,6680.68,True
+O2C-00111,Send Invoice,2026-11-09 22:45:00+00:00,billing_service,order_to_cash,3.0,120.0,6680.68,True
+O2C-00111,Payment Received,2026-11-10 00:23:00+00:00,payment_gateway,order_to_cash,2.5,120.0,6680.68,True
+O2C-00112,Order Received,2026-11-01 23:51:00+00:00,erp_gateway,order_to_cash,2.0,120.0,8962.53,True
+O2C-00112,Validate Customer,2026-11-01 23:58:00+00:00,crm_bot,order_to_cash,4.0,120.0,8962.53,True
+O2C-00112,Credit Check,2026-11-02 00:03:00+00:00,finance_analyst,order_to_cash,18.0,120.0,8962.53,True
+O2C-00112,Approve Order,2026-11-02 00:16:00+00:00,finance_manager,order_to_cash,24.0,120.0,8962.53,True
+O2C-00112,Pick & Pack,2026-11-02 00:58:00+00:00,warehouse_ops,order_to_cash,15.0,120.0,8962.53,True
+O2C-00112,Ship Order,2026-11-02 01:27:00+00:00,logistics_carrier,order_to_cash,12.0,120.0,8962.53,True
+O2C-00112,Send Invoice,2026-11-02 01:40:00+00:00,billing_service,order_to_cash,3.0,120.0,8962.53,True
+O2C-00112,Payment Received,2026-11-02 03:52:00+00:00,payment_gateway,order_to_cash,2.5,120.0,8962.53,True
+O2C-00113,Order Received,2026-11-02 22:05:00+00:00,erp_gateway,order_to_cash,2.0,120.0,1294.6,True
+O2C-00113,Validate Customer,2026-11-02 22:10:00+00:00,crm_bot,order_to_cash,4.0,120.0,1294.6,True
+O2C-00113,Approve Order,2026-11-02 22:32:00+00:00,finance_manager,order_to_cash,24.0,120.0,1294.6,True
+O2C-00113,Pick & Pack,2026-11-02 22:57:00+00:00,warehouse_ops,order_to_cash,15.0,120.0,1294.6,True
+O2C-00113,Ship Order,2026-11-02 23:27:00+00:00,logistics_carrier,order_to_cash,12.0,120.0,1294.6,True
+O2C-00113,Send Invoice,2026-11-02 23:36:00+00:00,billing_service,order_to_cash,3.0,120.0,1294.6,True
+O2C-00113,Payment Received,2026-11-03 01:25:00+00:00,payment_gateway,order_to_cash,2.5,120.0,1294.6,True
+O2C-00114,Order Received,2026-11-08 17:10:00+00:00,erp_gateway,order_to_cash,2.0,120.0,2790.57,True
+O2C-00114,Validate Customer,2026-11-08 17:14:00+00:00,crm_bot,order_to_cash,4.0,120.0,2790.57,True
+O2C-00114,Credit Check,2026-11-08 17:24:00+00:00,finance_analyst,order_to_cash,18.0,120.0,2790.57,True
+O2C-00114,Approve Order,2026-11-08 17:51:00+00:00,finance_manager,order_to_cash,24.0,120.0,2790.57,True
+O2C-00114,Pick & Pack,2026-11-08 18:07:00+00:00,warehouse_ops,order_to_cash,15.0,120.0,2790.57,True
+O2C-00114,Ship Order,2026-11-08 18:32:00+00:00,logistics_carrier,order_to_cash,12.0,120.0,2790.57,True
+O2C-00114,Send Invoice,2026-11-08 18:40:00+00:00,billing_service,order_to_cash,3.0,120.0,2790.57,True
+O2C-00114,Payment Received,2026-11-08 21:03:00+00:00,payment_gateway,order_to_cash,2.5,120.0,2790.57,True
+O2C-00115,Order Received,2026-11-10 23:39:00+00:00,erp_gateway,order_to_cash,2.0,120.0,7975.75,True
+O2C-00115,Validate Customer,2026-11-10 23:42:00+00:00,crm_bot,order_to_cash,4.0,120.0,7975.75,True
+O2C-00115,Credit Check,2026-11-10 23:58:00+00:00,finance_analyst,order_to_cash,18.0,120.0,7975.75,True
+O2C-00115,Approve Order,2026-11-11 00:19:00+00:00,finance_manager,order_to_cash,24.0,120.0,7975.75,True
+O2C-00115,Pick & Pack,2026-11-11 00:37:00+00:00,warehouse_ops,order_to_cash,15.0,120.0,7975.75,True
+O2C-00115,Ship Order,2026-11-11 01:15:00+00:00,logistics_carrier,order_to_cash,12.0,120.0,7975.75,True
+O2C-00115,Send Invoice,2026-11-11 01:29:00+00:00,billing_service,order_to_cash,3.0,120.0,7975.75,True
+O2C-00115,Payment Received,2026-11-11 04:03:00+00:00,payment_gateway,order_to_cash,2.5,120.0,7975.75,True
+O2C-00116,Order Received,2026-11-13 07:51:00+00:00,erp_gateway,order_to_cash,2.0,120.0,11339.51,True
+O2C-00116,Validate Customer,2026-11-13 07:53:00+00:00,crm_bot,order_to_cash,4.0,120.0,11339.51,True
+O2C-00116,Credit Check,2026-11-13 10:45:00+00:00,finance_analyst,order_to_cash,18.0,120.0,11339.51,True
+O2C-00116,Approve Order,2026-11-13 13:29:00+00:00,finance_manager,order_to_cash,24.0,120.0,11339.51,True
+O2C-00116,Validate Customer,2026-11-13 14:02:00+00:00,crm_analyst,order_to_cash,14.0,120.0,11339.51,True
+O2C-00116,Approve Order,2026-11-13 14:46:00+00:00,finance_manager,order_to_cash,18.0,120.0,11339.51,True
+O2C-00116,Pick & Pack,2026-11-13 15:09:00+00:00,warehouse_ops,order_to_cash,15.0,120.0,11339.51,True
+O2C-00116,Ship Order,2026-11-13 15:47:00+00:00,logistics_carrier,order_to_cash,12.0,120.0,11339.51,True
+O2C-00116,Send Invoice,2026-11-13 15:56:00+00:00,billing_service,order_to_cash,3.0,120.0,11339.51,True
+O2C-00116,Payment Received,2026-11-13 16:56:00+00:00,payment_gateway,order_to_cash,2.5,120.0,11339.51,True
+O2C-00117,Order Received,2026-11-01 12:18:00+00:00,erp_gateway,order_to_cash,2.0,120.0,4009.07,True
+O2C-00117,Validate Customer,2026-11-01 12:23:00+00:00,crm_bot,order_to_cash,4.0,120.0,4009.07,True
+O2C-00117,Credit Check,2026-11-01 12:44:00+00:00,finance_analyst,order_to_cash,18.0,120.0,4009.07,True
+O2C-00117,Approve Order,2026-11-01 13:09:00+00:00,finance_manager,order_to_cash,24.0,120.0,4009.07,True
+O2C-00117,Pick & Pack,2026-11-01 13:50:00+00:00,warehouse_ops,order_to_cash,15.0,120.0,4009.07,True
+O2C-00117,Ship Order,2026-11-01 14:32:00+00:00,logistics_carrier,order_to_cash,12.0,120.0,4009.07,True
+O2C-00117,Send Invoice,2026-11-01 14:37:00+00:00,billing_service,order_to_cash,3.0,120.0,4009.07,True
+O2C-00117,Payment Received,2026-11-01 16:48:00+00:00,payment_gateway,order_to_cash,2.5,120.0,4009.07,True
+O2C-00118,Order Received,2026-11-02 07:09:00+00:00,erp_gateway,order_to_cash,2.0,120.0,2595.11,True
+O2C-00118,Validate Customer,2026-11-02 07:20:00+00:00,crm_bot,order_to_cash,4.0,120.0,2595.11,True
+O2C-00118,Credit Check,2026-11-02 07:38:00+00:00,finance_analyst,order_to_cash,18.0,120.0,2595.11,True
+O2C-00118,Approve Order,2026-11-02 08:04:00+00:00,finance_manager,order_to_cash,24.0,120.0,2595.11,True
+O2C-00118,Pick & Pack,2026-11-02 08:31:00+00:00,warehouse_ops,order_to_cash,15.0,120.0,2595.11,True
+O2C-00118,Ship Order,2026-11-02 09:31:00+00:00,logistics_carrier,order_to_cash,12.0,120.0,2595.11,True
+O2C-00118,Send Invoice,2026-11-02 09:41:00+00:00,billing_service,order_to_cash,3.0,120.0,2595.11,True
+O2C-00118,Payment Received,2026-11-02 11:25:00+00:00,payment_gateway,order_to_cash,2.5,120.0,2595.11,True
+O2C-00119,Order Received,2026-11-03 22:59:00+00:00,erp_gateway,order_to_cash,2.0,120.0,5185.11,True
+O2C-00119,Validate Customer,2026-11-03 23:08:00+00:00,crm_bot,order_to_cash,4.0,120.0,5185.11,True
+O2C-00119,Credit Check,2026-11-03 23:24:00+00:00,finance_analyst,order_to_cash,18.0,120.0,5185.11,True
+O2C-00119,Approve Order,2026-11-03 23:34:00+00:00,finance_manager,order_to_cash,24.0,120.0,5185.11,True
+O2C-00119,Pick & Pack,2026-11-04 00:02:00+00:00,warehouse_ops,order_to_cash,15.0,120.0,5185.11,True
+O2C-00119,Ship Order,2026-11-04 00:28:00+00:00,logistics_carrier,order_to_cash,12.0,120.0,5185.11,True
+O2C-00119,Send Invoice,2026-11-04 00:35:00+00:00,billing_service,order_to_cash,3.0,120.0,5185.11,True
+O2C-00119,Payment Received,2026-11-04 02:56:00+00:00,payment_gateway,order_to_cash,2.5,120.0,5185.11,True
+O2C-00120,Order Received,2026-11-14 17:39:00+00:00,erp_gateway,order_to_cash,2.0,120.0,24432.95,True
+O2C-00120,Validate Customer,2026-11-14 17:44:00+00:00,crm_bot,order_to_cash,4.0,120.0,24432.95,True
+O2C-00120,Credit Check,2026-11-14 20:02:00+00:00,finance_analyst,order_to_cash,18.0,120.0,24432.95,True
+O2C-00120,Approve Order,2026-11-14 22:11:00+00:00,finance_manager,order_to_cash,24.0,120.0,24432.95,True
+O2C-00120,Validate Customer,2026-11-14 23:08:00+00:00,crm_analyst,order_to_cash,14.0,120.0,24432.95,True
+O2C-00120,Approve Order,2026-11-14 23:48:00+00:00,finance_manager,order_to_cash,18.0,120.0,24432.95,True
+O2C-00120,Pick & Pack,2026-11-15 00:06:00+00:00,warehouse_ops,order_to_cash,15.0,120.0,24432.95,True
+O2C-00120,Ship Order,2026-11-15 00:59:00+00:00,logistics_carrier,order_to_cash,12.0,120.0,24432.95,True
+O2C-00120,Send Invoice,2026-11-15 01:11:00+00:00,billing_service,order_to_cash,3.0,120.0,24432.95,True
+O2C-00120,Payment Received,2026-11-15 02:30:00+00:00,payment_gateway,order_to_cash,2.5,120.0,24432.95,True
+O2C-00121,Order Received,2026-11-09 06:50:00+00:00,erp_gateway,order_to_cash,2.0,120.0,18231.95,True
+O2C-00121,Validate Customer,2026-11-09 06:55:00+00:00,crm_bot,order_to_cash,4.0,120.0,18231.95,True
+O2C-00121,Credit Check,2026-11-09 07:03:00+00:00,finance_analyst,order_to_cash,18.0,120.0,18231.95,True
+O2C-00121,Approve Order,2026-11-09 07:15:00+00:00,finance_manager,order_to_cash,24.0,120.0,18231.95,True
+O2C-00121,Pick & Pack,2026-11-09 07:38:00+00:00,warehouse_ops,order_to_cash,15.0,120.0,18231.95,True
+O2C-00121,Ship Order,2026-11-09 08:10:00+00:00,logistics_carrier,order_to_cash,12.0,120.0,18231.95,True
+O2C-00121,Send Invoice,2026-11-09 08:16:00+00:00,billing_service,order_to_cash,3.0,120.0,18231.95,True
+O2C-00121,Payment Received,2026-11-09 09:25:00+00:00,payment_gateway,order_to_cash,2.5,120.0,18231.95,True
+O2C-00122,Order Received,2026-11-03 01:14:00+00:00,erp_gateway,order_to_cash,2.0,120.0,14062.92,True
+O2C-00122,Validate Customer,2026-11-03 01:25:00+00:00,crm_bot,order_to_cash,4.0,120.0,14062.92,True
+O2C-00122,Approve Order,2026-11-03 01:51:00+00:00,finance_manager,order_to_cash,24.0,120.0,14062.92,True
+O2C-00122,Pick & Pack,2026-11-03 02:26:00+00:00,warehouse_ops,order_to_cash,15.0,120.0,14062.92,True
+O2C-00122,Ship Order,2026-11-03 03:26:00+00:00,logistics_carrier,order_to_cash,12.0,120.0,14062.92,True
+O2C-00122,Send Invoice,2026-11-03 03:39:00+00:00,billing_service,order_to_cash,3.0,120.0,14062.92,True
+O2C-00122,Payment Received,2026-11-03 05:31:00+00:00,payment_gateway,order_to_cash,2.5,120.0,14062.92,True
+O2C-00123,Order Received,2026-11-08 12:42:00+00:00,erp_gateway,order_to_cash,2.0,120.0,12632.83,True
+O2C-00123,Validate Customer,2026-11-08 12:48:00+00:00,crm_bot,order_to_cash,4.0,120.0,12632.83,True
+O2C-00123,Credit Check,2026-11-08 15:53:00+00:00,finance_analyst,order_to_cash,18.0,120.0,12632.83,True
+O2C-00123,Pick & Pack,2026-11-08 16:24:00+00:00,warehouse_ops,order_to_cash,15.0,120.0,12632.83,True
+O2C-00123,Ship Order,2026-11-08 16:48:00+00:00,logistics_carrier,order_to_cash,12.0,120.0,12632.83,True
+O2C-00123,Send Invoice,2026-11-08 16:56:00+00:00,billing_service,order_to_cash,3.0,120.0,12632.83,True
+O2C-00123,Payment Received,2026-11-08 19:24:00+00:00,payment_gateway,order_to_cash,2.5,120.0,12632.83,True
+O2C-00124,Order Received,2026-11-11 14:49:00+00:00,erp_gateway,order_to_cash,2.0,120.0,8358.97,True
+O2C-00124,Validate Customer,2026-11-11 15:00:00+00:00,crm_bot,order_to_cash,4.0,120.0,8358.97,True
+O2C-00124,Credit Check,2026-11-11 15:17:00+00:00,finance_analyst,order_to_cash,18.0,120.0,8358.97,True
+O2C-00124,Pick & Pack,2026-11-11 15:46:00+00:00,warehouse_ops,order_to_cash,15.0,120.0,8358.97,True
+O2C-00124,Ship Order,2026-11-11 16:43:00+00:00,logistics_carrier,order_to_cash,12.0,120.0,8358.97,True
+O2C-00124,Send Invoice,2026-11-11 16:55:00+00:00,billing_service,order_to_cash,3.0,120.0,8358.97,True
+O2C-00124,Payment Received,2026-11-11 17:35:00+00:00,payment_gateway,order_to_cash,2.5,120.0,8358.97,True
+O2C-00125,Order Received,2026-11-11 13:41:00+00:00,erp_gateway,order_to_cash,2.0,120.0,5636.0,True
+O2C-00125,Validate Customer,2026-11-11 13:50:00+00:00,crm_bot,order_to_cash,4.0,120.0,5636.0,True
+O2C-00125,Credit Check,2026-11-11 14:11:00+00:00,finance_analyst,order_to_cash,18.0,120.0,5636.0,True
+O2C-00125,Approve Order,2026-11-11 14:23:00+00:00,finance_manager,order_to_cash,24.0,120.0,5636.0,True
+O2C-00125,Pick & Pack,2026-11-11 15:08:00+00:00,warehouse_ops,order_to_cash,15.0,120.0,5636.0,True
+O2C-00125,Ship Order,2026-11-11 15:31:00+00:00,logistics_carrier,order_to_cash,12.0,120.0,5636.0,True
+O2C-00125,Send Invoice,2026-11-11 15:42:00+00:00,billing_service,order_to_cash,3.0,120.0,5636.0,True
+O2C-00125,Payment Received,2026-11-11 16:38:00+00:00,payment_gateway,order_to_cash,2.5,120.0,5636.0,True
+O2C-00126,Order Received,2026-11-09 03:34:00+00:00,erp_gateway,order_to_cash,2.0,120.0,18250.8,True
+O2C-00126,Validate Customer,2026-11-09 03:39:00+00:00,crm_bot,order_to_cash,4.0,120.0,18250.8,True
+O2C-00126,Credit Check,2026-11-09 07:06:00+00:00,finance_analyst,order_to_cash,18.0,120.0,18250.8,True
+O2C-00126,Approve Order,2026-11-09 11:10:00+00:00,finance_manager,order_to_cash,24.0,120.0,18250.8,True
+O2C-00126,Pick & Pack,2026-11-09 11:41:00+00:00,warehouse_ops,order_to_cash,15.0,120.0,18250.8,True
+O2C-00126,Ship Order,2026-11-09 12:40:00+00:00,logistics_carrier,order_to_cash,12.0,120.0,18250.8,True
+O2C-00126,Send Invoice,2026-11-09 12:46:00+00:00,billing_service,order_to_cash,3.0,120.0,18250.8,True
+O2C-00126,Payment Received,2026-11-09 14:49:00+00:00,payment_gateway,order_to_cash,2.5,120.0,18250.8,True
+O2C-00127,Order Received,2026-11-09 19:42:00+00:00,erp_gateway,order_to_cash,2.0,120.0,21786.5,True
+O2C-00127,Validate Customer,2026-11-09 19:44:00+00:00,crm_bot,order_to_cash,4.0,120.0,21786.5,True
+O2C-00127,Credit Check,2026-11-09 19:59:00+00:00,finance_analyst,order_to_cash,18.0,120.0,21786.5,True
+O2C-00127,Approve Order,2026-11-09 20:09:00+00:00,finance_manager,order_to_cash,24.0,120.0,21786.5,True
+O2C-00127,Pick & Pack,2026-11-09 20:34:00+00:00,warehouse_ops,order_to_cash,15.0,120.0,21786.5,True
+O2C-00127,Ship Order,2026-11-09 21:00:00+00:00,logistics_carrier,order_to_cash,12.0,120.0,21786.5,True
+O2C-00127,Send Invoice,2026-11-09 21:12:00+00:00,billing_service,order_to_cash,3.0,120.0,21786.5,True
+O2C-00127,Payment Received,2026-11-09 23:20:00+00:00,payment_gateway,order_to_cash,2.5,120.0,21786.5,True
+O2C-00128,Order Received,2026-11-07 19:15:00+00:00,erp_gateway,order_to_cash,2.0,120.0,27019.5,True
+O2C-00128,Validate Customer,2026-11-07 19:19:00+00:00,crm_bot,order_to_cash,4.0,120.0,27019.5,True
+O2C-00128,Credit Check,2026-11-07 19:34:00+00:00,finance_analyst,order_to_cash,18.0,120.0,27019.5,True
+O2C-00128,Approve Order,2026-11-07 19:44:00+00:00,finance_manager,order_to_cash,24.0,120.0,27019.5,True
+O2C-00128,Pick & Pack,2026-11-07 20:17:00+00:00,warehouse_ops,order_to_cash,15.0,120.0,27019.5,True
+O2C-00128,Ship Order,2026-11-07 20:46:00+00:00,logistics_carrier,order_to_cash,12.0,120.0,27019.5,True
+O2C-00128,Send Invoice,2026-11-07 20:55:00+00:00,billing_service,order_to_cash,3.0,120.0,27019.5,True
+O2C-00128,Payment Received,2026-11-07 22:44:00+00:00,payment_gateway,order_to_cash,2.5,120.0,27019.5,True
+O2C-00129,Order Received,2026-11-10 06:08:00+00:00,erp_gateway,order_to_cash,2.0,120.0,2784.01,True
+O2C-00129,Validate Customer,2026-11-10 06:16:00+00:00,crm_bot,order_to_cash,4.0,120.0,2784.01,True
+O2C-00129,Credit Check,2026-11-10 06:31:00+00:00,finance_analyst,order_to_cash,18.0,120.0,2784.01,True
+O2C-00129,Pick & Pack,2026-11-10 07:12:00+00:00,warehouse_ops,order_to_cash,15.0,120.0,2784.01,True
+O2C-00129,Ship Order,2026-11-10 07:40:00+00:00,logistics_carrier,order_to_cash,12.0,120.0,2784.01,True
+O2C-00129,Send Invoice,2026-11-10 07:54:00+00:00,billing_service,order_to_cash,3.0,120.0,2784.01,True
+O2C-00129,Payment Received,2026-11-10 10:38:00+00:00,payment_gateway,order_to_cash,2.5,120.0,2784.01,True
+O2C-00130,Order Received,2026-11-03 11:05:00+00:00,erp_gateway,order_to_cash,2.0,120.0,10418.36,True
+O2C-00130,Validate Customer,2026-11-03 11:11:00+00:00,crm_bot,order_to_cash,4.0,120.0,10418.36,True
+O2C-00130,Credit Check,2026-11-03 11:21:00+00:00,finance_analyst,order_to_cash,18.0,120.0,10418.36,True
+O2C-00130,Approve Order,2026-11-03 11:35:00+00:00,finance_manager,order_to_cash,24.0,120.0,10418.36,True
+O2C-00130,Pick & Pack,2026-11-03 12:00:00+00:00,warehouse_ops,order_to_cash,15.0,120.0,10418.36,True
+O2C-00130,Ship Order,2026-11-03 12:51:00+00:00,logistics_carrier,order_to_cash,12.0,120.0,10418.36,True
+O2C-00130,Send Invoice,2026-11-03 12:58:00+00:00,billing_service,order_to_cash,3.0,120.0,10418.36,True
+O2C-00130,Payment Received,2026-11-03 14:25:00+00:00,payment_gateway,order_to_cash,2.5,120.0,10418.36,True
+O2C-00131,Order Received,2026-11-04 11:12:00+00:00,erp_gateway,order_to_cash,2.0,120.0,22162.71,True
+O2C-00131,Validate Customer,2026-11-04 11:22:00+00:00,crm_bot,order_to_cash,4.0,120.0,22162.71,True
+O2C-00131,Credit Check,2026-11-04 15:11:00+00:00,finance_analyst,order_to_cash,18.0,120.0,22162.71,True
+O2C-00131,Pick & Pack,2026-11-04 15:27:00+00:00,warehouse_ops,order_to_cash,15.0,120.0,22162.71,True
+O2C-00131,Ship Order,2026-11-04 16:08:00+00:00,logistics_carrier,order_to_cash,12.0,120.0,22162.71,True
+O2C-00131,Send Invoice,2026-11-04 16:21:00+00:00,billing_service,order_to_cash,3.0,120.0,22162.71,True
+O2C-00131,Payment Received,2026-11-04 17:24:00+00:00,payment_gateway,order_to_cash,2.5,120.0,22162.71,True
+O2C-00132,Order Received,2026-11-14 22:15:00+00:00,erp_gateway,order_to_cash,2.0,120.0,23353.56,True
+O2C-00132,Validate Customer,2026-11-14 22:19:00+00:00,crm_bot,order_to_cash,4.0,120.0,23353.56,True
+O2C-00132,Credit Check,2026-11-15 00:05:00+00:00,finance_analyst,order_to_cash,18.0,120.0,23353.56,True
+O2C-00132,Approve Order,2026-11-15 03:40:00+00:00,finance_manager,order_to_cash,24.0,120.0,23353.56,True
+O2C-00132,Pick & Pack,2026-11-15 04:06:00+00:00,warehouse_ops,order_to_cash,15.0,120.0,23353.56,True
+O2C-00132,Ship Order,2026-11-15 04:41:00+00:00,logistics_carrier,order_to_cash,12.0,120.0,23353.56,True
+O2C-00132,Send Invoice,2026-11-15 04:52:00+00:00,billing_service,order_to_cash,3.0,120.0,23353.56,True
+O2C-00132,Payment Received,2026-11-15 06:34:00+00:00,payment_gateway,order_to_cash,2.5,120.0,23353.56,True
+O2C-00133,Order Received,2026-11-11 13:14:00+00:00,erp_gateway,order_to_cash,2.0,120.0,27052.19,True
+O2C-00133,Validate Customer,2026-11-11 13:19:00+00:00,crm_bot,order_to_cash,4.0,120.0,27052.19,True
+O2C-00133,Credit Check,2026-11-11 17:20:00+00:00,finance_analyst,order_to_cash,18.0,120.0,27052.19,True
+O2C-00133,Approve Order,2026-11-11 21:02:00+00:00,finance_manager,order_to_cash,24.0,120.0,27052.19,True
+O2C-00133,Validate Customer,2026-11-11 21:56:00+00:00,crm_analyst,order_to_cash,14.0,120.0,27052.19,True
+O2C-00133,Approve Order,2026-11-11 22:40:00+00:00,finance_manager,order_to_cash,18.0,120.0,27052.19,True
+O2C-00133,Pick & Pack,2026-11-11 23:04:00+00:00,warehouse_ops,order_to_cash,15.0,120.0,27052.19,True
+O2C-00133,Ship Order,2026-11-11 23:48:00+00:00,logistics_carrier,order_to_cash,12.0,120.0,27052.19,True
+O2C-00133,Send Invoice,2026-11-12 00:00:00+00:00,billing_service,order_to_cash,3.0,120.0,27052.19,True
+O2C-00133,Payment Received,2026-11-12 02:45:00+00:00,payment_gateway,order_to_cash,2.5,120.0,27052.19,True
+O2C-00134,Order Received,2026-11-10 20:40:00+00:00,erp_gateway,order_to_cash,2.0,120.0,22524.69,True
+O2C-00134,Validate Customer,2026-11-10 20:46:00+00:00,crm_bot,order_to_cash,4.0,120.0,22524.69,True
+O2C-00134,Credit Check,2026-11-10 20:52:00+00:00,finance_analyst,order_to_cash,18.0,120.0,22524.69,True
+O2C-00134,Approve Order,2026-11-10 21:20:00+00:00,finance_manager,order_to_cash,24.0,120.0,22524.69,True
+O2C-00134,Pick & Pack,2026-11-10 21:50:00+00:00,warehouse_ops,order_to_cash,15.0,120.0,22524.69,True
+O2C-00134,Ship Order,2026-11-10 22:33:00+00:00,logistics_carrier,order_to_cash,12.0,120.0,22524.69,True
+O2C-00134,Send Invoice,2026-11-10 22:45:00+00:00,billing_service,order_to_cash,3.0,120.0,22524.69,True
+O2C-00134,Payment Received,2026-11-10 23:41:00+00:00,payment_gateway,order_to_cash,2.5,120.0,22524.69,True
+O2C-00135,Order Received,2026-11-13 01:48:00+00:00,erp_gateway,order_to_cash,2.0,120.0,21473.87,True
+O2C-00135,Validate Customer,2026-11-13 01:57:00+00:00,crm_bot,order_to_cash,4.0,120.0,21473.87,True
+O2C-00135,Credit Check,2026-11-13 04:09:00+00:00,finance_analyst,order_to_cash,18.0,120.0,21473.87,True
+O2C-00135,Approve Order,2026-11-13 09:31:00+00:00,finance_manager,order_to_cash,24.0,120.0,21473.87,True
+O2C-00135,Pick & Pack,2026-11-13 09:59:00+00:00,warehouse_ops,order_to_cash,15.0,120.0,21473.87,True
+O2C-00135,Ship Order,2026-11-13 10:24:00+00:00,logistics_carrier,order_to_cash,12.0,120.0,21473.87,True
+O2C-00135,Send Invoice,2026-11-13 10:31:00+00:00,billing_service,order_to_cash,3.0,120.0,21473.87,True
+O2C-00135,Payment Received,2026-11-13 12:56:00+00:00,payment_gateway,order_to_cash,2.5,120.0,21473.87,True
+O2C-00136,Order Received,2026-11-09 06:58:00+00:00,erp_gateway,order_to_cash,2.0,120.0,11372.31,True
+O2C-00136,Validate Customer,2026-11-09 07:03:00+00:00,crm_bot,order_to_cash,4.0,120.0,11372.31,True
+O2C-00136,Credit Check,2026-11-09 07:20:00+00:00,finance_analyst,order_to_cash,18.0,120.0,11372.31,True
+O2C-00136,Approve Order,2026-11-09 07:30:00+00:00,finance_manager,order_to_cash,24.0,120.0,11372.31,True
+O2C-00136,Pick & Pack,2026-11-09 07:56:00+00:00,warehouse_ops,order_to_cash,15.0,120.0,11372.31,True
+O2C-00136,Ship Order,2026-11-09 08:30:00+00:00,logistics_carrier,order_to_cash,12.0,120.0,11372.31,True
+O2C-00136,Send Invoice,2026-11-09 08:34:00+00:00,billing_service,order_to_cash,3.0,120.0,11372.31,True
+O2C-00136,Payment Received,2026-11-09 10:25:00+00:00,payment_gateway,order_to_cash,2.5,120.0,11372.31,True
+O2C-00137,Order Received,2026-11-03 14:08:00+00:00,erp_gateway,order_to_cash,2.0,120.0,22252.54,True
+O2C-00137,Validate Customer,2026-11-03 14:10:00+00:00,crm_bot,order_to_cash,4.0,120.0,22252.54,True
+O2C-00137,Credit Check,2026-11-03 14:24:00+00:00,finance_analyst,order_to_cash,18.0,120.0,22252.54,True
+O2C-00137,Approve Order,2026-11-03 14:47:00+00:00,finance_manager,order_to_cash,24.0,120.0,22252.54,True
+O2C-00137,Pick & Pack,2026-11-03 15:24:00+00:00,warehouse_ops,order_to_cash,15.0,120.0,22252.54,True
+O2C-00137,Ship Order,2026-11-03 15:52:00+00:00,logistics_carrier,order_to_cash,12.0,120.0,22252.54,True
+O2C-00137,Send Invoice,2026-11-03 16:07:00+00:00,billing_service,order_to_cash,3.0,120.0,22252.54,True
+O2C-00137,Payment Received,2026-11-03 18:37:00+00:00,payment_gateway,order_to_cash,2.5,120.0,22252.54,True
+O2C-00138,Order Received,2026-11-11 13:01:00+00:00,erp_gateway,order_to_cash,2.0,120.0,973.56,True
+O2C-00138,Validate Customer,2026-11-11 13:05:00+00:00,crm_bot,order_to_cash,4.0,120.0,973.56,True
+O2C-00138,Credit Check,2026-11-11 13:27:00+00:00,finance_analyst,order_to_cash,18.0,120.0,973.56,True
+O2C-00138,Approve Order,2026-11-11 13:54:00+00:00,finance_manager,order_to_cash,24.0,120.0,973.56,True
+O2C-00138,Pick & Pack,2026-11-11 14:25:00+00:00,warehouse_ops,order_to_cash,15.0,120.0,973.56,True
+O2C-00138,Ship Order,2026-11-11 15:12:00+00:00,logistics_carrier,order_to_cash,12.0,120.0,973.56,True
+O2C-00138,Send Invoice,2026-11-11 15:17:00+00:00,billing_service,order_to_cash,3.0,120.0,973.56,True
+O2C-00138,Payment Received,2026-11-11 17:00:00+00:00,payment_gateway,order_to_cash,2.5,120.0,973.56,True
+O2C-00139,Order Received,2026-11-06 17:51:00+00:00,erp_gateway,order_to_cash,2.0,120.0,12016.19,True
+O2C-00139,Validate Customer,2026-11-06 18:00:00+00:00,crm_bot,order_to_cash,4.0,120.0,12016.19,True
+O2C-00139,Credit Check,2026-11-06 21:42:00+00:00,finance_analyst,order_to_cash,18.0,120.0,12016.19,True
+O2C-00139,Approve Order,2026-11-07 02:04:00+00:00,finance_manager,order_to_cash,24.0,120.0,12016.19,True
+O2C-00139,Validate Customer,2026-11-07 03:03:00+00:00,crm_analyst,order_to_cash,14.0,120.0,12016.19,True
+O2C-00139,Approve Order,2026-11-07 03:23:00+00:00,finance_manager,order_to_cash,18.0,120.0,12016.19,True
+O2C-00139,Pick & Pack,2026-11-07 03:58:00+00:00,warehouse_ops,order_to_cash,15.0,120.0,12016.19,True
+O2C-00139,Ship Order,2026-11-07 04:50:00+00:00,logistics_carrier,order_to_cash,12.0,120.0,12016.19,True
+O2C-00139,Send Invoice,2026-11-07 05:03:00+00:00,billing_service,order_to_cash,3.0,120.0,12016.19,True
+O2C-00139,Payment Received,2026-11-07 06:34:00+00:00,payment_gateway,order_to_cash,2.5,120.0,12016.19,True
+O2C-00140,Order Received,2026-11-04 14:29:00+00:00,erp_gateway,order_to_cash,2.0,120.0,10170.08,True
+O2C-00140,Validate Customer,2026-11-04 14:37:00+00:00,crm_bot,order_to_cash,4.0,120.0,10170.08,True
+O2C-00140,Credit Check,2026-11-04 19:03:00+00:00,finance_analyst,order_to_cash,18.0,120.0,10170.08,True
+O2C-00140,Approve Order,2026-11-04 21:14:00+00:00,finance_manager,order_to_cash,24.0,120.0,10170.08,True
+O2C-00140,Validate Customer,2026-11-04 22:12:00+00:00,crm_analyst,order_to_cash,14.0,120.0,10170.08,True
+O2C-00140,Approve Order,2026-11-04 22:43:00+00:00,finance_manager,order_to_cash,18.0,120.0,10170.08,True
+O2C-00140,Pick & Pack,2026-11-04 23:00:00+00:00,warehouse_ops,order_to_cash,15.0,120.0,10170.08,True
+O2C-00140,Ship Order,2026-11-04 23:53:00+00:00,logistics_carrier,order_to_cash,12.0,120.0,10170.08,True
+O2C-00140,Send Invoice,2026-11-05 00:05:00+00:00,billing_service,order_to_cash,3.0,120.0,10170.08,True
+O2C-00140,Payment Received,2026-11-05 02:44:00+00:00,payment_gateway,order_to_cash,2.5,120.0,10170.08,True
+O2C-00141,Order Received,2026-11-12 21:17:00+00:00,erp_gateway,order_to_cash,2.0,120.0,13402.22,True
+O2C-00141,Validate Customer,2026-11-12 21:24:00+00:00,crm_bot,order_to_cash,4.0,120.0,13402.22,True
+O2C-00141,Credit Check,2026-11-12 21:37:00+00:00,finance_analyst,order_to_cash,18.0,120.0,13402.22,True
+O2C-00141,Approve Order,2026-11-12 21:45:00+00:00,finance_manager,order_to_cash,24.0,120.0,13402.22,True
+O2C-00141,Pick & Pack,2026-11-12 22:11:00+00:00,warehouse_ops,order_to_cash,15.0,120.0,13402.22,True
+O2C-00141,Ship Order,2026-11-12 22:35:00+00:00,logistics_carrier,order_to_cash,12.0,120.0,13402.22,True
+O2C-00141,Send Invoice,2026-11-12 22:44:00+00:00,billing_service,order_to_cash,3.0,120.0,13402.22,True
+O2C-00141,Payment Received,2026-11-13 00:15:00+00:00,payment_gateway,order_to_cash,2.5,120.0,13402.22,True
+O2C-00142,Order Received,2026-11-03 16:37:00+00:00,erp_gateway,order_to_cash,2.0,120.0,9610.89,True
+O2C-00142,Validate Customer,2026-11-03 16:44:00+00:00,crm_bot,order_to_cash,4.0,120.0,9610.89,True
+O2C-00142,Credit Check,2026-11-03 17:06:00+00:00,finance_analyst,order_to_cash,18.0,120.0,9610.89,True
+O2C-00142,Approve Order,2026-11-03 17:24:00+00:00,finance_manager,order_to_cash,24.0,120.0,9610.89,True
+O2C-00142,Pick & Pack,2026-11-03 18:05:00+00:00,warehouse_ops,order_to_cash,15.0,120.0,9610.89,True
+O2C-00142,Ship Order,2026-11-03 18:36:00+00:00,logistics_carrier,order_to_cash,12.0,120.0,9610.89,True
+O2C-00142,Send Invoice,2026-11-03 18:50:00+00:00,billing_service,order_to_cash,3.0,120.0,9610.89,True
+O2C-00142,Payment Received,2026-11-03 21:18:00+00:00,payment_gateway,order_to_cash,2.5,120.0,9610.89,True
+O2C-00143,Order Received,2026-11-12 05:24:00+00:00,erp_gateway,order_to_cash,2.0,120.0,2188.42,True
+O2C-00143,Validate Customer,2026-11-12 05:26:00+00:00,crm_bot,order_to_cash,4.0,120.0,2188.42,True
+O2C-00143,Credit Check,2026-11-12 05:40:00+00:00,finance_analyst,order_to_cash,18.0,120.0,2188.42,True
+O2C-00143,Approve Order,2026-11-12 05:54:00+00:00,finance_manager,order_to_cash,24.0,120.0,2188.42,True
+O2C-00143,Pick & Pack,2026-11-12 06:10:00+00:00,warehouse_ops,order_to_cash,15.0,120.0,2188.42,True
+O2C-00143,Ship Order,2026-11-12 06:42:00+00:00,logistics_carrier,order_to_cash,12.0,120.0,2188.42,True
+O2C-00143,Send Invoice,2026-11-12 06:46:00+00:00,billing_service,order_to_cash,3.0,120.0,2188.42,True
+O2C-00143,Payment Received,2026-11-12 08:36:00+00:00,payment_gateway,order_to_cash,2.5,120.0,2188.42,True
+O2C-00144,Order Received,2026-11-08 09:23:00+00:00,erp_gateway,order_to_cash,2.0,120.0,15410.5,True
+O2C-00144,Validate Customer,2026-11-08 09:25:00+00:00,crm_bot,order_to_cash,4.0,120.0,15410.5,True
+O2C-00144,Credit Check,2026-11-08 09:36:00+00:00,finance_analyst,order_to_cash,18.0,120.0,15410.5,True
+O2C-00144,Approve Order,2026-11-08 09:53:00+00:00,finance_manager,order_to_cash,24.0,120.0,15410.5,True
+O2C-00144,Pick & Pack,2026-11-08 10:19:00+00:00,warehouse_ops,order_to_cash,15.0,120.0,15410.5,True
+O2C-00144,Ship Order,2026-11-08 10:42:00+00:00,logistics_carrier,order_to_cash,12.0,120.0,15410.5,True
+O2C-00144,Send Invoice,2026-11-08 10:56:00+00:00,billing_service,order_to_cash,3.0,120.0,15410.5,True
+O2C-00144,Payment Received,2026-11-08 12:50:00+00:00,payment_gateway,order_to_cash,2.5,120.0,15410.5,True
+O2C-00145,Order Received,2026-11-07 13:16:00+00:00,erp_gateway,order_to_cash,2.0,120.0,24955.35,True
+O2C-00145,Validate Customer,2026-11-07 13:24:00+00:00,crm_bot,order_to_cash,4.0,120.0,24955.35,True
+O2C-00145,Approve Order,2026-11-07 13:37:00+00:00,finance_manager,order_to_cash,24.0,120.0,24955.35,True
+O2C-00145,Pick & Pack,2026-11-07 14:07:00+00:00,warehouse_ops,order_to_cash,15.0,120.0,24955.35,True
+O2C-00145,Ship Order,2026-11-07 14:58:00+00:00,logistics_carrier,order_to_cash,12.0,120.0,24955.35,True
+O2C-00145,Send Invoice,2026-11-07 15:07:00+00:00,billing_service,order_to_cash,3.0,120.0,24955.35,True
+O2C-00145,Payment Received,2026-11-07 17:49:00+00:00,payment_gateway,order_to_cash,2.5,120.0,24955.35,True
+O2C-00146,Order Received,2026-11-07 09:44:00+00:00,erp_gateway,order_to_cash,2.0,120.0,2624.44,True
+O2C-00146,Validate Customer,2026-11-07 09:48:00+00:00,crm_bot,order_to_cash,4.0,120.0,2624.44,True
+O2C-00146,Credit Check,2026-11-07 10:10:00+00:00,finance_analyst,order_to_cash,18.0,120.0,2624.44,True
+O2C-00146,Approve Order,2026-11-07 10:27:00+00:00,finance_manager,order_to_cash,24.0,120.0,2624.44,True
+O2C-00146,Pick & Pack,2026-11-07 10:52:00+00:00,warehouse_ops,order_to_cash,15.0,120.0,2624.44,True
+O2C-00146,Ship Order,2026-11-07 11:18:00+00:00,logistics_carrier,order_to_cash,12.0,120.0,2624.44,True
+O2C-00146,Send Invoice,2026-11-07 11:23:00+00:00,billing_service,order_to_cash,3.0,120.0,2624.44,True
+O2C-00146,Payment Received,2026-11-07 13:16:00+00:00,payment_gateway,order_to_cash,2.5,120.0,2624.44,True
+O2C-00147,Order Received,2026-11-08 01:31:00+00:00,erp_gateway,order_to_cash,2.0,120.0,12189.5,True
+O2C-00147,Validate Customer,2026-11-08 01:38:00+00:00,crm_bot,order_to_cash,4.0,120.0,12189.5,True
+O2C-00147,Credit Check,2026-11-08 01:57:00+00:00,finance_analyst,order_to_cash,18.0,120.0,12189.5,True
+O2C-00147,Approve Order,2026-11-08 02:06:00+00:00,finance_manager,order_to_cash,24.0,120.0,12189.5,True
+O2C-00147,Pick & Pack,2026-11-08 02:44:00+00:00,warehouse_ops,order_to_cash,15.0,120.0,12189.5,True
+O2C-00147,Ship Order,2026-11-08 03:26:00+00:00,logistics_carrier,order_to_cash,12.0,120.0,12189.5,True
+O2C-00147,Send Invoice,2026-11-08 03:39:00+00:00,billing_service,order_to_cash,3.0,120.0,12189.5,True
+O2C-00147,Payment Received,2026-11-08 06:00:00+00:00,payment_gateway,order_to_cash,2.5,120.0,12189.5,True
+O2C-00148,Order Received,2026-11-07 14:00:00+00:00,erp_gateway,order_to_cash,2.0,120.0,2030.21,True
+O2C-00148,Validate Customer,2026-11-07 14:07:00+00:00,crm_bot,order_to_cash,4.0,120.0,2030.21,True
+O2C-00148,Credit Check,2026-11-07 14:28:00+00:00,finance_analyst,order_to_cash,18.0,120.0,2030.21,True
+O2C-00148,Approve Order,2026-11-07 14:57:00+00:00,finance_manager,order_to_cash,24.0,120.0,2030.21,True
+O2C-00148,Pick & Pack,2026-11-07 15:17:00+00:00,warehouse_ops,order_to_cash,15.0,120.0,2030.21,True
+O2C-00148,Ship Order,2026-11-07 15:38:00+00:00,logistics_carrier,order_to_cash,12.0,120.0,2030.21,True
+O2C-00148,Send Invoice,2026-11-07 15:44:00+00:00,billing_service,order_to_cash,3.0,120.0,2030.21,True
+O2C-00148,Payment Received,2026-11-07 18:06:00+00:00,payment_gateway,order_to_cash,2.5,120.0,2030.21,True
+O2C-00149,Order Received,2026-11-02 03:03:00+00:00,erp_gateway,order_to_cash,2.0,120.0,18224.24,True
+O2C-00149,Validate Customer,2026-11-02 03:11:00+00:00,crm_bot,order_to_cash,4.0,120.0,18224.24,True
+O2C-00149,Credit Check,2026-11-02 04:54:00+00:00,finance_analyst,order_to_cash,18.0,120.0,18224.24,True
+O2C-00149,Pick & Pack,2026-11-02 05:28:00+00:00,warehouse_ops,order_to_cash,15.0,120.0,18224.24,True
+O2C-00149,Ship Order,2026-11-02 05:57:00+00:00,logistics_carrier,order_to_cash,12.0,120.0,18224.24,True
+O2C-00149,Send Invoice,2026-11-02 06:11:00+00:00,billing_service,order_to_cash,3.0,120.0,18224.24,True
+O2C-00149,Payment Received,2026-11-02 08:36:00+00:00,payment_gateway,order_to_cash,2.5,120.0,18224.24,True
+O2C-00150,Order Received,2026-11-09 18:40:00+00:00,erp_gateway,order_to_cash,2.0,120.0,16261.54,True
+O2C-00150,Validate Customer,2026-11-09 18:47:00+00:00,crm_bot,order_to_cash,4.0,120.0,16261.54,True
+O2C-00150,Credit Check,2026-11-09 19:04:00+00:00,finance_analyst,order_to_cash,18.0,120.0,16261.54,True
+O2C-00150,Approve Order,2026-11-09 19:22:00+00:00,finance_manager,order_to_cash,24.0,120.0,16261.54,True
+O2C-00150,Pick & Pack,2026-11-09 19:57:00+00:00,warehouse_ops,order_to_cash,15.0,120.0,16261.54,True
+O2C-00150,Ship Order,2026-11-09 20:34:00+00:00,logistics_carrier,order_to_cash,12.0,120.0,16261.54,True
+O2C-00150,Send Invoice,2026-11-09 20:41:00+00:00,billing_service,order_to_cash,3.0,120.0,16261.54,True
+O2C-00150,Payment Received,2026-11-09 21:40:00+00:00,payment_gateway,order_to_cash,2.5,120.0,16261.54,True

@@ -1,0 +1,222 @@
+{
+  "name": "ProcessQuill - Real-Time Conformance Gate & Quarantine",
+  "nodes": [
+    {
+      "id": "c3333333-3333-4333-8333-333333333301",
+      "name": "Order Event Webhook",
+      "type": "n8n-nodes-base.webhook",
+      "typeVersion": 2,
+      "position": [180, 300],
+      "parameters": {
+        "httpMethod": "POST",
+        "path": "processquill/conformance-gate",
+        "responseMode": "responseNode",
+        "options": {}
+      }
+    },
+    {
+      "id": "c3333333-3333-4333-8333-333333333302",
+      "name": "Normalize Event & Idempotency Key",
+      "type": "n8n-nodes-base.code",
+      "typeVersion": 2,
+      "position": [420, 300],
+      "parameters": {
+        "jsCode": "return $input.all().map(item => {\n  const b = item.json.body || item.json;\n  const eventId = String(b.event_id || `${b.case_id}:${(b.trace || []).join('>')}`);\n  return { json: { ...b, event_id: eventId } };\n});"
+      }
+    },
+    {
+      "id": "c3333333-3333-4333-8333-333333333303",
+      "name": "Check Idempotency Ledger",
+      "type": "n8n-nodes-base.postgres",
+      "typeVersion": 2.5,
+      "position": [660, 300],
+      "retryOnFail": true,
+      "maxTries": 3,
+      "waitBetweenTries": 1500,
+      "parameters": {
+        "operation": "executeQuery",
+        "query": "INSERT INTO n8n_idempotency_keys (event_id, workflow_slug, received_at) VALUES ($1, 'conformance-gate', NOW()) ON CONFLICT (event_id) DO NOTHING RETURNING event_id;"
+      }
+    },
+    {
+      "id": "c3333333-3333-4333-8333-333333333304",
+      "name": "Is New Event?",
+      "type": "n8n-nodes-base.if",
+      "typeVersion": 2,
+      "position": [900, 300],
+      "parameters": {
+        "conditions": {
+          "conditions": [
+            {
+              "id": "cond-new-evt",
+              "leftValue": "={{ $json.event_id }}",
+              "rightValue": "",
+              "operator": { "type": "string", "operation": "notEmpty" }
+            }
+          ],
+          "combinator": "and"
+        }
+      }
+    },
+    {
+      "id": "c3333333-3333-4333-8333-333333333305",
+      "name": "Respond Duplicate Skipped",
+      "type": "n8n-nodes-base.respondToWebhook",
+      "typeVersion": 1.1,
+      "position": [1140, 460],
+      "parameters": {
+        "respondWith": "json",
+        "responseBody": "={{ { \"status\": \"duplicate_skipped\", \"event_id\": $json.event_id } }}",
+        "options": { "responseCode": 200 }
+      }
+    },
+    {
+      "id": "c3333333-3333-4333-8333-333333333306",
+      "name": "Evaluate Case Conformance",
+      "type": "n8n-nodes-base.httpRequest",
+      "typeVersion": 4.2,
+      "position": [1140, 220],
+      "retryOnFail": true,
+      "maxTries": 3,
+      "waitBetweenTries": 2000,
+      "parameters": {
+        "method": "POST",
+        "url": "={{ ($env.PROCESSQUILL_API_URL || 'http://processquill-api:8000') + '/conformance/evaluate-case' }}",
+        "sendBody": true,
+        "specifyBody": "json",
+        "jsonBody": "={{ { \"domain\": $json.domain || \"o2c\", \"case_id\": $json.case_id, \"trace\": $json.trace } }}",
+        "options": { "timeout": 5000 }
+      }
+    },
+    {
+      "id": "c3333333-3333-4333-8333-333333333307",
+      "name": "Conformance Passed?",
+      "type": "n8n-nodes-base.if",
+      "typeVersion": 2,
+      "position": [1380, 220],
+      "parameters": {
+        "conditions": {
+          "conditions": [
+            {
+              "id": "cond-conf-pass",
+              "leftValue": "={{ $json.is_conformant }}",
+              "rightValue": true,
+              "operator": { "type": "boolean", "operation": "true" }
+            }
+          ],
+          "combinator": "and"
+        }
+      }
+    },
+    {
+      "id": "c3333333-3333-4333-8333-333333333308",
+      "name": "Respond Conformant Proceed",
+      "type": "n8n-nodes-base.respondToWebhook",
+      "typeVersion": 1.1,
+      "position": [1620, 140],
+      "parameters": {
+        "respondWith": "json",
+        "responseBody": "={{ { \"status\": \"approved\", \"case_id\": $json.case_id, \"fitness\": $json.trace_fitness } }}",
+        "options": { "responseCode": 200 }
+      }
+    },
+    {
+      "id": "c3333333-3333-4333-8333-333333333309",
+      "name": "Quarantine Deviant Order",
+      "type": "n8n-nodes-base.httpRequest",
+      "typeVersion": 4.2,
+      "position": [1620, 300],
+      "retryOnFail": true,
+      "maxTries": 3,
+      "waitBetweenTries": 2000,
+      "parameters": {
+        "method": "POST",
+        "url": "={{ ($env.PROCESSQUILL_API_URL || 'http://processquill-api:8000') + '/workflows/quarantine' }}",
+        "sendBody": true,
+        "specifyBody": "json",
+        "jsonBody": "={{ { \"case_id\": $json.case_id, \"deviations\": $json.deviation_codes } }}",
+        "options": { "timeout": 5000 }
+      }
+    },
+    {
+      "id": "c3333333-3333-4333-8333-333333333310",
+      "name": "Respond Quarantine Hold",
+      "type": "n8n-nodes-base.respondToWebhook",
+      "typeVersion": 1.1,
+      "position": [1860, 300],
+      "parameters": {
+        "respondWith": "json",
+        "responseBody": "={{ { \"status\": \"quarantined\", \"case_id\": $json.case_id, \"deviations\": $json.deviation_codes } }}",
+        "options": { "responseCode": 422 }
+      }
+    },
+    {
+      "id": "c3333333-3333-4333-8333-333333333311",
+      "name": "Workflow Error Trigger",
+      "type": "n8n-nodes-base.errorTrigger",
+      "typeVersion": 1,
+      "position": [180, 580],
+      "parameters": {}
+    },
+    {
+      "id": "c3333333-3333-4333-8333-333333333312",
+      "name": "Publish Gate Failure to DLQ",
+      "type": "n8n-nodes-base.httpRequest",
+      "typeVersion": 4.2,
+      "position": [440, 580],
+      "retryOnFail": true,
+      "maxTries": 3,
+      "waitBetweenTries": 1000,
+      "parameters": {
+        "method": "POST",
+        "url": "={{ ($env.PROCESSQUILL_API_URL || 'http://processquill-api:8000') + '/workflows/dlq' }}",
+        "sendBody": true,
+        "specifyBody": "json",
+        "jsonBody": "={{ { \"workflow\": $workflow.name, \"error\": $json.execution?.error?.message || 'gate_error' } }}",
+        "options": { "timeout": 5000 }
+      }
+    }
+  ],
+  "connections": {
+    "Order Event Webhook": {
+      "main": [[{ "node": "Normalize Event & Idempotency Key", "type": "main", "index": 0 }]]
+    },
+    "Normalize Event & Idempotency Key": {
+      "main": [[{ "node": "Check Idempotency Ledger", "type": "main", "index": 0 }]]
+    },
+    "Check Idempotency Ledger": {
+      "main": [[{ "node": "Is New Event?", "type": "main", "index": 0 }]]
+    },
+    "Is New Event?": {
+      "main": [
+        [{ "node": "Evaluate Case Conformance", "type": "main", "index": 0 }],
+        [{ "node": "Respond Duplicate Skipped", "type": "main", "index": 0 }]
+      ]
+    },
+    "Evaluate Case Conformance": {
+      "main": [[{ "node": "Conformance Passed?", "type": "main", "index": 0 }]]
+    },
+    "Conformance Passed?": {
+      "main": [
+        [{ "node": "Respond Conformant Proceed", "type": "main", "index": 0 }],
+        [{ "node": "Quarantine Deviant Order", "type": "main", "index": 0 }]
+      ]
+    },
+    "Quarantine Deviant Order": {
+      "main": [[{ "node": "Respond Quarantine Hold", "type": "main", "index": 0 }]]
+    },
+    "Workflow Error Trigger": {
+      "main": [[{ "node": "Publish Gate Failure to DLQ", "type": "main", "index": 0 }]]
+    }
+  },
+  "active": false,
+  "settings": {
+    "executionOrder": "v1",
+    "saveManualExecutions": true
+  },
+  "versionId": "c3333333-3333-4333-8333-333333333399",
+  "meta": {
+    "generatedBy": "ProcessQuill",
+    "purpose": "Real-time webhook conformance enforcement"
+  }
+}
